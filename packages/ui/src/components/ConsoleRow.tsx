@@ -91,11 +91,10 @@ export const ConsoleRow = React.forwardRef<HTMLDivElement, ConsoleRowProps>(
             {title}
           </div>
           {subtitle && (
-            <div className="font-sans text-xs tablet:text-sm text-text-muted leading-relaxed break-words">
+            <div className="font-sans text-xs tablet:text-sm text-text-muted leading-relaxed whitespace-pre-line break-words">
               {subtitle}
             </div>
           )}
-          {children && <div className="pt-1.5">{children}</div>}
         </div>
       </div>
     );
@@ -144,6 +143,7 @@ export const ConsoleRow = React.forwardRef<HTMLDivElement, ConsoleRowProps>(
             </div>
           )}
         </div>
+        {children && <div className="mt-2">{children}</div>}
       </div>
     );
   },

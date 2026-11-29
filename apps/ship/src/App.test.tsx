@@ -799,4 +799,104 @@ describe("apps/ship canonical 4-deck 2.5D blueprint and HUD", () => {
       expect.any(Object),
     );
   });
+
+  it("displays downtime clock descriptions for players both with and without an active character", () => {
+    const sampleClocks: ShipOverviewResponse["clocks"] = [
+      {
+        id: 201,
+        category: "tutkimus",
+        scope: "ship",
+        characterId: null,
+        characterName: null,
+        characterUserId: null,
+        roomKey: "bridge",
+        title: "Taajuuslokien purku",
+        description: "Selvitetään asemien välisen häiriösignaalin alkuperä.",
+        segmentsTotal: 6,
+        segmentsFilled: 2,
+        status: "active",
+        completionNotes: null,
+        createdByUserId: 1,
+        createdAt: "2026-11-20T10:00:00.000Z",
+        updatedAt: "2026-11-20T10:00:00.000Z",
+      },
+      {
+        id: 202,
+        category: "projekti",
+        scope: "ship",
+        characterId: null,
+        characterName: null,
+        characterUserId: null,
+        roomKey: null,
+        title: "Ulkolaipion vahvistus",
+        description: "Hitsataan lisälevyt keulan painevyöhykkeeseen.",
+        segmentsTotal: 4,
+        segmentsFilled: 1,
+        status: "active",
+        completionNotes: null,
+        createdByUserId: 1,
+        createdAt: "2026-11-20T10:00:00.000Z",
+        updatedAt: "2026-11-20T10:00:00.000Z",
+      },
+    ];
+
+    mockUseShipOverview.mockReturnValue({
+      data: {
+        ...MOCK_OVERVIEW,
+        clocks: sampleClocks,
+      },
+      isLoading: false,
+      error: null,
+    });
+    mockUseCharacterDowntime.mockReturnValue({
+      data: {
+        ...MOCK_DOWNTIME,
+        canDraft: false,
+        canRoll: false,
+        eligibleClocks: sampleClocks,
+      },
+      isLoading: false,
+    });
+
+    render(
+      <MemoryRouter initialEntries={["/valiaika"]}>
+        <ShipApp />
+      </MemoryRouter>,
+    );
+
+    expect(
+      screen.getByText("Selvitetään asemien välisen häiriösignaalin alkuperä."),
+    ).toBeInTheDocument();
+    expect(screen.getByText("Hitsataan lisälevyt keulan painevyöhykkeeseen.")).toBeInTheDocument();
+
+    cleanup();
+
+    // Even a logged-in user without a character still sees active crew clock descriptions
+    mockUseShipOverview.mockReturnValue({
+      data: {
+        ...MOCK_OVERVIEW,
+        clocks: sampleClocks,
+        myCharacters: [],
+        crewCharacters: [],
+      },
+      isLoading: false,
+      error: null,
+    });
+    mockUseCharacterDowntime.mockReturnValue({
+      data: undefined,
+      isLoading: false,
+    });
+
+    render(
+      <MemoryRouter initialEntries={["/valiaika"]}>
+        <ShipApp />
+      </MemoryRouter>,
+    );
+
+    expect(screen.getByText("Ei valittavaa hahmoa")).toBeInTheDocument();
+    expect(
+      screen.getByText("Selvitetään asemien välisen häiriösignaalin alkuperä."),
+    ).toBeInTheDocument();
+    expect(screen.getByText("Hitsataan lisälevyt keulan painevyöhykkeeseen.")).toBeInTheDocument();
+  });
 });

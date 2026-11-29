@@ -321,6 +321,7 @@ export function DowntimeSheetContent({ overview, basePath, onClose }: DowntimeSh
     title: string,
     clocks: ShipClock[],
     createLabel: string,
+    showDiceControls = true,
   ) => (
     <div className="space-y-2">
       <div className="flex flex-wrap items-center justify-between gap-2">
@@ -357,6 +358,7 @@ export function DowntimeSheetContent({ overview, basePath, onClose }: DowntimeSh
             const roomName = clock.roomKey
               ? overview.rooms.find((r) => r.key === clock.roomKey)?.name
               : null;
+            const description = clock.description.trim();
 
             return (
               <ConsoleRow
@@ -378,31 +380,41 @@ export function DowntimeSheetContent({ overview, basePath, onClose }: DowntimeSh
                 }
                 badge={roomName ? <Badge variant="outline">{roomName}</Badge> : undefined}
                 actions={
-                  <div className="flex items-center gap-1.5">
-                    <ConsoleButton
-                      variant="outline"
-                      size="compact"
-                      disabled={readOnly || assigned <= 0}
-                      aria-label={`Vähennä noppaa kellosta ${clock.title}`}
-                      onClick={() => handleClockDelta(clock.id, -1)}
-                    >
-                      -
-                    </ConsoleButton>
-                    <span className="min-w-8 text-center font-heading text-sm font-bold tabular-nums text-[var(--theme-text)]">
-                      {`${assigned}n`}
-                    </span>
-                    <ConsoleButton
-                      variant="outline"
-                      size="compact"
-                      disabled={readOnly || diceRemaining <= 0}
-                      aria-label={`Lisää noppa kelloon ${clock.title}`}
-                      onClick={() => handleClockDelta(clock.id, 1)}
-                    >
-                      +
-                    </ConsoleButton>
-                  </div>
+                  showDiceControls ? (
+                    <div className="flex items-center gap-1.5">
+                      <ConsoleButton
+                        variant="outline"
+                        size="compact"
+                        disabled={readOnly || assigned <= 0}
+                        aria-label={`Vähennä noppaa kellosta ${clock.title}`}
+                        onClick={() => handleClockDelta(clock.id, -1)}
+                      >
+                        -
+                      </ConsoleButton>
+                      <span className="min-w-8 text-center font-heading text-sm font-bold tabular-nums text-[var(--theme-text)]">
+                        {`${assigned}n`}
+                      </span>
+                      <ConsoleButton
+                        variant="outline"
+                        size="compact"
+                        disabled={readOnly || diceRemaining <= 0}
+                        aria-label={`Lisää noppa kelloon ${clock.title}`}
+                        onClick={() => handleClockDelta(clock.id, 1)}
+                      >
+                        +
+                      </ConsoleButton>
+                    </div>
+                  ) : undefined
                 }
-              />
+              >
+                {description && (
+                  <div className="pt-2 border-t border-[var(--theme-border-soft)]">
+                    <Text variant="small" className="whitespace-pre-line break-words">
+                      {description}
+                    </Text>
+                  </div>
+                )}
+              </ConsoleRow>
             );
           })}
         </div>
@@ -473,16 +485,37 @@ export function DowntimeSheetContent({ overview, basePath, onClose }: DowntimeSh
       )}
 
       {selectedCharId === null ? (
-        <NoticePanel variant="info" title="Ei valittavaa hahmoa">
-          <Text variant="small">
-            Luo hahmo generaattorissa voidaksesi suunnitella väliaikatoimintoja.
-          </Text>
-          <div className="mt-3">
-            <ConsoleButton variant="outline" onClick={() => navigate(basePath || "/")}>
-              Takaisin alukselle
-            </ConsoleButton>
-          </div>
-        </NoticePanel>
+        <div className="space-y-4">
+          <NoticePanel variant="info" title="Ei valittavaa hahmoa">
+            <Text variant="small">
+              Luo hahmo generaattorissa voidaksesi suunnitella väliaikatoimintoja.
+            </Text>
+            <div className="mt-3">
+              <ConsoleButton variant="outline" onClick={() => navigate(basePath || "/")}>
+                Takaisin alukselle
+              </ConsoleButton>
+            </div>
+          </NoticePanel>
+
+          {activeClocks.length > 0 && (
+            <>
+              {renderClockGroup(
+                "tutkimus",
+                "Tutkimuskellot",
+                researchClocks,
+                "Uusi tutkimus",
+                false,
+              )}
+              {renderClockGroup(
+                "projekti",
+                "Projektikellot",
+                projectClocks,
+                "Uusi projekti",
+                false,
+              )}
+            </>
+          )}
+        </div>
       ) : isLoading || !downtime ? (
         <LoadingState message="Ladataan noppapoolia..." size="default" layout="inline" />
       ) : (

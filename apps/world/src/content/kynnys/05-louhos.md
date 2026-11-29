@@ -13,7 +13,7 @@ disrupting_factions: haaskalinnut
 
 Louhos vetää puoleensa niitä, jotka haluavat kadota olemattomiin. Hylätylle kaivosasemalle ei enää toimiteta keskusasemilta virallista huoltoa. Ulkoa katsottuna asema muistuttaa kierteistä simpukankuorta, joka kiertyy itseensä kerros toisensa jälkeen. Kiiltävään suomupintaan pureutuvat ruosteiset metallihakaset ovat ainoat ilmalukot ja sisäänkäynnit aseman uumeniin. Lähempää kuori hajoaa kymmeniksi sisäkkäisiksi spiraaleiksi ja hylätyiksi laitureiksi.
 
-Sisällä leijuu aavemainen, hitaasti sykkivä valo, joka huokuu syvältä aseman kivirungosta. Ilmassa tuntuu sieraimia kirvelevä suolan ja hapettuneen kuparin haju, ja hauras kallioperä rapisee hiljaa jalkojen alla.
+Sisällä leijuu aavemainen, hitaasti sykkivä valo, joka huokuu syvältä aseman kivirungosta. Ilmassa tuntuu sieraimia kirvelevä suolan ja hapettuneen kuparin haju, ja hauras kallioperä rapisee hiljaa jalkojen alla. Spiraalin keskellä ammottavassa valtavassa tyhjyydessä riippuu paksujen teräsketjujen varassa kokonainen erillinen asema, Tuhkan puolueen **Pesä (8)**, koskettamatta Louhoksen seinämiä kuin helmi simpukan ytimessä.
 
 #### Helmiäisen ja kuparin spiraalit
 
@@ -29,7 +29,7 @@ Louhoksella ei ole keskusvaltaa, virallisia lakeja tai rekisteröityjä virkamie
 
 #### Lain ja järjestyksen ulkopuolella
 
-Ekklesian pahamaineiset tutkijat, **Haaskalinnut**, pitävät Louhoksella tukikohtaansa hallitsematta aseman arkea. He pysyttelevät omissa oloissaan "Pesässä", eristetyssä moduulissa, joka riippuu paksujen teräsketjujen varassa keskellä kuilun tyhjyyttä koskettamatta seinämiä. Siellä Haaskalinnut perkaavat keräämiään salaisuuksia ja arkistojen hylkyjä.
+Ekklesian pahamaineiset tutkijat, **Haaskalinnut**, operoivat Louhoksella hallitsematta aseman arkea. He pitävät tukikohtaansa spiraalin keskiössä teräsketjujen varassa riippuvan **Pesä-aseman (8)** ulkokehällä, seinämistä erillään. Sieltä Haaskalinnut kulkevat ketjusiltoja, junia ja pienoissukkuloita pitkin Louhoksen syvyyksiin perkaamaan keräämiään salaisuuksia ja arkistojen hylkyjä.
 
 ### Palvelut
 
@@ -51,3 +51,7 @@ Louhokselta pääsee suoraan asemille: **Seula** ja **Laki**.
 Syrjäisen Louhoksen molemmat suorat reitit vievät suoraan järjestelmän valtakeskuksiin. **Seulan (1)** rahtilinjan suojissa asemalle pääsee livahtamaan kuka tahansa, joka haluaa kadota viranomaisten näkyvistä.
 
 Toinen reitti johtaa steriilille **Laki-asemalle (12)**. Laki ostaa Louhoksen uumenista kaivettua muinaista dataa ja lakikokoelmia pitääkseen oman oikeussalikoneistonsa ja Verhonkutojien oikeusdraamat käynnissä.
+
+#### Ketjusillat spiraalin keskiöön
+
+Fyysisesti aivan Louhoksen spiraalin keskiössä riippuvaan **Pesään (8)** pääsee kävellen ketjusiltoja pitkin, junakuljetuksilla ja pienoissukkuloilla. Varsinaiset avaruusvirtaukset eivät silti yhdistä asemia toisiinsa: Pesän satamakuilusta lähtevä voimakas virtaus tempaa suuremmat alukset suoraan loitommas Louhoksesta, eikä yksikään pilotti pysty navigoimaan suuremmalla aluksella näiden kahden aseman välillä.

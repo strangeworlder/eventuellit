@@ -114,6 +114,19 @@ describe("Konsoli elevated HUD components", () => {
     expect(onSelect).toHaveBeenCalledTimes(1);
   });
 
+  it("ConsoleRow renders full-width children outside the clickable header button", () => {
+    const onSelect = vi.fn();
+    render(
+      <ConsoleRow title="Taajuuslokien purku" subtitle="2/6 osaa täynnä" onClick={onSelect}>
+        <p>Selvitetään asemien välisen häiriösignaalin alkuperä.</p>
+      </ConsoleRow>,
+    );
+
+    const headerButton = screen.getByRole("button", { name: /Taajuuslokien purku/ });
+    const description = screen.getByText("Selvitetään asemien välisen häiriösignaalin alkuperä.");
+    expect(headerButton).not.toContainElement(description);
+  });
+
   it("ConsoleButton disables during loading and inside unrevealed ObscuredWrapper", () => {
     const onClick = vi.fn();
     const { rerender } = render(
