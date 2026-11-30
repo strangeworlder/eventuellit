@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8">
+  <title>Jakso 12: PJ-brief - Kartanon NPC:t</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    @page {
+      size: A4 portrait;
+      margin: 0;
+    }
+
+    @media print {
+      body {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Montserrat", "Arial", sans-serif;
+      background: #ffffff;
+      color: #111111;
+      width: 210mm;
+    }
+
+    .page {
+      width: 210mm;
+      height: 297mm;
+      padding: 9.5mm 10.5mm 9.5mm 10.5mm;
+      display: flex;
+      flex-direction: column;
+      gap: 3.8mm;
+      overflow: hidden;
+      page-break-after: always;
+      break-after: page;
+    }
+
+    .page:last-child {
+      page-break-after: auto;
+      break-after: auto;
+    }
+
+    .header-row {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      border-bottom: 2px solid #1d439b;
+      padding-bottom: 2.2mm;
+    }
+
+    .main-title {
+      font-size: 17.5pt;
+      font-weight: 800;
+      color: #c81e1e;
+      text-transform: uppercase;
+      letter-spacing: 0.35px;
+      line-height: 1.05;
+    }
+
+    .header-sub {
+      font-size: 8.6pt;
+      font-weight: 700;
+      color: #1d439b;
+      text-transform: uppercase;
+      letter-spacing: 0.35px;
+      text-align: right;
+    }
+
+    .grid-2x2 {
+      flex: 1;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      grid-template-rows: 1fr 1fr;
+      gap: 3.8mm;
+    }
+
+    .grid-2col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3.8mm;
+    }
+
+    .blue-box {
+      background: #ffffff;
+      border: 2.4px solid #1d439b;
+      border-radius: 18px;
+      box-shadow: 0 2.5px 7px rgba(29, 67, 155, 0.22);
+      padding: 3.6mm 4.4mm;
+      display: flex;
+      flex-direction: column;
+      gap: 2mm;
+    }
+
+    .npc-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 2mm;
+      border-bottom: 1.4px solid rgba(29, 67, 155, 0.28);
+      padding-bottom: 1.8mm;
+    }
+
+    .npc-name {
+      font-size: 13pt;
+      font-weight: 800;
+      color: #c81e1e;
+      text-transform: uppercase;
+      line-height: 1.08;
+    }
+
+    .npc-role {
+      font-size: 8pt;
+      font-weight: 700;
+      color: #111111;
+      margin-top: 0.6mm;
+    }
+
+    .pawn-badge {
+      font-size: 7.2pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.35px;
+      padding: 0.8mm 2.2mm;
+      border-radius: 999px;
+      white-space: nowrap;
+      border: 1.4px solid #111111;
+    }
+
+    .pawn-red { background: #fee2e2; color: #991b1b; border-color: #c81e1e; }
+    .pawn-mustard { background: #fef3c7; color: #92400e; border-color: #d97706; }
+    .pawn-green { background: #dcfce7; color: #166534; border-color: #15803d; }
+    .pawn-purple { background: #f3e8ff; color: #6b21a8; border-color: #7e22ce; }
+    .pawn-blue { background: #dbeafe; color: #1e3a8a; border-color: #1d439b; }
+    .pawn-white { background: #f3f4f6; color: #111111; border-color: #6b7280; }
+
+    .detail-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 1.8mm;
+      flex: 1;
+    }
+
+    .detail-item {
+      font-size: 8.1pt;
+      font-weight: 500;
+      color: #111111;
+      line-height: 1.34;
+      padding-left: 2.5mm;
+      border-left: 2px solid #1d439b;
+    }
+
+    .detail-label {
+      font-size: 7.1pt;
+      font-weight: 800;
+      color: #1d439b;
+      text-transform: uppercase;
+      letter-spacing: 0.3px;
+      display: block;
+      margin-bottom: 0.25mm;
+    }
+
+    .acts-sub {
+      display: flex;
+      flex-direction: column;
+      gap: 0.8mm;
+    }
+
+    .play-cue {
+      font-size: 7.7pt;
+      font-weight: 600;
+      color: #111111;
+      background: #f4f7fc;
+      border-radius: 10px;
+      padding: 1.7mm 2.5mm;
+      line-height: 1.28;
+    }
+
+    .truth-box {
+      border-color: #c81e1e;
+      box-shadow: 0 2.5px 7px rgba(200, 30, 30, 0.16);
+    }
+
+    .section-heading {
+      font-size: 11.5pt;
+      font-weight: 800;
+      color: #c81e1e;
+      text-transform: uppercase;
+      letter-spacing: 0.3px;
+      line-height: 1.1;
+    }
+
+    .truth-text {
+      font-size: 8.3pt;
+      font-weight: 500;
+      line-height: 1.38;
+      color: #111111;
+    }
+
+    .pc-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 7.9pt;
+    }
+
+    .pc-table th {
+      text-align: left;
+      font-size: 7.1pt;
+      font-weight: 800;
+      color: #1d439b;
+      text-transform: uppercase;
+      letter-spacing: 0.3px;
+      padding: 1.2mm 1.8mm;
+      border-bottom: 1.5px solid #1d439b;
+    }
+
+    .pc-table td {
+      padding: 1.4mm 1.8mm;
+      border-bottom: 1px dashed rgba(29, 67, 155, 0.3);
+      vertical-align: top;
+      line-height: 1.28;
+    }
+
+    .pc-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .pc-name {
+      font-weight: 800;
+      color: #c81e1e;
+      white-space: nowrap;
+    }
+  </style>
+</head>
+<body>
+  <!-- SIVU 1: 4 KUTSUTTUA VIERASTA -->
+  <div class="page">
+    <div class="header-row">
+      <div class="main-title">PJ-BRIEF: KUTSUTUT VIERAAT</div>
+      <div class="header-sub">Jakso 12 · Murha · Sivu 1 / 2</div>
+    </div>
+
+    <div class="grid-2x2">
+      <!-- 1. Neiti Punainen -->
+      <div class="blue-box">
+        <div class="npc-top">
+          <div>
+            <div class="npc-name">Neiti Punainen</div>
+            <div class="npc-role">Ekklesia · Verhonkutojat (Katedraali)</div>
+          </div>
+          <span class="pawn-badge pawn-red">Vieras</span>
+        </div>
+        <ul class="detail-list">
+          <li class="detail-item">
+            <span class="detail-label">Henkilökohtainen houkutin</span>
+            Uhrilammas lupasi luovuttaa takaisin alkuperäisen murhatallenteen sekä ainoan kopion Punaisen Seulalla pois leikatusta muistosta.
+          </li>
+          <li class="detail-item">
+            <span class="detail-label">Rankka murhasyy</span>
+            Tallenne todistaa Punaisen järjestäneen edeltäjänsä canceloinnin ja murhan noustakseen huipulle. Vuoto tietää Katedraalin alaluolia ja kuolemaa.
+          </li>
+          <li class="detail-item">
+            <span class="detail-label">Epäilyttävät teot illalla</span>
+            <div class="acts-sub">
+              <div><strong>1.</strong> Murtautui salakäytävästä työhuoneeseen kassakaapille ja jätti rikotun lukon.</div>
+              <div><strong>2.</strong> Pyyhki sormenjälkensä murhahuoneen kahvasta juuri ennen lukitusta ja kätki tahriintuneen liinan hihaansa.</div>
+            </div>
+          </li>
+          <li class="detail-item">
+            <span class="detail-label">Tulenarka kytkös pelaajiin</span>
+            <strong>Yume:</strong> Kuului Iridiumkardinaalin lähipiiriin. Näki Seulan huutokaupassa Yumen juttelevan Lamentan kanssa sekunteja ennen kardinaalin räjähdystä ja tietää sinisen kalan varkaudesta Katedraalilla. Haluaa Yumen hengiltä verikostoksi.
+          </li>
+        </ul>
+        <div class="play-cue"><strong>Pelivinkki:</strong> Hymyilee kylmästi verkkareissakin. Pitää Yumea Iridiumkardinaalin murhaajana ja etsii hetkeä hoitaa hänet pois päiviltä.</div>
+      </div>
+
+      <!-- 2. Eversti Sinappi -->
+      <div class="blue-box">
+        <div class="npc-top">
+          <div>
+            <div class="npc-name">Eversti Sinappi</div>
+            <div class="npc-role">Kilpi · Veteraaniupseeri ja asekauppias</div>
+          </div>
+          <span class="pawn-badge pawn-mustard">Vieras</span>
+        </div>
+        <ul class="detail-list">
+          <li class="detail-item">
+            <span class="detail-label">Henkilökohtainen houkutin</span>
+            Uhrilammas lähetti kadonneen alaisen tuntolevyn ja lupasi paljastaa petturin, joka myi Sinapin ryhmän 10 vuotta sitten.
+          </li>
+          <li class="detail-item">
+            <span class="detail-label">Rankka murhasyy</span>
+            Todellisuudessa Uhrilammas itse myi Sinapin ryhmän vihollisille. Kymmeniä alaisia kuoli ja Sinappi syrjäytettiin häpeässä.
+          </li>
+          <li class="detail-item">
+            <span class="detail-label">Epäilyttävät teot illalla</span>
+            <div class="acts-sub">
+              <div><strong>1.</strong> Riiteli äänekkäästi ja uhkasi tappaa Uhrilampaan juuri ennen murhaa.</div>
+              <div><strong>2.</strong> Otti takkahuoneesta raskaan hiilihangon (tai kynttilänjalan) ja lukitsi salin sivuoven ulkopuolelta ennen hälytystä.</div>
+            </div>
+          </li>
+          <li class="detail-item">
+            <span class="detail-label">Tulenarka kytkös pelaajiin</span>
+            <strong>Jusuk:</strong> Sinappi oli Jusukin entinen komentaja 10 vuotta sitten. Tunnistaa arven ja uskoo <strong>Jusukin</strong> olleen ryhmän petturi. Raivo voi kääntyä sekunnissa suoraan Jusukiin.
+          </li>
+        </ul>
+        <div class="play-cue"><strong>Pelivinkki:</strong> Tuijottaa Jusukia tappavan kylmästi. Yrittää ottaa komennon ja syyttää Jusukia julkisesti.</div>
+      </div>
+
+      <!-- 3. Herra Vihreä -->
+      <div class="blue-box">
+        <div class="npc-top">
+          <div>
+            <div class="npc-name">Herra Vihreä</div>
+            <div class="npc-role">Tuhkan puolue · Ent. plantaasinomistaja (Verso / Pesä)</div>
+          </div>
+          <span class="pawn-badge pawn-green">Vieras</span>
+        </div>
+        <ul class="detail-list">
+          <li class="detail-item">
+            <span class="detail-label">Henkilökohtainen houkutin</span>
+            Tuli lunastamaan Pesän perhekiinteistöjen panttikirjat ja ostamaan hiljaisuuden Verson 7. sektorin karsinnan aikaisista KW-sopimuksistaan.
+          </li>
+          <li class="detail-item">
+            <span class="detail-label">Rankka murhasyy</span>
+            Uhrilammas vei kiristyksellä Vihreän jäljellä olevan omaisuuden ja vaati viimeisenä nöyryytyksenä tämän perheen nimen pyyhkimistä Pesän rekisteristä.
+          </li>
+          <li class="detail-item">
+            <span class="detail-label">Epäilyttävät teot illalla</span>
+            <div class="acts-sub">
+              <div><strong>1.</strong> Lahjoi Valkoista päästäkseen työhuoneeseen ja poltti osan velkakirjoista takassa (nokea hihassa).</div>
+              <div><strong>2.</strong> Siirsi seinäkelloa väärentääkseen alibinsa ja vei Uhrilampaan työpöydältä sinettileimasimen.</div>
+            </div>
+          </li>
+          <li class="detail-item">
+            <span class="detail-label">Tulenarka kytkös pelaajiin</span>
+            <strong>Yune:</strong> Menetti perheensä Verson Norsunluutornin Sumujuhlan räjähdyksessä ja maat Mudan kapinassa (Kokemuspuolue). Näki myös Yunen heittävän kranaatin yleisöön Katedraalilla. Haluaa Yunen hengiltä.
+          </li>
+        </ul>
+        <div class="play-cue"><strong>Pelivinkki:</strong> Silmitön, kylmä viha nähdessään Yunen. Valmis syyttämään Yunea murhaajaksi tai järjestämään hänet ulos ovesta.</div>
+      </div>
+
+      <!-- 4. Tohtori Purppura -->
+      <div class="blue-box">
+        <div class="npc-top">
+          <div>
+            <div class="npc-name">Tohtori Purppura</div>
+            <div class="npc-role">Evoluutio / KW · Tutkija</div>
+          </div>
+          <span class="pawn-badge pawn-purple">Vieras</span>
+        </div>
+        <ul class="detail-list">
+          <li class="detail-item">
+            <span class="detail-label">Henkilökohtainen houkutin</span>
+            Uhrilammas lupasi palauttaa Purppuran varastetun elämäntyön (salatun tutkimusarkiston) vastineeksi yhdestä kuolemanjälkeisestä implanttianalyysistä.
+          </li>
+          <li class="detail-item">
+            <span class="detail-label">Rankka murhasyy</span>
+            Uhrilammas varasti Purppuran arkiston ja uhkasi ilmiantaa hänet Logiikan Inkvisitiolle laittomasta Kukoistuksen ajan tutkimuksesta (varma teloitus).
+          </li>
+          <li class="detail-item">
+            <span class="detail-label">Epäilyttävät teot illalla</span>
+            <div class="acts-sub">
+              <div><strong>1.</strong> Peukaloi kartanon sähköjä aiheuttaen täyden pimennyksen juuri ennen murhaa päästäkseen kassakaapille.</div>
+              <div><strong>2.</strong> Piilotti taskuunsa lääkekaapista viedyn neulan ja kemikaalipullon (näyttää suoraan myrkytysvälineeltä).</div>
+            </div>
+          </li>
+          <li class="detail-item">
+            <span class="detail-label">Tulenarka kytkös pelaajiin</span>
+            <strong>Irian:</strong> Tunnistaa Irianin Evoluution gaalan sabotööriksi (joka romutti Purppuran klinikan rahoituksen) ja voi ilmiantaa hänet Eversti Sinapille. <strong>Yume:</strong> Vaihtanut aiemmin ajatuksia "sääntöartefakteista", tietää Yumen varastetuista Shiny objecteista ja uhkaa vuotaa tiedon.
+          </li>
+        </ul>
+        <div class="play-cue"><strong>Pelivinkki:</strong> Paniikissa kiristää sekä Iriania että Yumea pysymään kimpustaan. Purppura nimi ruokkii vainoharhaa.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SIVU 2: HENKILÖKUNTA + TOTUUS + PC-KYTKÖKSET -->
+  <div class="page">
+    <div class="header-row">
+      <div class="main-title">PJ-BRIEF: HENKILÖKUNTA JA TOTUUS</div>
+      <div class="header-sub">Jakso 12 · Murha · Sivu 2 / 2</div>
+    </div>
+
+    <div class="grid-2col">
+      <!-- 5. Juristi Sininen -->
+      <div class="blue-box">
+        <div class="npc-top">
+          <div>
+            <div class="npc-name">Juristi Sininen</div>
+            <div class="npc-role">Pöytä · Uhrilampaan lakimies</div>
+          </div>
+          <span class="pawn-badge pawn-blue">Henkilökunta</span>
+        </div>
+        <ul class="detail-list">
+          <li class="detail-item">
+            <span class="detail-label">Rooli kartanossa</span>
+            Hoitaa testamenttia, kiristyskansioita ja yhteyttä Pöydän ulkopuoliseen kuolemantuomioprotokollaan.
+          </li>
+          <li class="detail-item">
+            <span class="detail-label">Rankka murhasyy</span>
+            Uhrilammas pakotti Sinisen allekirjoittamaan Pöydän sääntöartefaktin laittomat siirtopaperit omiin nimiinsä. Erottajien neuvosto teloittaa Sinisen syntipukkina, ellei Uhrilammas kuole ja paperit katoa ensin.
+          </li>
+          <li class="detail-item">
+            <span class="detail-label">Epäilyttävät teot illalla</span>
+            <div class="acts-sub">
+              <div><strong>1.</strong> Kävi salaa työhuoneessa yrittämässä varastaa ja tuhota siirtopaperit ennen päivällistä.</div>
+              <div><strong>2.</strong> Viivästytti hälytystä 10 minuuttia ruumiin löydyttyä ehtiäkseen penkoa omat paperinsa Uhrilampaan taskuista.</div>
+            </div>
+          </li>
+          <li class="detail-item">
+            <span class="detail-label">Tulenarka kytkös pelaajiin</span>
+            <strong>Yune:</strong> Toimi syyttäjän taustajuristina Laki-aseman Poikkeustiladirektiivi-oikeudenkäynnissä, jonka Yune ja Sahye murskasivat, ja pitää hallussaan 7. sektorin karsintapapereita. <strong>Irian:</strong> Yrittänyt estää Irianin tulon kartanoon.
+          </li>
+        </ul>
+        <div class="play-cue"><strong>Pelivinkki:</strong> Piiloutuu protokollan taakse, mutta yrittää vaientaa sekä Irianin että Yunen uhkaamalla arkistolla.</div>
+      </div>
+
+      <!-- 6. Keittiömestari Valkoinen -->
+      <div class="blue-box">
+        <div class="npc-top">
+          <div>
+            <div class="npc-name">Keittiömestari Valkoinen</div>
+            <div class="npc-role">Pöytä · Kartanon keittiö ja huolto</div>
+          </div>
+          <span class="pawn-badge pawn-white">Henkilökunta</span>
+        </div>
+        <ul class="detail-list">
+          <li class="detail-item">
+            <span class="detail-label">Rooli kartanossa</span>
+            Valmisti illallisen, hallitsee keittiön aineet ja tuntee jokaisen palvelijoiden salakäytävän ja lukon.
+          </li>
+          <li class="detail-item">
+            <span class="detail-label">Rankka murhasyy</span>
+            Valkoisen oma lapsi teloitettiin Pöydällä Uhrilampaan varoitusesimerkkinä, ja Uhrilammas pakotti Valkoisen hymyillen tarjoilemaan illallisen vielä samana iltana.
+          </li>
+          <li class="detail-item">
+            <span class="detail-label">Epäilyttävät teot illalla</span>
+            <div class="acts-sub">
+              <div><strong>1.</strong> Sekoitti Uhrilampaan yömyssyyn hidasta myrkkyä kostoksi ja pelkää antaneensa tappavan annoksen.</div>
+              <div><strong>2.</strong> Pesee murhan jälkeen kiireesti veritahraista esiliinaa ja veistä keittiössä sekä lukitsi yhden salakäytävistä.</div>
+            </div>
+          </li>
+          <li class="detail-item">
+            <span class="detail-label">Tulenarka kytkös pelaajiin</span>
+            <strong>Jusuk:</strong> Valkoisen lapsi jäi kiinni 10 vuotta sitten samassa tapauksessa, jossa Jusuk ja Eversti Sinappi olivat mukana. Valkoinen tunnistaa Jusukin ja kiehuu hiljaisesta vihasta.
+          </li>
+        </ul>
+        <div class="play-cue"><strong>Pelivinkki:</strong> Tyyni ja vaitiolovelvollinen, mutta Jusukin kohdalla kylmyys repeää läpi.</div>
+      </div>
+    </div>
+
+    <!-- TOTUUS MURHASTA -->
+    <div class="blue-box truth-box">
+      <div class="section-heading">Pakollinen Uhrilammas · Totuus (Itsemurha-ansa)</div>
+      <p class="truth-text">
+        <strong>Uhrilammas tappoi itsensä.</strong> Erottajien neuvosto ja Ratasvartio olivat saamassa hänet kiinni sääntöartefaktin salaisesta myynnistä. Välttääkseen pahemman kohtalon hän järjesti kuolemastaan viimeisen näytelmän, joka vetää kaikki hänen vihamiehensä mukanaan hautaan.
+      </p>
+      <p class="truth-text">
+        <strong>Implanttiloukku:</strong> Ulkopuolella luovutetun syytetyn <em>Sisäinen ääni</em> irrotetaan teloituksen jälkeen ja verrataan uhrin muistoihin. Koska kukaan vieraista ei antanut kuolettavaa iskua, <strong>yhdenkään syntipukin luovuttaminen ei avaa ovia</strong>. Vain sokean pisteen huomaaminen ja itsemurhan paljastaminen rikkoo ansan. <strong>Irian</strong> kutsuttiin tarkoituksella ulkopuoliseksi todistajaksi ja ratkaisijaksi.
+      </p>
+    </div>
+
+    <!-- PELAAJAHAHMOJEN KYTKÖSTAULUKKO -->
+    <div class="blue-box" style="flex: 1;">
+      <div class="section-heading">Pelaajahahmot yhdellä silmäyksellä</div>
+      <table class="pc-table">
+        <thead>
+          <tr>
+            <th>Hahmo</th>
+            <th>Houkutin</th>
+            <th>Syy tappaa / Rooli</th>
+            <th>Tulenarat NPC-kytkökset</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="pc-name">Yume<br><span style="font-weight:600;color:#1d439b;font-size:7.2pt;">Taija K</span></td>
+            <td>Lupaus "Pöydän sinisestä ytimestä" (Shiny object).</td>
+            <td>Uhrilammas käytti Yumea hyväksi vuosien varrella.</td>
+            <td><strong>Neiti Punainen</strong> (Iridiumkardinaalin kuolema Seulalla + sininen kala), <strong>Tohtori Purppura</strong> (tietää Shiny objecteista)</td>
+          </tr>
+          <tr>
+            <td class="pc-name">Yune<br><span style="font-weight:600;color:#1d439b;font-size:7.2pt;">Ilari L</span></td>
+            <td>Kultakruunun viimeiset arkistot ja sääntöartefakti.</td>
+            <td>Myi Yunen äidin ja hävitti perheen Kultakruunun nimissä.</td>
+            <td><strong>Herra Vihreä</strong> (perhe kuoli Verson Sumujuhlassa + Katedraalin kranaatti), <strong>Juristi Sininen</strong> (Poikkeustiladirektiivi + 7. sektori)</td>
+          </tr>
+          <tr>
+            <td class="pc-name">Jusuk<br><span style="font-weight:600;color:#1d439b;font-size:7.2pt;">Marko L</span></td>
+            <td>Viesti, että tietää kuka Jusuk oli ennen arpea.</td>
+            <td>Ampui Jusukia takaraivoon 10 vuotta sitten.</td>
+            <td><strong>Eversti Sinappi</strong> (ent. komentaja, syyttää Jusukia petturiksi), <strong>Keittiömestari Valkoinen</strong> (syyttää lapsensa kuolemasta)</td>
+          </tr>
+          <tr>
+            <td class="pc-name">Irian<br><span style="font-weight:600;color:#1d439b;font-size:7.2pt;">Eevi K</span></td>
+            <td>Vanha tuttava pyysi apuun murhan pelossa.</td>
+            <td><strong>Ulkopuolinen dekkari.</strong> Ei syytä murhata.</td>
+            <td><strong>Tohtori Purppura</strong> (tunnistaa Evoluution gaalasta!), <strong>Juristi Sininen</strong> (yritti estää tulon)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</body>
+</html>

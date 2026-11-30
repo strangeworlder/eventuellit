@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8">
+  <title>Jakso 12: PJ-brief - Cluedo-huoneet ja rakenne</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    @page {
+      size: A4 portrait;
+      margin: 0;
+    }
+
+    @media print {
+      body {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Montserrat", "Arial", sans-serif;
+      background: #ffffff;
+      color: #111111;
+      width: 210mm;
+      height: 297mm;
+      overflow: hidden;
+    }
+
+    .page {
+      width: 210mm;
+      height: 297mm;
+      padding: 9mm 10mm 9mm 10mm;
+      display: flex;
+      flex-direction: column;
+      gap: 3.4mm;
+      overflow: hidden;
+    }
+
+    .header-row {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      border-bottom: 2px solid #1d439b;
+      padding-bottom: 2mm;
+    }
+
+    .main-title {
+      font-size: 16.5pt;
+      font-weight: 800;
+      color: #c81e1e;
+      text-transform: uppercase;
+      letter-spacing: 0.35px;
+      line-height: 1.05;
+    }
+
+    .header-sub {
+      font-size: 8.2pt;
+      font-weight: 700;
+      color: #1d439b;
+      text-transform: uppercase;
+      letter-spacing: 0.3px;
+      text-align: right;
+    }
+
+    .blue-box {
+      background: #ffffff;
+      border: 2.2px solid #1d439b;
+      border-radius: 16px;
+      box-shadow: 0 2px 6px rgba(29, 67, 155, 0.2);
+      padding: 3mm 4mm;
+    }
+
+    .red-box {
+      border-color: #c81e1e;
+      box-shadow: 0 2px 6px rgba(200, 30, 30, 0.16);
+    }
+
+    .box-title {
+      font-size: 10.2pt;
+      font-weight: 800;
+      color: #c81e1e;
+      text-transform: uppercase;
+      letter-spacing: 0.3px;
+      margin-bottom: 1.6mm;
+      line-height: 1.1;
+    }
+
+    .sessions-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3.4mm;
+    }
+
+    .step-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 1.2mm;
+      font-size: 7.7pt;
+      font-weight: 500;
+      line-height: 1.32;
+    }
+
+    .step-list strong {
+      color: #1d439b;
+      font-weight: 800;
+    }
+
+    .passages-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 4mm;
+      background: #f4f7fc;
+      border: 1.6px solid #1d439b;
+      border-radius: 12px;
+      padding: 1.8mm 3.5mm;
+      font-size: 7.8pt;
+      font-weight: 700;
+      color: #111111;
+    }
+
+    .passages-bar span.tag {
+      color: #c81e1e;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.3px;
+    }
+
+    .rooms-grid {
+      flex: 1;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      grid-template-rows: repeat(3, 1fr);
+      gap: 3mm;
+    }
+
+    .room-card {
+      background: #ffffff;
+      border: 2px solid #1d439b;
+      border-radius: 14px;
+      box-shadow: 0 2px 5px rgba(29, 67, 155, 0.16);
+      padding: 2.6mm 3.2mm;
+      display: flex;
+      flex-direction: column;
+      gap: 1.2mm;
+    }
+
+    .room-card.key-room {
+      border-color: #c81e1e;
+    }
+
+    .room-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 2mm;
+      border-bottom: 1.2px solid rgba(29, 67, 155, 0.28);
+      padding-bottom: 1mm;
+    }
+
+    .room-name {
+      font-size: 8.8pt;
+      font-weight: 800;
+      color: #c81e1e;
+      text-transform: uppercase;
+      line-height: 1.05;
+      white-space: nowrap;
+    }
+
+    .room-badge {
+      font-size: 6.3pt;
+      font-weight: 800;
+      color: #1d439b;
+      text-transform: uppercase;
+      letter-spacing: 0.2px;
+      text-align: right;
+      white-space: nowrap;
+    }
+
+    .room-badge.suicide {
+      color: #c81e1e;
+    }
+
+    .clue-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 1.1mm;
+      font-size: 7.5pt;
+      font-weight: 500;
+      line-height: 1.3;
+    }
+
+    .clue-list li {
+      padding-left: 2mm;
+      border-left: 1.8px solid rgba(29, 67, 155, 0.55);
+    }
+
+    .clue-list li.truth-clue {
+      border-left-color: #c81e1e;
+      background: #fef2f2;
+      padding: 0.8mm 1.5mm 0.8mm 2mm;
+      border-radius: 0 6px 6px 0;
+    }
+
+    .truth-summary {
+      font-size: 7.8pt;
+      font-weight: 500;
+      line-height: 1.35;
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <div class="header-row">
+      <div class="main-title">PJ-LAPPU: CLUEDO-HUONEET JA 2 SESSIOTA</div>
+      <div class="header-sub">Jakso 12 · Murha · Simulationismi / Agatha Christie</div>
+    </div>
+
+    <!-- 2 SESSIOTA -->
+    <div class="sessions-grid">
+      <div class="blue-box">
+        <div class="box-title">Sessio 1 (30.11.) · Esittelevä 1. näytös</div>
+        <ul class="step-list">
+          <li><strong>1. Uni + 1n12:</strong> 4 unisotilaskorttia (viimeiset hetket, 2 kierrosta) ja julkinen Pyhimysheitto.</li>
+          <li><strong>2. Karanteeni ja lauta:</strong> Saapuminen yksin verkkareissa kuutioiden läpi → <strong>Cluedo-lauta pöytään</strong>, kaikki 10 nappulaa paikalleen.</li>
+          <li><strong>3. Esittelevä 1. näytös:</strong> Kiireetön päivällinen Ruokasalissa (kaikki 6 NPC:tä + Uhrilammas esitellään piikkeineen) + <strong>2-3 vapaata iltakierrosta</strong> huoneissa ennen murhaa (juonet, riidat, kytkökset, 1. epäilyttävät teot).</li>
+          <li><strong>4. Kliimaksi:</strong> Purppuran sähkökatko → Uhrilammas kuolleena Työhuoneessa → lukitus + Sinisen 10 min viive → <strong>syyllisyyskortit käteen ja sessio poikki</strong>.</li>
+        </ul>
+      </div>
+
+      <div class="blue-box">
+        <div class="box-title">Sessio 2 (2.12.) · Tutkinta ja paljastus</div>
+        <ul class="step-list">
+          <li><strong>1. Tutkintakierrokset:</strong> Lukituskello (6-8 pykälää) + 1n12 Pyhimys-noppa. Huoneiden penkominen, alibit, kaikkien synnit ja 2. epäilyttävät teot.</li>
+          <li><strong>2. Väärä uhraus (jos tapahtuu):</strong> Sinappi/Vihreä ajavat syntipukin ulos → laukaus → kaiutin: <em>"Muistijälki ei täsmää. Lukitus jatkuu."</em></li>
+          <li><strong>3. Salongin loppupalaveri (Juhlasali):</strong> Etsivä (Irian) ja ryhmä purkavat kunkin vieraan teot, osoittavat 3 itsemurhatodistetta ja murtavat sokean pisteen.</li>
+          <li><strong>4. Lopetus:</strong> Uhrilampaan oma <em>Sisäinen ääni</em> vahvistaa hänen olleen yksin. Protokolla raukeaa puhtaalla päättelyllä.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- SALAKÄYTÄVÄT -->
+    <div class="passages-bar">
+      <span><span class="tag">Salakäytävät:</span> Keittiö ↔ Työhuone (Valkoinen / Uhrilammas) · Viherhuone ↔ Oleskeluhuone (Punainen / Uhrilammas)</span>
+      <span><span class="tag">Ruumis:</span> Työhuone</span>
+    </div>
+
+    <!-- 9 CLUEDO-HUONETTA -->
+    <div class="rooms-grid">
+      <!-- 1. Työhuone -->
+      <div class="room-card key-room">
+        <div class="room-header">
+          <div class="room-name">Työhuone</div>
+          <div class="room-badge suicide">Murha · Vihje 1</div>
+        </div>
+        <ul class="clue-list">
+          <li><strong>Punainen:</strong> Kassakaapin rikottu lukko.</li>
+          <li><strong>Vihreä:</strong> Poltettujen velkakirjojen tuhkaa takassa.</li>
+          <li><strong>Valkoinen:</strong> Puoliksi juotu myrkytetty yömyssy (liian pieni annos, hidas myrkky).</li>
+          <li class="truth-clue"><strong>ITSEMURHA 1:</strong> Tyhjä mikroampulli nojatuolin ja oikean käden välissä + ontto sinettisormus ja tuore pistosjälki omassa kämmenessä.</li>
+        </ul>
+      </div>
+
+      <!-- 2. Keittiö -->
+      <div class="room-card">
+        <div class="room-header">
+          <div class="room-name">Keittiö</div>
+          <div class="room-badge">Salak. → Työh.</div>
+        </div>
+        <ul class="clue-list">
+          <li><strong>Valkoinen:</strong> Veritahrainen esiliina ja veitsi pesualtaassa (paniikkisiivous / illallisen valmistus).</li>
+          <li><strong>Valkoinen:</strong> Jäämiä hitaasta myrkystä maustekaapin takana.</li>
+          <li><strong>Salakäytävä:</strong> Tuoreet kengänjäljet Työhuoneen salakäytävän ovella.</li>
+        </ul>
+      </div>
+
+      <!-- 3. Oleskeluhuone -->
+      <div class="room-card">
+        <div class="room-header">
+          <div class="room-name">Oleskeluhuone</div>
+          <div class="room-badge">Salak. → Viherh.</div>
+        </div>
+        <ul class="clue-list">
+          <li><strong>Vihreä:</strong> Seinäkelloa siirretty 15 min alibin väärentämiseksi.</li>
+          <li><strong>Sinappi:</strong> Takasta kadonnut raskas hiilihanko (kynttilänjalka).</li>
+          <li><strong>Vihreä:</strong> Nokea ja Uhrilampaan sinettileimasin sohvatyynyn takana.</li>
+        </ul>
+      </div>
+
+      <!-- 4. Viherhuone -->
+      <div class="room-card key-room">
+        <div class="room-header">
+          <div class="room-name">Viherhuone</div>
+          <div class="room-badge suicide">Salak. · Vihje 2</div>
+        </div>
+        <ul class="clue-list">
+          <li><strong>Punainen:</strong> Ruukun alle kätketty tahriintunut liina (kahvan pyyhintä) ja lasinsiru.</li>
+          <li class="truth-clue"><strong>ITSEMURHA 2:</strong> Piilotetun huoltopäätteen loki osoittaa kartanon kuolemantuomiolukituksen kytketyksi Uhrilampaan elintoimintopulssiin <em>jo ennen päivällistä</em>.</li>
+        </ul>
+      </div>
+
+      <!-- 5. Kirjasto -->
+      <div class="room-card key-room">
+        <div class="room-header">
+          <div class="room-name">Kirjasto</div>
+          <div class="room-badge suicide">Motiivi · Vihje 3</div>
+        </div>
+        <ul class="clue-list">
+          <li><strong>Sinappi:</strong> Kaatunut tuoli ja kiivaan riidan jäljet juuri ennen pimennystä.</li>
+          <li class="truth-clue"><strong>ITSEMURHA 3:</strong> Erottajien neuvoston salainen kirje (päivätty ennen vieraiden tuloa): sääntöartefaktipetos on paljastunut ja teloitusryhmä saapuu seuraavalla syklillä.</li>
+        </ul>
+      </div>
+
+      <!-- 6. Biljardihuone -->
+      <div class="room-card">
+        <div class="room-header">
+          <div class="room-name">Biljardihuone</div>
+          <div class="room-badge">Sähköt</div>
+        </div>
+        <ul class="clue-list">
+          <li><strong>Purppura:</strong> Peukaloitu sähkökaappi, josta pimennys laukaistiin.</li>
+          <li><strong>Purppura:</strong> Pöydän alle piilotettu neula ja kemikaalipullo (neula on täysin puhdas ja käyttämätön, mikä sulkee pois Purppuran myrkyttäjänä).</li>
+        </ul>
+      </div>
+
+      <!-- 7. Ruokasali -->
+      <div class="room-card">
+        <div class="room-header">
+          <div class="room-name">Ruokasali</div>
+          <div class="room-badge">1. näytös & Aikajana</div>
+        </div>
+        <ul class="clue-list">
+          <li><strong>Aikajana:</strong> Istumajärjestys ja lasit osoittavat, kuka poistui pöydästä missäkin järjestyksessä.</li>
+          <li><strong>Ristiriita:</strong> Uhrilammas kaatoi osan yömyssystään kukkaruukkuun / jätti juomatta (Valkoisen myrkky ei ehtinyt tappaa).</li>
+        </ul>
+      </div>
+
+      <!-- 8. Aula -->
+      <div class="room-card">
+        <div class="room-header">
+          <div class="room-name">Aula</div>
+          <div class="room-badge">Protokolla</div>
+        </div>
+        <ul class="clue-list">
+          <li><strong>Sininen:</strong> Pääoven loki paljastaa 10 min viiveen ruumiin löytymisen ja hälytyksen välillä (Sininen penkoi omat paperinsa pois).</li>
+          <li><strong>Irian:</strong> Kutsulistassa Irian on ainoa ilman kiristysliitettä kutsuttu: Uhrilammas halusi todistajan.</li>
+        </ul>
+      </div>
+
+      <!-- 9. Juhlasali -->
+      <div class="room-card">
+        <div class="room-header">
+          <div class="room-name">Juhlasali</div>
+          <div class="room-badge">Näytös III</div>
+        </div>
+        <ul class="clue-list">
+          <li><strong>Sinappi:</strong> Sivuovi lukittu ulkopuolelta juuri ennen hälytystä.</li>
+          <li><strong>Loppupalaveri:</strong> Kartanon suurin sali. Täydellinen näyttämö Irianin ja ryhmän Agatha Christie -paljastuspuheelle.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- ITSEMURHAN LOPULLINEN VAHVISTUS -->
+    <div class="blue-box red-box">
+      <div class="box-title">Aukoton lopetus (Sokean pisteen särkyminen)</div>
+      <p class="truth-summary">
+        Jokainen vieras ja palvelija teki jotain laitonta ja näytti syylliseltä, mutta <strong>fyysinen ketju ei sovi kehenkään heistä</strong>: Valkoisen myrkky oli hidasta ja juomatta, Purppuran neula on puhdas, eikä kukaan ehtinyt lukita huonetta. Uhrilammas laukaisi oman sinettisormuksensa nopean hermomyrkyn yksin pimeässä. <strong>Uhrilampaan oma <em>Sisäinen ääni</em></strong> vahvistaa hänen olleen kuollessaan yksin, jolloin Pöydän veritekoprotokolla raukeaa ja ovet aukeavat.
+      </p>
+    </div>
+  </div>
+</body>
+</html>

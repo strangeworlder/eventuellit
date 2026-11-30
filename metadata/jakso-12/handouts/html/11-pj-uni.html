@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8">
+  <title>Jakso 12: PJ-brief - Alun uni (Viestibunkkeri)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    @page {
+      size: A4 portrait;
+      margin: 0;
+    }
+
+    @media print {
+      body {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Montserrat", "Arial", sans-serif;
+      background: #ffffff;
+      color: #111111;
+      width: 210mm;
+      height: 297mm;
+      overflow: hidden;
+    }
+
+    .page {
+      width: 210mm;
+      height: 297mm;
+      padding: 8.5mm 10mm 8.5mm 10mm;
+      display: flex;
+      flex-direction: column;
+      gap: 3mm;
+      overflow: hidden;
+    }
+
+    .header-row {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      border-bottom: 2px solid #1d439b;
+      padding-bottom: 1.8mm;
+    }
+
+    .main-title {
+      font-size: 16.5pt;
+      font-weight: 800;
+      color: #c81e1e;
+      text-transform: uppercase;
+      letter-spacing: 0.35px;
+      line-height: 1.05;
+    }
+
+    .header-sub {
+      font-size: 8pt;
+      font-weight: 700;
+      color: #1d439b;
+      text-transform: uppercase;
+      letter-spacing: 0.3px;
+      text-align: right;
+    }
+
+    .blue-box {
+      background: #ffffff;
+      border: 2.2px solid #1d439b;
+      border-radius: 15px;
+      box-shadow: 0 2px 5px rgba(29, 67, 155, 0.18);
+      padding: 2.8mm 3.8mm;
+      display: flex;
+      flex-direction: column;
+      gap: 1.6mm;
+    }
+
+    .red-box {
+      border-color: #c81e1e;
+      box-shadow: 0 2px 5px rgba(200, 30, 30, 0.16);
+    }
+
+    .box-title {
+      font-size: 9.8pt;
+      font-weight: 800;
+      color: #c81e1e;
+      text-transform: uppercase;
+      letter-spacing: 0.25px;
+      line-height: 1.1;
+      border-bottom: 1.2px solid rgba(29, 67, 155, 0.25);
+      padding-bottom: 1mm;
+    }
+
+    .red-box .box-title {
+      border-bottom-color: rgba(200, 30, 30, 0.28);
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3mm;
+    }
+
+    .bullet-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 1.4mm;
+      font-size: 7.8pt;
+      font-weight: 500;
+      line-height: 1.33;
+    }
+
+    .bullet-list li {
+      padding-left: 2.4mm;
+      border-left: 2px solid #1d439b;
+    }
+
+    .bullet-list li.red-item {
+      border-left-color: #c81e1e;
+      background: #fef2f2;
+      padding: 1.2mm 2mm 1.2mm 2.4mm;
+      border-radius: 0 8px 8px 0;
+    }
+
+    .bullet-list strong {
+      color: #1d439b;
+      font-weight: 800;
+    }
+
+    .bullet-list li.red-item strong {
+      color: #c81e1e;
+    }
+
+    .scene-read {
+      background: #f4f7fc;
+      border-left: 3px solid #1d439b;
+      border-radius: 0 10px 10px 0;
+      padding: 2.2mm 3mm;
+      font-size: 8.1pt;
+      font-weight: 500;
+      font-style: italic;
+      line-height: 1.38;
+      color: #111111;
+    }
+
+    .quote-strip {
+      background: #fef2f2;
+      border: 1.4px solid #c81e1e;
+      border-radius: 10px;
+      padding: 1.8mm 2.8mm;
+      font-size: 7.7pt;
+      font-weight: 600;
+      line-height: 1.32;
+    }
+
+    .quote-strip .q-label {
+      font-size: 6.8pt;
+      font-weight: 800;
+      color: #c81e1e;
+      text-transform: uppercase;
+      letter-spacing: 0.3px;
+      display: block;
+      margin-bottom: 0.35mm;
+    }
+
+    .roster-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 7.5pt;
+      line-height: 1.28;
+    }
+
+    .roster-table th {
+      text-align: left;
+      font-size: 6.9pt;
+      font-weight: 800;
+      color: #1d439b;
+      text-transform: uppercase;
+      letter-spacing: 0.25px;
+      padding: 1mm 1.6mm;
+      border-bottom: 1.4px solid #1d439b;
+    }
+
+    .roster-table td {
+      padding: 1.15mm 1.6mm;
+      border-bottom: 1px dashed rgba(29, 67, 155, 0.28);
+      vertical-align: middle;
+    }
+
+    .roster-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .roster-table tr.zona-row td {
+      background: #fef2f2;
+      font-weight: 600;
+    }
+
+    .soldier-name {
+      font-weight: 800;
+      color: #c81e1e;
+      white-space: nowrap;
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <div class="header-row">
+      <div class="main-title">PJ-LAPPU: ALUN UNI (VIESTIBUNKKERI)</div>
+      <div class="header-sub">Jakso 12 · Murha · 2 kierrosta · Vain pelinjohtajalle</div>
+    </div>
+
+    <!-- 1. VALMISTELU & KORTTIEN JAKO -->
+    <div class="blue-box red-box">
+      <div class="box-title">1. Valmistelu ja ajoitus pöydässä</div>
+      <ul class="bullet-list">
+        <li class="red-item"><strong>Korttien jako (06-unisotilaat.pdf):</strong> Anna <strong>Luutnantti Zona</strong> (korkea-arvoisin upseeri) suoraan <strong>Eeville</strong> (Irian). Jaa loput kolme korttia (Aledon, Mislie, Ragio) Taijalle, Ilarille ja Markolle.</li>
+        <li><strong>Pidä 10-irian-zona.pdf piilossa unen ajan!</strong> Älä anna sitä Eeville vielä ennen unta. Eevi elää ensin hämmentävän yksityiskohdan radiokonsolilla ja saa vasta herätessä kylmän totuuden käteensä.</li>
+        <li><strong>Tarkoitus:</strong> Uni on aito, tarkentunut tallenne <em>Astian</em> ohjainlevyltä (näiden neljän sotilaan viimeiset hetket Suuressa sodassa). Kesto n. 15-25 min, täsmälleen <strong>2 kierrosta</strong>.</li>
+      </ul>
+    </div>
+
+    <!-- 2. NÄYTTÄMÖN AVAUS -->
+    <div class="blue-box">
+      <div class="box-title">2. Näyttämön avaus (Lue tai kuvaa omin sanoin)</div>
+      <div class="scene-read">
+        "Pimeä, savunhajuinen viestibunkkeri. Ilmanvaihto yskii, valot välkkyvät varavirralla ja radiot rätisevät kuollutta kohinaa. Pääovi on hitsattu kiinni, ja teidän tehtävänne on pitää tämä salattu rele pystyssä vielä kolme minuuttia, jotta evakuointialukset saavat koodit. Sitten kuulette metallin leikkaavan sähinän, mutta se kuuluu väärältä seinältä. He leikkaavat auki huolto-ovea, josta kukaan ulkopuolinen ei voinut tietää."
+      </div>
+    </div>
+
+    <!-- 3. KIERROS 1 & KIERROS 2 -->
+    <div class="two-col" style="flex: 1;">
+      <div class="blue-box">
+        <div class="box-title">3. Kierros 1 · Väijytys & lähetysvalo</div>
+        <ul class="bullet-list">
+          <li><strong>Uhka (DC 13):</strong> 3-4 purppurahaarniskaista sotilasta leikkaa sokean pisteen huolto-oven auki ja heittää savukranaatin. He tietävät tismalleen, missä suojanne ja tulilinjanne ovat.</li>
+          <li><strong>Muut sotilaat (Aledon, Mislie, Ragio):</strong> Taistelevat suojan takana, paikkaavat haavoja ja huutavat viestiupseerille: <em>"Zona, katkaise linja! Lähetä hätäkutsu, meidät on myyty!"</em></li>
+          <li class="red-item"><strong>Jäätävä yksityiskohta (vain Eeville / Zonan konsolilla):</strong> Kun Zona katsoo viestikonsoliaan (tai kypäräradiotaan), <strong>salatun taajuuden vihreä lähetysvalo palaa jo</strong>. Sijaintisignaali on lähtenyt ulos <em>kaksi minuuttia ennen hyökkäystä</em> Zonan omalla upseerikoodilla.</li>
+          <li><strong>Mekaniikka:</strong> Anna pelaajien heittää 5n20 ja polttaa <strong>2×n6 Sisuansa</strong> sekä Kestoja vapaasti. Onnistumiset kaatavat vihollisia ja ostavat sekunteja, mutta ovi ei kestä.</li>
+        </ul>
+      </div>
+
+      <div class="blue-box">
+        <div class="box-title">4. Kierros 2 · Viimeiset hetket & petos</div>
+        <ul class="bullet-list">
+          <li><strong>Murtuma:</strong> Huolto-ovi repeää irti. Valokeilat ja purppurahaarniskat vyöryvät sisään kahdesta suunnasta. Anna kunkin pelaajan kuvata sotilaansa viimeinen teko, huuto tai laukaus.</li>
+          <li><strong>Kolmen sotilaan loppu:</strong> Aledon, Mislie ja Ragio kaatuvat taistellen viimeiseen asti. Kukaan heistä ei ehdi tajuta varmaksi, kuka vuoti sijainnin, vain että joku myi heidät.</li>
+          <li class="red-item"><strong>Zonan viimeinen sekunti:</strong> Purppurahaarniskainen upseeri astuu ruumiiden yli suoraan Zonan eteen ja <strong>pysähtyy puoleksi sekunniksi</strong>. Zona huomaa oman pistoolikätensä laskevan tai jähmettyvän. Anna Eevin sanoa halutessaan viimeinen repliikki (tai hiljaisuus) → upseeri ei vastaa, vaan <strong>ampuu Zonan kylmästi samaan kasaan muiden kanssa</strong>.</li>
+          <li><strong>Kylmä totuus:</strong> Arkkitehtuurin koneisto ei palkinnut petturia.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- 5. HERÄÄMINEN & SIIRTYMÄ PÖYDÄLLE -->
+    <div class="blue-box">
+      <div class="box-title">5. Herääminen, 1n12-Pyhimysheitto ja salainen lappu</div>
+      <div class="two-col">
+        <ul class="bullet-list">
+          <li><strong>Leikkaus:</strong> Mustaa → kaikki neljä heräävät kylmänhikisinä Pöydän karanteenin odotustilassa, nuhjuiset oloasut kädessä.</li>
+          <li><strong>Julkinen 1n12-heitto:</strong> Heitä jakson Pyhimysnoppa näkyvästi pöydälle (kuten tavallista).</li>
+        </ul>
+        <div class="quote-strip">
+          <span class="q-label">Ojenna 10-irian-zona.pdf vain Eeville</span>
+          Laske lappu hiljaa Eevin eteen: <em>"Uusi ääni jäi päähäsi. Valitse 2 tai 3."</em> Muut jäävät ihmettelemään, kuka unessa oli petturi: täydellinen silta Cluedo-laudan vainoharhaan!
+        </div>
+      </div>
+    </div>
+
+    <!-- 6. UNISOTILAIDEN MUISTITAULUKKO -->
+    <div class="blue-box">
+      <div class="box-title">6. Unisotilaat yhdellä silmäyksellä (06-unisotilaat.pdf)</div>
+      <table class="roster-table">
+        <thead>
+          <tr>
+            <th>Sotilas</th>
+            <th>Arvo & rooli</th>
+            <th>Pelaaja</th>
+            <th>Kestot (K/M/T)</th>
+            <th>Ominaisuudet & Sisu</th>
+            <th>Ase</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="zona-row">
+            <td class="soldier-name">Zona</td>
+            <td>Luutnantti · Viestiupseeri</td>
+            <td><strong>Eevi K (Irian)</strong></td>
+            <td>3 / 5 / 4</td>
+            <td>Pers 1n6, Ymm 1n4, Näk 1n4 · 2×n6</td>
+            <td>Sädepistooli (1n6)</td>
+          </tr>
+          <tr>
+            <td class="soldier-name">Aledon</td>
+            <td>Kersantti · Rynnäkköpioneeri</td>
+            <td>Vapaa (Taija/Ilari/Marko)</td>
+            <td>5 / 3 / 4</td>
+            <td>Fys 1n6, Nop 1n4, Näp 1n4 · 2×n6</td>
+            <td>Sädekarbiini (1n6)</td>
+          </tr>
+          <tr>
+            <td class="soldier-name">Mislie</td>
+            <td>Korpraali · Kenttälääkintä</td>
+            <td>Vapaa (Taija/Ilari/Marko)</td>
+            <td>3 / 4 / 5</td>
+            <td>Näp 1n6, Ymm 1n4, Näk 1n4 · 2×n6</td>
+            <td>Sädekarbiini (1n6)</td>
+          </tr>
+          <tr>
+            <td class="soldier-name">Ragio</td>
+            <td>Alikersantti · Tiedusteluampuja</td>
+            <td>Vapaa (Taija/Ilari/Marko)</td>
+            <td>4 / 3 / 5</td>
+            <td>Näk 1n6, Nop 1n4, Fys 1n4 · 2×n6</td>
+            <td>Tarkkuussädekivääri (1n8)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</body>
+</html>

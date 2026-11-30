@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8">
+  <title>Jakso 12: PJ-brief - Itsemurhan anatomia ja ratkaisu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    @page {
+      size: A4 portrait;
+      margin: 0;
+    }
+
+    @media print {
+      body {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Montserrat", "Arial", sans-serif;
+      background: #ffffff;
+      color: #111111;
+      width: 210mm;
+      height: 297mm;
+      overflow: hidden;
+    }
+
+    .page {
+      width: 210mm;
+      height: 297mm;
+      padding: 7.5mm 9.5mm 7.5mm 9.5mm;
+      display: flex;
+      flex-direction: column;
+      gap: 2.5mm;
+      overflow: hidden;
+    }
+
+    .header-row {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      border-bottom: 2px solid #1d439b;
+      padding-bottom: 1.6mm;
+    }
+
+    .main-title {
+      font-size: 16pt;
+      font-weight: 800;
+      color: #c81e1e;
+      text-transform: uppercase;
+      letter-spacing: 0.35px;
+      line-height: 1.05;
+    }
+
+    .header-sub {
+      font-size: 8pt;
+      font-weight: 700;
+      color: #1d439b;
+      text-transform: uppercase;
+      letter-spacing: 0.3px;
+      text-align: right;
+    }
+
+    .blue-box {
+      background: #ffffff;
+      border: 2.1px solid #1d439b;
+      border-radius: 15px;
+      box-shadow: 0 2px 5px rgba(29, 67, 155, 0.18);
+      padding: 2.4mm 3.6mm;
+      display: flex;
+      flex-direction: column;
+      gap: 1.3mm;
+    }
+
+    .red-box {
+      border-color: #c81e1e;
+      box-shadow: 0 2px 5px rgba(200, 30, 30, 0.15);
+    }
+
+    .box-title {
+      font-size: 9.6pt;
+      font-weight: 800;
+      color: #c81e1e;
+      text-transform: uppercase;
+      letter-spacing: 0.25px;
+      line-height: 1.1;
+      border-bottom: 1.2px solid rgba(29, 67, 155, 0.25);
+      padding-bottom: 0.9mm;
+    }
+
+    .red-box .box-title {
+      border-bottom-color: rgba(200, 30, 30, 0.28);
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2.8mm;
+    }
+
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2.4mm;
+    }
+
+    .why-item {
+      background: #fef2f2;
+      border-left: 2.4px solid #c81e1e;
+      border-radius: 0 9px 9px 0;
+      padding: 1.5mm 2.2mm;
+      font-size: 7.3pt;
+      font-weight: 500;
+      line-height: 1.26;
+    }
+
+    .why-item strong {
+      display: block;
+      font-size: 7.1pt;
+      font-weight: 800;
+      color: #c81e1e;
+      text-transform: uppercase;
+      letter-spacing: 0.2px;
+      margin-bottom: 0.35mm;
+    }
+
+    .timeline-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 7.3pt;
+      line-height: 1.26;
+    }
+
+    .timeline-table td {
+      padding: 0.95mm 1.5mm;
+      border-bottom: 1px dashed rgba(29, 67, 155, 0.28);
+      vertical-align: top;
+    }
+
+    .timeline-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .timeline-table tr.key-row td {
+      background: #fef2f2;
+    }
+
+    .time-col {
+      width: 22mm;
+      font-weight: 800;
+      color: #1d439b;
+      white-space: nowrap;
+    }
+
+    .timeline-table tr.key-row .time-col {
+      color: #c81e1e;
+    }
+
+    .bullet-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 1.1mm;
+      font-size: 7.3pt;
+      font-weight: 500;
+      line-height: 1.27;
+    }
+
+    .bullet-list li {
+      padding-left: 2.2mm;
+      border-left: 2px solid #1d439b;
+    }
+
+    .bullet-list li.red-item {
+      border-left-color: #c81e1e;
+      background: #fef2f2;
+      padding: 0.9mm 1.8mm 0.9mm 2.2mm;
+      border-radius: 0 7px 7px 0;
+    }
+
+    .bullet-list strong {
+      color: #1d439b;
+      font-weight: 800;
+    }
+
+    .bullet-list li.red-item strong {
+      color: #c81e1e;
+    }
+
+    .quote-box {
+      background: #f4f7fc;
+      border: 1.3px solid #1d439b;
+      border-radius: 9px;
+      padding: 1.3mm 2.2mm;
+      font-size: 7.2pt;
+      font-weight: 600;
+      line-height: 1.25;
+    }
+
+    .quote-box .q-label {
+      font-size: 6.6pt;
+      font-weight: 800;
+      color: #c81e1e;
+      text-transform: uppercase;
+      letter-spacing: 0.25px;
+      display: block;
+      margin-bottom: 0.3mm;
+    }
+
+    .hints-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2.4mm;
+    }
+
+    .hint-card {
+      background: #f4f7fc;
+      border-top: 2.2px solid #1d439b;
+      border-radius: 0 0 9px 9px;
+      padding: 1.5mm 2.2mm;
+      font-size: 7.2pt;
+      font-weight: 500;
+      line-height: 1.25;
+    }
+
+    .hint-card strong {
+      display: block;
+      font-size: 7pt;
+      font-weight: 800;
+      color: #1d439b;
+      text-transform: uppercase;
+      margin-bottom: 0.35mm;
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <div class="header-row">
+      <div class="main-title">PJ-LAPPU: ITSEMURHAN ANATOMIA</div>
+      <div class="header-sub">Jakso 12 · Murha · Vain pelinjohtajalle</div>
+    </div>
+
+    <!-- 1. MIKSI ITSEMURHA? (PSYKOLOGIA JA MOTIIVI) -->
+    <div class="blue-box red-box">
+      <div class="box-title">1. Miksi Uhrilammas tappoi itsensä? (Vastaus pelaajien "Miksi?" -kysymykseen)</div>
+      <div class="why-grid">
+        <div class="why-item">
+          <strong>Väistämätön teloitus</strong>
+          Erottajien neuvosto sai hänet kiinni sääntöartefaktin laittomasta kaupasta. Seuraavalla syklillä saapuva teloitusryhmä ei anna armeliasta loppua, vaan nöyryyttää ja hävittää petturin.
+        </div>
+        <div class="why-item">
+          <strong>Viimeinen kostonäytelmä</strong>
+          Hän tiesi Pöydän protokollan sokean pisteen: koneisto etsii aina ulkopuolista tappajaa. Lukitsemalla vihamiehensä kartanoon hän pakotti heidät tuhoamaan toisensa yksi kerrallaan.
+        </div>
+        <div class="why-item">
+          <strong>Miksi juuri Irian?</strong>
+          Turhamaisuus ja reilu peli: hän halusi paikalle yhden puolueettoman todistajan ilman kaunaa, jotta edes joku ymmärtäisi hänen viimeisen temppunsa nerokkuuden tai jäisi kertomaan siitä.
+        </div>
+      </div>
+    </div>
+
+    <!-- 2. MINUUTTIAIKAJANA -->
+    <div class="blue-box">
+      <div class="box-title">2. Aukoton minuuttiaikajana (Kuka teki mitä ja milloin)</div>
+      <table class="timeline-table">
+        <tbody>
+          <tr>
+            <td class="time-col">~19:00</td>
+            <td><strong>Ennakkovalmistelu:</strong> Uhrilammas lukee Erottajien neuvoston uhkauskirjeen (jää <strong>Kirjastoon</strong>) ja käy <strong>Viherhuoneen</strong> piilotetulla huoltopäätteellä kytkemässä kartanon lukituksen käynnistymään omien elintoimintojensa pysähtyessä.</td>
+          </tr>
+          <tr>
+            <td class="time-col">20:00-22:45</td>
+            <td><strong>1. näytös (Ruokasali & iltakierrokset):</strong> Valkoinen myrkyttää yömyssyn hitaalla myrkyllä (Uhrilammas jättää juomatta / kaataa osan pois). Vihreä polttaa velkakirjoja Työhuoneessa ja siirtää kelloa 15 min. Punainen murtautuu kassakaapille. Sinappi riitelee Uhrilampaan kanssa Kirjastossa.</td>
+          </tr>
+          <tr>
+            <td class="time-col">22:50</td>
+            <td><strong>Vetäytyminen:</strong> Uhrilammas menee yksin <strong>Työhuoneeseen</strong> ja napsauttaa oven säpin <strong>sisältä kiinni</strong>. Tohtori Purppura siirtyy Biljardihuoneen sähkökaapille (taskussa puhdas, käyttämätön neula).</td>
+          </tr>
+          <tr class="key-row">
+            <td class="time-col">22:55</td>
+            <td><strong>PIMENNYS (2 min) JA KUOLEMA:</strong> Purppura katkaisee sähköt. Yksin pimeässä nojatuolissaan istuva Uhrilammas puristaa oikean kätensä nyrkkiin → <strong>sinettisormuksen</strong> jousikärki pistää omaan kämmenpohjaan. Nopea, äänetön hermomyrkky tappaa 15 sekunnissa. Tyhjä mikroampulli kierähtää nojatuolin ja oikean käden väliin.</td>
+          </tr>
+          <tr class="key-row">
+            <td class="time-col">22:56</td>
+            <td><strong>Automaattilukitus:</strong> Uhrilampaan pulssi pysähtyy → kartanon ulko-ovet lukittuvat äänettömästi. Kukaan ei ehtinyt käydä Työhuoneessa.</td>
+          </tr>
+          <tr>
+            <td class="time-col">22:57</td>
+            <td><strong>Valot palaavat:</strong> Punainen kokeilee Työhuoneen kahvaa (<strong>lukossa sisältä!</strong>) ja pyyhkii sormenjälkensä liinaan. <strong>Juristi Sininen</strong> näkee hiljaisen hälytysvalon, avaa Työhuoneen yleisavaimellaan, löytää ruumiin ja penkoo 10 min omia siirtopapereitaan.</td>
+          </tr>
+          <tr>
+            <td class="time-col">23:07</td>
+            <td><strong>Hälytys:</strong> Sininen laukaisee hälytyksen Aulasta ja julistaa protokollan. Työhuoneen ovi on nyt auki Sinisen jäljiltä (selittää, miksi huone ei enää vaikuta lukitulta!).</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- 3. RUUMIINTARKASTUS & 4. PROTOKOLLAN PURKAMINEN -->
+    <div class="two-col" style="flex: 1;">
+      <div class="blue-box">
+        <div class="box-title">3. Ruumiintarkastus (Mitä pelaajat löytävät)</div>
+        <ul class="bullet-list">
+          <li><strong>Ensisilmäys (ilman heittoa):</strong> Istuu nojatuolissa pää hieman kallellaan, silmät auki, kasvoilla kylmä tyyneys. Ei verta, ei kamppailun jälkiä, ei näkyviä haavoja. Pöydällä puoliksi juotu yömyssylasi.</li>
+          <li class="red-item"><strong>Oikea käsi & sinettisormus (tarkka tutkimus):</strong> Oikea käsi on puristunut tiukkaan nyrkkiin, vaikka muut raajat ovat rennot. Paksun Erottajien sinettisormuksen kiven alla on ontto kammio ja hienomekaaninen jousikärki. Oikean kämmenen / nimettömän sisäpinnassa on yksi tuore, punertava pistosjälki.</li>
+          <li class="red-item"><strong>Mikroampulli (nojatuolin rako):</strong> Istuintyynyn ja oikean käden välissä makaa sormenpään kokoinen, tyhjä kirkas lasiampulli. Se sopii millilleen sormuksen onteloon.</li>
+          <li><strong>Myrkkyjen vertailu:</strong> Yömyssylasin myrkky (Valkoinen) on kitkerää ja hidasta. Kuoleman aiheutti 15 sekunnissa tappava, äänetön Kukoistuksen ajan hermomyrkky. Purppuran neula Biljardihuoneessa on täysin käyttämätön.</li>
+        </ul>
+      </div>
+
+      <div class="blue-box">
+        <div class="box-title">4. Sokea piste ja ovien avaaminen</div>
+        <ul class="bullet-list">
+          <li><strong>Väärän syntipukin luovutus:</strong> Jos kuka tahansa vieras, palvelija tai pelaaja työnnetään ovesta ulos, vartijat ampuvat hänet heti ja irrottavat hänen <em>Sisäinen ääni</em> -implanttinsa vertailua varten.</li>
+        </ul>
+        <div class="quote-box">
+          <span class="q-label">Kaiutin väärän uhrauksen jälkeen</span>
+          <em>"Muistijälki tarkistettu. Ei täsmää uhrin viimeisiin sekunteihin. Veriteko on yhä selvittämättä. Lukitus jatkuu."</em>
+        </div>
+        <ul class="bullet-list">
+          <li class="red-item"><strong>Miten lukitus oikeasti puretaan:</strong> Pelkkä huutaminen <em>"Hän tappoi itsensä!"</em> ei riitä. Pelaajien (Irianin johdolla) on vaadittava <strong>Uhrilampaan oman <em>Sisäinen ääni</em> -implantin</strong> tarkistamista (Aulan päätteen kautta, Purppuran laitteistolla tai luovuttamalla implantti luukulle).</li>
+        </ul>
+        <div class="quote-box">
+          <span class="q-label">Kaiutin oikean ratkaisun jälkeen</span>
+          <em>"Uhrin muistijälki vahvistettu: huone tyhjä, tekijä uhri itse. Ulkopuolinen osapuoli: ei havaittu. Pöydän rauhanprotokolla raukeaa."</em>
+        </div>
+      </div>
+    </div>
+
+    <!-- 5. JOS PELAAJAT JUMIUTUVAT -->
+    <div class="blue-box">
+      <div class="box-title">5. Jos pelaajat jäävät jumiin (3-portainen PJ-ohjaus ilman rautalankaa)</div>
+      <div class="hints-grid">
+        <div class="hint-card">
+          <strong>Taso 1 · Poissuljenta</strong>
+          Kysy ääneen tai Irianin havaintona: <em>"Purppuran neula on puhdas ja Valkoisen myrkky hidasta ja juomatta. Kuka siis ehti tappaa hänet 2 minuutin pimeydessä?"</em>
+        </div>
+        <div class="hint-card">
+          <strong>Taso 2 · Fyysinen yksityiskohta</strong>
+          Nosta esiin oikean käden tiukka nyrkki ja paksu sormus, tai anna Sinisen lipsauttaa: <em>"En minä laukaissut lukitusta. Se oli jo päällä, kun avasin oven yleisavaimella."</em>
+        </div>
+        <div class="hint-card">
+          <strong>Taso 3 · Kaiuttimen sanamuoto</strong>
+          Väärän uhrauksen jälkeen (tai Aulan pääteohjeessa) korosta sanoja <em>"ei täsmää uhrin viimeisiin sekunteihin"</em>. Totuus on uhrin omassa päässä.
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

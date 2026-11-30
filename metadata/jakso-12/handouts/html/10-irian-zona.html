@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8">
+  <title>Jakso 12: Kapinan riveissä taistellut - Luutnantti Zona</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    @page {
+      size: A4 portrait;
+      margin: 0;
+    }
+
+    @media print {
+      body {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Montserrat", "Arial", sans-serif;
+      background: #ffffff;
+      color: #111111;
+      width: 210mm;
+      height: 297mm;
+      overflow: hidden;
+    }
+
+    .page {
+      width: 210mm;
+      height: 297mm;
+      padding: 10mm 11.5mm 10mm 11.5mm;
+      display: flex;
+      flex-direction: column;
+      gap: 4mm;
+      overflow: hidden;
+    }
+
+    .header-row {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 6mm;
+      border-bottom: 2px solid #1d439b;
+      padding-bottom: 2.6mm;
+    }
+
+    .identity-block {
+      width: 66mm;
+      padding-top: 0.5mm;
+    }
+
+    .char-name {
+      font-size: 19pt;
+      font-weight: 800;
+      color: #111111;
+      line-height: 1.05;
+    }
+
+    .player-meta {
+      font-size: 8.8pt;
+      font-weight: 600;
+      color: #1d439b;
+      margin-top: 1mm;
+    }
+
+    .title-block {
+      flex: 1;
+      text-align: right;
+    }
+
+    .main-title {
+      font-size: 17.5pt;
+      font-weight: 800;
+      color: #c81e1e;
+      letter-spacing: 0.35px;
+      text-transform: uppercase;
+      line-height: 1.08;
+      margin-bottom: 1.2mm;
+    }
+
+    .main-subtitle {
+      font-size: 8.8pt;
+      font-weight: 700;
+      color: #1d439b;
+      text-transform: uppercase;
+      letter-spacing: 0.3px;
+    }
+
+    .blue-box {
+      background: #ffffff;
+      border: 2.4px solid #1d439b;
+      border-radius: 18px;
+      box-shadow: 0 2.5px 7px rgba(29, 67, 155, 0.2);
+      padding: 4.2mm 5.2mm;
+      display: flex;
+      flex-direction: column;
+      gap: 2.2mm;
+    }
+
+    .red-box {
+      border-color: #c81e1e;
+      box-shadow: 0 2.5px 7px rgba(200, 30, 30, 0.16);
+    }
+
+    .section-heading {
+      font-size: 11.8pt;
+      font-weight: 800;
+      color: #c81e1e;
+      text-transform: uppercase;
+      letter-spacing: 0.3px;
+      line-height: 1.12;
+      border-bottom: 1.4px solid rgba(29, 67, 155, 0.26);
+      padding-bottom: 1.4mm;
+    }
+
+    .red-box .section-heading {
+      border-bottom-color: rgba(200, 30, 30, 0.28);
+    }
+
+    .intro-text {
+      font-size: 9.2pt;
+      font-weight: 500;
+      line-height: 1.46;
+      color: #111111;
+    }
+
+    .choice-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 2.4mm;
+      flex: 1;
+    }
+
+    .choice-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 3mm;
+      padding: 2mm 2.8mm;
+      background: #f4f7fc;
+      border-left: 2.6px solid #1d439b;
+      border-radius: 0 10px 10px 0;
+    }
+
+    .checkbox {
+      width: 4.5mm;
+      height: 4.5mm;
+      min-width: 4.5mm;
+      border: 2px solid #c81e1e;
+      border-radius: 3px;
+      background: #ffffff;
+      margin-top: 0.5mm;
+    }
+
+    .choice-body {
+      font-size: 8.8pt;
+      font-weight: 500;
+      line-height: 1.38;
+      color: #111111;
+    }
+
+    .choice-title {
+      font-weight: 800;
+      color: #1d439b;
+      display: block;
+      margin-bottom: 0.4mm;
+      font-size: 9pt;
+    }
+
+    .whisper-box {
+      background: #fef2f2;
+      border-left: 3px solid #c81e1e;
+      border-radius: 0 10px 10px 0;
+      padding: 2.5mm 3.4mm;
+      font-size: 9pt;
+      font-weight: 600;
+      font-style: italic;
+      color: #111111;
+      line-height: 1.4;
+    }
+
+    .rule-note {
+      font-size: 8.6pt;
+      font-weight: 600;
+      color: #1d439b;
+      line-height: 1.4;
+    }
+
+    .footer-note {
+      font-size: 8pt;
+      font-weight: 700;
+      color: #c81e1e;
+      text-align: center;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <div class="header-row">
+      <div class="identity-block">
+        <div class="char-name">Irian</div>
+        <div class="player-meta">Pelaaja: Eevi K · Vain sinulle</div>
+      </div>
+      <div class="title-block">
+        <div class="main-title">KAPINAN RIVEISSÄ TAISTELLUT</div>
+        <div class="main-subtitle">Luutnantti Zona · Viestiupseeri · Suuren sodan kaiku</div>
+      </div>
+    </div>
+
+    <div class="blue-box red-box">
+      <div class="section-heading">Kuka päässäsi puhuu</div>
+      <p class="intro-text">
+        Tunnet hänet nyt. Uusi ääni päässäsi ei ole haalea kaiho, vaan terävä ja katkera läsnäolo: alun unen <strong>Luutnantti Zona</strong>, kapinan viestiupseeri.
+      </p>
+      <p class="intro-text">
+        Hän ei kaivannut tanssia eikä rauhallista unta. Sodan loppuvaiheessa hän petti kapinan ja yritti pysäyttää sen. Hän ei ymmärrä, mikä järki on repiä maailmaa kappaleiksi, ja katsoessaan nyt sinun silmiesi läpi <em>Aamunkoita</em>, liittolaisiasi ja tätä uutta kapinaa hän haluaa yhden asian: <strong>lopettaa tämän kaiken näille sijoilleen, ennen kuin taivas palaa taas.</strong>
+      </p>
+    </div>
+
+    <div class="blue-box" style="flex: 1;">
+      <div class="section-heading">Miksi hän petti kapinan ja haluaa sammuttaa sen nyt? (Valitse 2 tai 3)</div>
+      <ul class="choice-list">
+        <li class="choice-item">
+          <span class="checkbox"></span>
+          <div class="choice-body">
+            <span class="choice-title">Hän kuuli siviilien hätäkanavat.</span>
+            Viestiupseerina hän kuunteli evakuointialusten avunhuutoja ja kapinajohdon käskyä jättää ne vastaamatta harhautuksen nimissä. Vapaus, joka vaatii viattomien polttamista elävältä, ei ole minkään arvoinen.
+          </div>
+        </li>
+        <li class="choice-item">
+          <span class="checkbox"></span>
+          <div class="choice-body">
+            <span class="choice-title">Hän luki Meripihkan salatut käskyt.</span>
+            Hän tajusi, ettei kapinalla ollut minkäänlaista suunnitelmaa sodan jälkeiselle päivälle, vain halu polttaa vanha maailma tuhkaksi. Ruma järjestys, jossa ihmiset pysyvät hengissä, on parempi kuin savuava tyhjyys.
+          </div>
+        </li>
+        <li class="choice-item">
+          <span class="checkbox"></span>
+          <div class="choice-body">
+            <span class="choice-title">Hän kyllästyi lähettämään omiaan kuolemaan.</span>
+            Hänen tehtävänsä oli välittää rynnäkkökäskyt nuorille sotilaille, joiden hän tiesi kuolevan minuuteissa. Kun viimeinen tuttu ääni vaikeni radiossa, hän päätti katkaista ketjun ainoalla näkemällään tavalla.
+          </div>
+        </li>
+        <li class="choice-item">
+          <span class="checkbox"></span>
+          <div class="choice-body">
+            <span class="choice-title">Hän näki Arkkitehtuurin laskevan kaiken etukäteen.</span>
+            Jokainen kapinan "voitto" oli pelkkä viivytystaistelu, joka maksoi tuhansia henkiä ja kiristi Tyrannin otetta. Hän vuoti sijaintitiedot viholliselle, koska nopea antautuminen säästää enemmän ihmisiä kuin loputon teurastus.
+          </div>
+        </li>
+        <li class="choice-item">
+          <span class="checkbox"></span>
+          <div class="choice-body">
+            <span class="choice-title">Hän menetti omat läheisensä kapinan käsiin.</span>
+            Hänen perheensä kuoli asemalla, jonka kapina uhrasi kylmästi pelinappulana. Sen jälkeen hänellä oli jäljellä enää yksi päämäärä: sammuttaa tämä sota, vaikka Tyranni jäisi voitolle.
+          </div>
+        </li>
+        <li class="choice-item">
+          <span class="checkbox"></span>
+          <div class="choice-body">
+            <span class="choice-title">Hän näkee nykyisen Kynnyksen elossa.</span>
+            Hän katsoo silmiesi läpi tätä rähjäistä, epäreilua maailmaa ja näkee sen olevan yhä pystyssä vain siksi, että sota loppui. Hän uskoo aidosti pelastavansa ihmishenkiä pysäyttämällä sinut ja toverisi nyt.
+          </div>
+        </li>
+      </ul>
+    </div>
+
+    <div class="blue-box">
+      <div class="section-heading">Mitä hän haluaa sinulta</div>
+      <p class="intro-text">
+        Hän ei pakota sinua toimimaan mitenkään. Sinä päätät edelleen itse jokaisesta teostasi. Olet kuitenkin kipeän tietoinen hänen kylmästä, järkevästä läsnäolostaan joka kerta, kun näet toveriesi sytyttävän uutta tulta:
+      </p>
+      <div class="whisper-box">
+        "Älä pelasta heitä. Älä suojele heitä. Anna tämän loppua tähän."
+      </div>
+      <p class="rule-note">
+        Et osaa kertoa tästä henkilöstä muille, ellei joku toinen jaa samaa ymmärrystä omasta tilastaan ja tilanteestaan.
+      </p>
+    </div>
+
+    <div class="footer-note">Pidä tämä paperi piilossa muilta pelaajilta · Jaetaan alun unen jälkeen</div>
+  </div>
+</body>
+</html>
