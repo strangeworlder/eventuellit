@@ -20,6 +20,10 @@ describe("buildDocumentTitle", () => {
     expect(buildDocumentTitle("/ruleset/maailma/perus-asiat")).toBe(
       "Eventuellit: Säännöt - Maailma / Perus Asiat",
     );
+    expect(buildDocumentTitle("/world/pyhimykset")).toBe("Eventuellit: Maailma - Pyhimykset");
+    expect(buildDocumentTitle("/world/pyhimykset/12")).toBe(
+      "Eventuellit: Maailma - Pyhimykset / 12",
+    );
   });
 
   test("normalizes unknown route segments and decodes url values", () => {

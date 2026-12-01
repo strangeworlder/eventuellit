@@ -6,6 +6,7 @@ import { FieldError } from "@repo/ui/components/FieldError";
 import { Input } from "@repo/ui/components/Input";
 import { Stack } from "@repo/ui/components/Layout";
 import { useMemo, useState } from "react";
+import { Link as RouterLink } from "react-router-dom";
 import { useUpdateEpisode } from "../api/episodes";
 import type { Session } from "../api/sessions";
 import { isValidTyrannyRoll, parseTyrannyRollsInput } from "./tyranny-rolls";
@@ -105,19 +106,26 @@ export function TyrannyRollBadge({
       >
         {keyedRolls.length > 0 ? (
           keyedRolls.map(({ key, roll }, index) => (
-            <DiceIcon
+            <RouterLink
               key={key}
-              faces={DICE_FACES}
-              value={roll}
-              size="lg"
-              active
-              hideValue={false}
+              to={`/world/pyhimykset/${encodeURIComponent(roll)}`}
               aria-label={
                 keyedRolls.length === 1
-                  ? `Tyrannian noppa: ${roll}`
-                  : `Tyrannian noppa ${index + 1}: ${roll}`
+                  ? `Tyrannian noppa ${roll} — avaa pyhimyksen sivu`
+                  : `Tyrannian noppa ${index + 1} (${roll}) — avaa pyhimyksen sivu`
               }
-            />
+              title={`Avaa pyhimyksen ${roll} kuulopuhesivu`}
+              className="rounded-sm no-underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--theme-primary)] focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--theme-bg)]"
+            >
+              <DiceIcon
+                faces={DICE_FACES}
+                value={roll}
+                size="lg"
+                active
+                hideValue={false}
+                aria-hidden="true"
+              />
+            </RouterLink>
           ))
         ) : (
           <DiceIcon

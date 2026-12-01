@@ -10,6 +10,10 @@ export interface WorldCategory {
    * straight to the first entry. Use for categories with a rich hub landing (e.g. faktiot).
    */
   useHubIndex?: boolean;
+  /**
+   * Optional custom caption shown on the World Hub card instead of the markdown article count.
+   */
+  countLabel?: string;
 }
 
 /**
@@ -41,5 +45,13 @@ export const worldCategories: WorldCategory[] = [
     description: "Kynnyksen vaikuttajat, virkamiehet, toisinajattelijat ja alamaailman toimijat.",
     icon: "player-character",
     useHubIndex: true,
+  },
+  {
+    id: "pyhimykset",
+    title: "Pyhimykset",
+    description: "Syklin entiteettien tunnetut nimet, esiintymisjaksot ja miehistön kuulopuheet.",
+    icon: "sparkles",
+    useHubIndex: true,
+    countLabel: "Kuulopuhearkisto",
   },
 ];

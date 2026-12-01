@@ -26,6 +26,7 @@ import {
   useSearchParams,
 } from "react-router-dom";
 import { worldCategories } from "./categories";
+import { SaintDetail, SaintsIndex, SaintsLayout } from "./components/SaintsSection";
 import { type StationConnectionNode, StationConnections } from "./components/StationConnections";
 import { stationConnections } from "./connections";
 import { type factions, getFactionById, getHybridFactions } from "./factions";
@@ -260,7 +261,8 @@ function WorldHub({ basePath }: { basePath: string }) {
                     <CardContent>
                       <Text className="mb-3">{category.description}</Text>
                       <Text variant="caption" className="text-sm">
-                        {count} {count === 1 ? "artikkeli" : "artikkelia"}
+                        {category.countLabel ??
+                          `${count} ${count === 1 ? "artikkeli" : "artikkelia"}`}
                       </Text>
                     </CardContent>
                   </a>
@@ -1714,9 +1716,15 @@ function AppRoutes() {
         />
       </Route>
 
+      {/* Pyhimykset routes — dynamic DB-backed rumor archive */}
+      <Route path="pyhimykset" element={<SaintsLayout basePath={basePath} />}>
+        <Route index element={<SaintsIndex basePath={basePath} />} />
+        <Route path=":rollCode" element={<SaintDetail basePath={basePath} />} />
+      </Route>
+
       {/* All other category routes */}
       {worldCategories
-        .filter((c) => c.id !== "faktiot" && c.id !== "hahmot")
+        .filter((c) => c.id !== "faktiot" && c.id !== "hahmot" && c.id !== "pyhimykset")
         .map((category) => {
           const categoryEntries = entriesForCategory(category.id);
 

@@ -82,6 +82,33 @@
 
 ---
 
+## 1D. Päivitetty totuus ja tilanne Sessioon 2 (2.12.2026)
+
+1. sessiossa improvisoidut käänteet korvaavat vanhat ennakko-oletukset seuraavilta osin. **Lopullinen totuus on edelleen itsemurha.**
+
+* **Aloitus (2. session ensimmäiset 15 min):**
+  1. **Jusukin karvasmanteliomena:** Jusuk on vasta puraissut (ei niellyt) Keittiöstä löytämästään aidosta omenasta. Välitön mahdollisuus sylkäistä pois ja saada Irianin (Välskäri) ensiapua.
+  2. **Syyllisyyskorttien `+0`-jako:** Kaikki pelaajat saivat 1. sessiossa vain `+1` tai `+2` -kortteja. Jaa nyt jokaiselle **`+0`-kortti**: kukaan pelaajista ei yllä `+3`:een, mutta jokainen pysyy varmana, että joku toinen ryhmästä on murhaaja.
+* **Kultakruunun sinettisormus (Murha-aseen paljastuminen):**
+  * Pakollinen Uhrilammas on **Kultakruunun poika (Yunen velipuoli)** ja Irianin vanha heimolaistuttava.
+  * Kun **Irian** (tai Yume) näyttää ruumiin kädestä paljastunutta **Kultakruunun sinettisormusta Yunelle**, Yune tunnistaa välittömästi isänsä suvun salaisuuden: sormuksen kiven alla on ontto kammio ja hienomekaaninen jousikärki ("viimeisen ulospääsyn sormus"). Sormus on murha-ase, jolla Uhrilammas pisti itseään nopealla, sekunneissa tappavalla hermomyrkyllä yksin pimeässä.
+* **1. session johtolankojen aukottomat selitykset:**
+  * **Käsirysyn jäljet Uhrilampaassa:** **Eversti Sinappi** riiteli ja otti fyysisesti yhteen Uhrilampaan kanssa juuri ennen sähkökatkoa (Uhrilammas puolustautui ennen kuin Sinappi rymisteli ulos).
+  * **Lakikirja-korvakoru pimeässä käytävällä:** **Juristi Sininen** oli pimeässä pakenemassa Työhuoneelta penkomasta omia siirtopapereitaan, törmäsi Irianiin ja menetti toisen korvakorunsa. Paniikissa hän riisui toisenkin korviksen ja valehteli lainanneensa ne Neiti Punaiselle (Punainen kiistää lainauksen!).
+  * **Myrkytetty omena ja kadonnut viskipullo:** **Keittiömestari Valkoinen** myrkytti syanidilla ensin omenan Uhrilammasta varten. Kun Yune kävi keittiössä ja Valkoinen tajusi Yunen ja Uhrilampaan yhteyden (sekä Uhrilampaan heikkouden alkoholiin), hän tajusi viskin olevan parempi tapa ja unohti myrkytetyn omenan keittiöön, mistä Jusuk sattumalta nappasi sen. Uhrilammas ei koskaan juonut viskilasistaan.
+  * **Neiti Punainen & Yumen alibi:** Punainen oli oikeasti Uhrilampaan rakastaja ja käytti salakäytävää kassakaapille (ja vei/rikkoi lukon). Yumella on pimennyksen hetkellä pitävä alibi Valkoisen kanssa.
+  * **Jäljellä olevat itsemurhatodisteet (löydettävissä 2. sessiossa):**
+    1. **Kultakruunun sinettisormus (Yunen tunnistus)** + tuore pistosjälki + tyhjä mikroampulli nojatuolin/työpöydän raossa.
+    2. **Viherhuone:** Piilotetun huoltopäätteen loki todistaa kartanon kuolemantuomiolukituksen kytketyksi Uhrilampaan elintoimintopulssiin *jo ennen päivällistä*.
+    3. **Kirjasto:** Erottajien neuvoston salainen kirje (päivätty ennen vieraiden tuloa) todistaa sääntöartefaktipetoksen paljastuneen ja teloitusryhmän saapuvan seuraavalla syklillä.
+    4. **Biljardihuone:** Tohtori Purppura laukaisi pimennyksen sähkökaapista, mutta hänen pöydän alle piilottamansa neula on täysin puhdas ja käyttämätön.
+* **Kaksi aktiivista Pyhimystä (Harmonia & Aksios):**
+  * **Vaara 2: Harmonia:** Taivuttaa kartanoa korostetun genrenmukaiseksi (Agatha Christie -salongin loppupalaveri, saippuasarja, kungfu, satukliseet) ja avaa kirkkaushetkiä *Kapinan riveissä taistellut* -hahmoille (**Irian** = Zona, **Jusuk** = Ragio).
+  * **Vaara 8: Aksios (jo tasolla 5!):** Romahduttaa todennäköisyydet (`0 % / 100 %`) ja luo tappavan aikapaineen ratkaista murha ja avata ovet ennen kuin Aksios saapuu saliin.
+* **Lopetus:** Väärän syntipukin luovuttaminen ulos ei avaa ovia (*"Muistijälki tarkistettu. Ei täsmää uhrin viimeisiin sekunteihin. Lukitus jatkuu."*). Ovet aukeavat vasta, kun ryhmä todistaa itsemurhan ja vaatii **Uhrilampaan oman *Sisäinen ääni* -implantin** tarkistamista.
+
+---
+
 ## 2. Pelaajahahmot ja tulenarat kytkökset
 
 | Hahmo (Pelaaja) | Houkutin Pöydälle | Rankka murhasyy / Rooli | Tulenarat NPC-kytkökset |
@@ -186,3 +213,4 @@
 9. [09-pj-itsemurha.pdf](file:///c:/Users/alvan/event/metadata/jakso-12/handouts/pdf/09-pj-itsemurha.pdf): PJ:n 1-sivuinen lappu itsemurhan aikajanasta, ruumiintarkastuksesta ja protokollan purkamisesta
 10. [10-irian-zona.pdf](file:///c:/Users/alvan/event/metadata/jakso-12/handouts/pdf/10-irian-zona.pdf): Eevin salainen *Kapinan riveissä taistellut* -lappu (Luutnantti Zona, jaetaan alun unen jälkeen)
 11. [11-pj-uni.pdf](file:///c:/Users/alvan/event/metadata/jakso-12/handouts/pdf/11-pj-uni.pdf): PJ:n 1-sivuinen ohjelappu alun unen vetämiseen (2 kierrosta, Zonan petos ja ajoitus)
+12. [12-pj-sessio-2.pdf](file:///c:/Users/alvan/event/metadata/jakso-12/handouts/pdf/12-pj-sessio-2.pdf): PJ:n päivitetty 1-sivuinen pääkooste 2. sessioon (2.12.2026) 1. session käänteiden pohjalta

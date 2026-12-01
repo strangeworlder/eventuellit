@@ -13,6 +13,7 @@ import { MonkPowersModule } from "./monk-powers/monk-powers.module";
 import { NotificationsModule } from "./notifications/notifications.module";
 import { ReadingItemsModule } from "./reading-items/reading-items.module";
 import { ReadingProgressModule } from "./reading-progress/reading-progress.module";
+import { SaintsModule } from "./saints/saints.module";
 import { SessionRecapsModule } from "./session-recaps/session-recaps.module";
 import { SessionsModule } from "./sessions/sessions.module";
 import { ShipModule } from "./ship/ship.module";
@@ -38,6 +39,7 @@ import { UsersModule } from "./users/users.module";
     MissionVotesModule,
     MonkPowersModule,
     ShipModule,
+    SaintsModule,
   ],
 })
 export class AppModule {}

@@ -14,6 +14,9 @@ const TOP_LEVEL_ROUTE_TITLES: Record<string, string> = {
 /** Human-readable titles for world sub-route segments (category ids). */
 const WORLD_CATEGORY_TITLES: Record<string, string> = {
   kynnys: "Kynnys",
+  faktiot: "Faktiot",
+  hahmot: "Henkilöt",
+  pyhimykset: "Pyhimykset",
 };
 
 const SHIP_SECTION_TITLES: Record<string, string> = {

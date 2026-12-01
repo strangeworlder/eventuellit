@@ -505,3 +505,40 @@ export const shipDowntimeTurns = pgTable(
     ),
   }),
 );
+
+// ─── Pyhimykset (Saints Rumor Archive) ────────────────────────────────────────
+
+export const saints = pgTable("saints", {
+  id: serial("id").primaryKey(),
+  rollCode: text("roll_code").unique().notNull(), // 1–12 or A–Ö
+  name: text("name"),
+  createdAt: timestamp("created_at").defaultNow().notNull(),
+  updatedAt: timestamp("updated_at").defaultNow().notNull(),
+});
+
+export const saintNotes = pgTable(
+  "saint_notes",
+  {
+    id: serial("id").primaryKey(),
+    saintRollCode: text("saint_roll_code")
+      .references(() => saints.rollCode, { onDelete: "cascade" })
+      .notNull(),
+    userId: integer("user_id")
+      .references(() => users.id, { onDelete: "cascade" })
+      .notNull(),
+    characterId: integer("character_id").references(() => characters.id, {
+      onDelete: "set null",
+    }),
+    authorSignature: text("author_signature").notNull(),
+    episodeId: integer("episode_id").references(() => episodes.id, {
+      onDelete: "set null",
+    }),
+    title: text("title"),
+    content: text("content").notNull(),
+    createdAt: timestamp("created_at").defaultNow().notNull(),
+    updatedAt: timestamp("updated_at").defaultNow().notNull(),
+  },
+  (t) => ({
+    rollCreatedIdx: index("saint_notes_roll_created_idx").on(t.saintRollCode, t.createdAt),
+  }),
+);

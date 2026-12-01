@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8">
+  <title>Jakso 12: PJ-kooste - Sessio 2 (2.12.2026)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    @page {
+      size: A4 portrait;
+      margin: 0;
+    }
+
+    @media print {
+      body {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Montserrat", "Arial", sans-serif;
+      background: #ffffff;
+      color: #111111;
+      width: 210mm;
+      height: 297mm;
+      overflow: hidden;
+    }
+
+    .page {
+      width: 210mm;
+      height: 297mm;
+      padding: 7.5mm 9.5mm 7.5mm 9.5mm;
+      display: flex;
+      flex-direction: column;
+      gap: 2.5mm;
+      overflow: hidden;
+    }
+
+    .header-row {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      border-bottom: 2px solid #1d439b;
+      padding-bottom: 1.5mm;
+    }
+
+    .main-title {
+      font-size: 16pt;
+      font-weight: 800;
+      color: #c81e1e;
+      text-transform: uppercase;
+      letter-spacing: 0.35px;
+      line-height: 1.05;
+    }
+
+    .header-sub {
+      font-size: 7.8pt;
+      font-weight: 700;
+      color: #1d439b;
+      text-transform: uppercase;
+      letter-spacing: 0.3px;
+      text-align: right;
+    }
+
+    .blue-box {
+      background: #ffffff;
+      border: 2.1px solid #1d439b;
+      border-radius: 15px;
+      box-shadow: 0 2px 5px rgba(29, 67, 155, 0.18);
+      padding: 2.4mm 3.5mm;
+      display: flex;
+      flex-direction: column;
+      gap: 1.3mm;
+    }
+
+    .red-box {
+      border-color: #c81e1e;
+      box-shadow: 0 2px 5px rgba(200, 30, 30, 0.16);
+    }
+
+    .box-title {
+      font-size: 9.4pt;
+      font-weight: 800;
+      color: #c81e1e;
+      text-transform: uppercase;
+      letter-spacing: 0.25px;
+      line-height: 1.1;
+      border-bottom: 1.2px solid rgba(29, 67, 155, 0.25);
+      padding-bottom: 0.9mm;
+    }
+
+    .red-box .box-title {
+      border-bottom-color: rgba(200, 30, 30, 0.28);
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2.6mm;
+    }
+
+    .three-col {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2.2mm;
+    }
+
+    .bullet-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 1.1mm;
+      font-size: 7.3pt;
+      font-weight: 500;
+      line-height: 1.26;
+    }
+
+    .bullet-list li {
+      padding-left: 2.2mm;
+      border-left: 2px solid #1d439b;
+    }
+
+    .bullet-list li.red-item {
+      border-left-color: #c81e1e;
+      background: #fef2f2;
+      padding: 0.95mm 1.8mm 0.95mm 2.2mm;
+      border-radius: 0 7px 7px 0;
+    }
+
+    .bullet-list strong {
+      color: #1d439b;
+      font-weight: 800;
+    }
+
+    .bullet-list li.red-item strong {
+      color: #c81e1e;
+    }
+
+    .clue-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 7.25pt;
+      line-height: 1.25;
+    }
+
+    .clue-table td {
+      padding: 0.95mm 1.5mm;
+      border-bottom: 1px dashed rgba(29, 67, 155, 0.28);
+      vertical-align: top;
+    }
+
+    .clue-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .clue-table tr.hl td {
+      background: #fef2f2;
+    }
+
+    .clue-key {
+      width: 38mm;
+      font-weight: 800;
+      color: #1d439b;
+      white-space: nowrap;
+    }
+
+    .clue-table tr.hl .clue-key {
+      color: #c81e1e;
+    }
+
+    .mini-card {
+      background: #f4f7fc;
+      border-top: 2.2px solid #1d439b;
+      border-radius: 0 0 9px 9px;
+      padding: 1.5mm 2.1mm;
+      font-size: 7.2pt;
+      font-weight: 500;
+      line-height: 1.25;
+    }
+
+    .mini-card.red-card {
+      background: #fef2f2;
+      border-top-color: #c81e1e;
+    }
+
+    .mini-card strong {
+      display: block;
+      font-size: 7pt;
+      font-weight: 800;
+      color: #1d439b;
+      text-transform: uppercase;
+      margin-bottom: 0.35mm;
+    }
+
+    .mini-card.red-card strong {
+      color: #c81e1e;
+    }
+
+    .quote-strip {
+      background: #f4f7fc;
+      border: 1.3px solid #1d439b;
+      border-radius: 9px;
+      padding: 1.3mm 2.2mm;
+      font-size: 7.2pt;
+      font-weight: 600;
+      line-height: 1.25;
+    }
+
+    .quote-strip .q-label {
+      font-size: 6.5pt;
+      font-weight: 800;
+      color: #c81e1e;
+      text-transform: uppercase;
+      letter-spacing: 0.25px;
+      display: block;
+      margin-bottom: 0.25mm;
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <div class="header-row">
+      <div class="main-title">PJ-KOOSTE: SESSIO 2 (PÄIVITETTY TOTUUS)</div>
+      <div class="header-sub">Jakso 12 · Murha · 2.12.2026 · Vain pelinjohtajalle</div>
+    </div>
+
+    <!-- 1. ALOITUS (0-15 MIN) & KULTAKRUUNUN SINETTISORMUS -->
+    <div class="two-col">
+      <div class="blue-box">
+        <div class="box-title">1. Aloitus (0-15 min) · Omena & +0-kortit</div>
+        <ul class="bullet-list">
+          <li class="red-item"><strong>Jusukin karvasmanteliomena:</strong> Jusuk on vasta puraissut, ei niellyt! Välitön sylkäisy ja tarvittaessa Irianin (Välskäri) apu. Rasiasta löytynyt kuva (Valkoisen tytär + Jusuk kaulakkain) on Jusukin taskussa.</li>
+          <li><strong>+0-syyllisyyskorttien jako:</strong> Jokainen sai 1. sessiossa vain +1 tai +2. Anna nyt <strong>jokaiselle +0-kortti</strong>: kukaan ei yllä +3:een, mutta kaikki luulevat jonkun muun olevan murhaaja!</li>
+          <li><strong>Aloituspaikat:</strong> Jusuk Keittiössä (omena); Yune Tanssisalissa (salakäytävä juuri auennut, Punainen murtunut); Irian sähköjen kimpussa; Yume käytävällä.</li>
+        </ul>
+      </div>
+
+      <div class="blue-box red-box">
+        <div class="box-title">2. Pääkäänne · Kultakruunun sinettisormus</div>
+        <ul class="bullet-list">
+          <li class="red-item"><strong>Totuus pysyy itsemurhana:</strong> Pakollinen Uhrilammas (Kultakruunun poika, Yunen velipuoli) tappoi itsensä pimeässä Työhuoneessa vetääkseen vihamiehensä mukanaan Pöydän lukitukseen.</li>
+          <li class="red-item"><strong>Yunen oivallus (Murha-ase!):</strong> Heti kun Irian (tai Yume) näyttää <strong>Kultakruunun sinettisormusta Yunelle</strong>, Yune tunnistaa isänsä suvun salaisuuden: kiven alla on ontto kammio ja jousitoiminen myrkkyneula ("viimeisen ulospääsyn sormus").</li>
+          <li><strong>Kytkentä pistosjälkeen:</strong> Sormuksen jousikärki vastaa millilleen uhrin pistosjälkeä ja sekunneissa tappanutta hermomyrkkyä.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- 3. 1. SESSION JOHTOLANKOJEN AUKOTTOMAT SELITYKSET -->
+    <div class="blue-box">
+      <div class="box-title">3. Aukottomat selitykset 1. session johtolangoille (ei ristiriitoja!)</div>
+      <table class="clue-table">
+        <tbody>
+          <tr>
+            <td class="clue-key">Käsirysyn jäljet</td>
+            <td><strong>Eversti Sinappi</strong> riiteli ja otti fyysisesti yhteen Uhrilampaan kanssa juuri ennen pimennystä (Uhrilammas puolustautui ennen kuin Sinappi rymisteli ulos).</td>
+          </tr>
+          <tr>
+            <td class="clue-key">Lakikirja-korvakoru</td>
+            <td><strong>Juristi Sininen</strong> pakeni pimeässä Työhuoneelta penkomasta omia siirtopapereitaan, törmäsi Irianiin ja menetti toisen korviksen. Hän riisui toisenkin ja valehteli lainanneensa ne Punaiselle (<strong>Punainen kiistää heti!</strong>).</td>
+          </tr>
+          <tr class="hl">
+            <td class="clue-key">Omena & viskipullo</td>
+            <td><strong>Keittiömestari Valkoinen</strong> myrkytti syanidilla <em>ensin omenan</em> Uhrilammasta varten. Kun Yune kävi keittiössä ja Valkoinen tajusi Yunen ja Uhrilampaan yhteyden (sekä uhrin heikkouden alkoholiin), hän tajusi viskin olevan parempi ja unohti omenan keittiöön. Uhrilammas ei juonut viskiä.</td>
+          </tr>
+          <tr>
+            <td class="clue-key">Sähkökatko & neula</td>
+            <td><strong>Tohtori Purppura</strong> katkaisi sähköt <strong>Biljardihuoneen</strong> sähkökaapista päästäkseen arkistonsa perään. Hänen pöydän alle kätkemänsä neula on <em>täysin puhdas ja käyttämätön</em>.</td>
+          </tr>
+          <tr>
+            <td class="clue-key">Takka, lukko & kello</td>
+            <td><strong>Herra Vihreä</strong> poltti velkakirjoja Työhuoneen takassa ja siirsi Oleskeluhuoneen kelloa 15 min. <strong>Neiti Punainen</strong> (uhrin salainen rakastaja) käytti salakäytävää kassakaapille. <strong>Yumella</strong> on pitävä alibi pimennyksestä Valkoisen kanssa.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- 4. JÄLJELLÄ OLEVAT ITSEMURHATODISTEET (3 AVAINHUONETTA) -->
+    <div class="blue-box red-box">
+      <div class="box-title">4. Kolme lopullista itsemurhatodistetta (löydettävissä 2. sessiossa)</div>
+      <div class="three-col">
+        <div class="mini-card red-card">
+          <strong>1. Sormus (Yune & Työhuone)</strong>
+          Yune paljastaa Kultakruunun sinettisormuksen kätketyn jousikärjen. Tyhjä lasinen mikroampulli löytyy yhä nojatuolin/pöydän raosta.
+        </div>
+        <div class="mini-card red-card">
+          <strong>2. Loki (Viherhuone)</strong>
+          Piilotetun huoltopäätteen loki todistaa kartanon kuolemantuomiolukituksen kytketyksi Uhrilampaan elintoimintopulssiin <em>jo ennen päivällistä</em>.
+        </div>
+        <div class="mini-card red-card">
+          <strong>3. Motiivi (Kirjasto)</strong>
+          Erottajien neuvoston salainen kirje (päivätty ennen vieraiden tuloa): sääntöartefaktipetos on paljastunut ja teloitusryhmä saapuu seuraavalla syklillä.
+        </div>
+      </div>
+    </div>
+
+    <!-- 5. KAKSI PYHIMYSTÄ & 6. LOPETUS JA SOKEAN PISTEEN MURTAMINEN -->
+    <div class="two-col" style="flex: 1;">
+      <div class="blue-box">
+        <div class="box-title">5. Kaksi Pyhimystä pelissä</div>
+        <ul class="bullet-list">
+          <li><strong>Vaara 2 · Harmonia:</strong> Taivuttaa tilanteet korostetun genrenmukaisiksi (klassinen salongin paljastuspuhe Juhlasalissa, melodraama, satukliseet). Tarjoaa kirkkaushetkiä <em>Kapinan riveissä taistellut</em> -hahmoille: <strong>Irian</strong> (Zona, haluaa lopettaa kapinan) ja <strong>Jusuk</strong> (Ragio).</li>
+          <li class="red-item"><strong>Vaara 8 · Aksios (taso 5 →):</strong> Romahduttaa todennäköisyydet 0 % / 100 % ja toimii session tappavana aikakellona! Jos tutkinta jumiutuu tai riidat venyvät, Aksios lähestyy ovelta (huom: Irianilla on 2 harmia ja valmius uhrautua!).</li>
+          <li><strong>Irianin salakuljetusesine:</strong> Muista, että Irianilla on kromijalassa vielä yksi määrittelemätön pieni salakuljetusesine varalla.</li>
+        </ul>
+      </div>
+
+      <div class="blue-box">
+        <div class="box-title">6. Lopetus (Juhlasali & Implanttiloukku)</div>
+        <ul class="bullet-list">
+          <li><strong>Väärä syntipukki:</strong> Jos joku (esim. Valkoinen, Sininen tai Punainen) äänestetään ja työnnetään ulos, vartijat ampuvat hänet ja tarkistavat implantin.</li>
+        </ul>
+        <div class="quote-strip">
+          <span class="q-label">Kaiutin väärän uhrauksen jälkeen</span>
+          <em>"Muistijälki tarkistettu. Ei täsmää uhrin viimeisiin sekunteihin. Veriteko on yhä selvittämättä. Lukitus jatkuu."</em>
+        </div>
+        <ul class="bullet-list">
+          <li class="red-item"><strong>Oikea ratkaisu:</strong> Ryhmä kokoaa salongin paljastuspuheessa todisteet (sormus + loki + kirje) ja vaatii <strong>Uhrilampaan oman <em>Sisäinen ääni</em> -implantin</strong> tarkistamista (Aulan pääte / luukku / Purppuran laitteet).</li>
+        </ul>
+        <div class="quote-strip">
+          <span class="q-label">Kaiutin oikean ratkaisun jälkeen</span>
+          <em>"Uhrin muistijälki vahvistettu: huone tyhjä, tekijä uhri itse. Ulkopuolinen osapuoli: ei havaittu. Pöydän rauhanprotokolla raukeaa."</em>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
