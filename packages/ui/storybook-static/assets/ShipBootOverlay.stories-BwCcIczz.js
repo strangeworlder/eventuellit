@@ -1,0 +1,38 @@
+import{j as e}from"./jsx-runtime-u17CrQMm.js";import{R as s}from"./iframe-BIqWFfWk.js";import{B as j}from"./Button-BtuI7zOG.js";import{I as T}from"./Icon-Cor-yAyC.js";import{c as u}from"./utils-Cybe0lA3.js";import"./preload-helper-PPVm8Dsz.js";import"./AnchoredTooltip-DqTzyBfT.js";import"./ObscuredWrapper-DA4NzhZJ.js";const O=["OHJAINLEVY TUNNISTETTU: ARKKITEHTUURISTANDARDI","SISÄINEN ÄÄNI -RUNKOLINKKI SYNKRONOITU","ALKUPERÄINEN TUNNISTE KORRUPTOITUNUT: AAMUNKOI"];function c({open:n,shipName:r="AAMUNKOI",callsign:y="Runko 150 m",statusLine:x="Asemien välisessä varjossa",durationMs:h=1400,onComplete:v,theme:k}){const[b,i]=s.useState(0),o=s.useRef(!1),l=s.useCallback(()=>{o.current||(o.current=!0,v())},[v]);return s.useEffect(()=>{if(!n){o.current=!1,i(0);return}o.current=!1;const a=typeof window<"u"&&typeof window.matchMedia=="function"&&window.matchMedia("(prefers-reduced-motion: reduce)").matches?150:Math.max(400,h),d=window.setTimeout(()=>i(1),Math.round(a*.25)),g=window.setTimeout(()=>i(2),Math.round(a*.55)),w=window.setTimeout(()=>i(3),Math.round(a*.8)),N=window.setTimeout(()=>l(),a),f=m=>{(m.key==="Escape"||m.key==="Enter"||m.key===" ")&&(m.preventDefault(),l())};return window.addEventListener("keydown",f),()=>{window.clearTimeout(d),window.clearTimeout(g),window.clearTimeout(w),window.clearTimeout(N),window.removeEventListener("keydown",f)}},[n,h,l]),n?e.jsxs("div",{"data-theme":k,role:"dialog","aria-modal":"true","aria-label":"Aluksen päätteen käynnistys",className:u("fixed inset-0 z-50 flex items-center justify-center p-6 select-none","bg-[var(--theme-bg)] text-[var(--theme-text)] font-sans"),children:[e.jsx("button",{type:"button","aria-label":"Ohita aluksen päätteen käynnistys",onClick:l,className:"absolute inset-0 w-full h-full cursor-pointer border-0 bg-transparent"}),e.jsxs("div",{className:"pointer-events-none relative z-10 w-full max-w-xl border border-[var(--theme-secondary)] bg-[var(--theme-surface-tint)] p-6 tablet:p-8 shadow-[0_0_40px_color-mix(in_srgb,var(--theme-secondary)_25%,transparent)]",style:{clipPath:"polygon(0 0, calc(100% - 18px) 0, 100% 18px, 100% 100%, 18px 100%, 0 calc(100% - 18px))"},children:[e.jsxs("div",{className:"flex items-center justify-between gap-4 border-b border-[var(--theme-border-soft)] pb-4 mb-5",children:[e.jsxs("div",{className:"flex items-center gap-2.5 text-[var(--theme-secondary)]",children:[e.jsx(T,{name:"compass",size:20,"aria-hidden":"true"}),e.jsx("span",{className:"font-heading text-xs font-bold uppercase tracking-wider",children:y})]}),e.jsx("span",{className:"font-heading text-xs font-bold uppercase tracking-wider text-[var(--theme-primary)]",children:"YHTEYS AVATAAN"})]}),e.jsxs("div",{className:"space-y-4",children:[e.jsx("div",{className:"font-heading text-3xl tablet:text-4xl font-black uppercase tracking-wider text-[var(--theme-text)]",children:r}),e.jsx("div",{className:"space-y-2 border-l-2 border-[var(--theme-secondary)] pl-4",children:O.map((p,a)=>{const d=b>a;return e.jsxs("div",{className:u("flex items-center gap-2 font-heading text-xs tablet:text-sm font-semibold tracking-wider transition-colors duration-200",d?"text-[var(--theme-text)]":"text-text-placeholder"),children:[e.jsx("span",{className:u("inline-block w-2 h-2 shrink-0",d?"bg-[var(--theme-secondary)]":"bg-[var(--theme-border-medium)]")}),e.jsx("span",{children:p})]},p)})}),e.jsx("div",{className:"pt-2 font-sans text-sm text-text-muted",children:`Tila: ${x}`})]}),e.jsxs("div",{className:"mt-6 pt-3 border-t border-[var(--theme-border-soft)] flex flex-wrap items-center justify-between gap-4 font-sans text-xs text-text-muted",children:[e.jsx("span",{className:"font-heading font-semibold uppercase tracking-wide",children:"Kansikartta ja järjestelmät valmiina"}),e.jsx("span",{children:"Ohita painamalla Esc tai klikkaamalla"})]})]})]}):null}c.displayName="ShipBootOverlay";c.__docgenInfo={description:"Full-viewport retro-space-opera OS handshake animation triggered when entering Aamunkoi.\nImmediately skippable by click or keyboard (`Escape`, `Enter`, `Space`) and honours `prefers-reduced-motion`.\n\n@summary skippable ship OS terminal boot animation respecting data-theme tokens",methods:[],displayName:"ShipBootOverlay",props:{open:{required:!0,tsType:{name:"boolean"},description:"Controls visibility of the terminal handshake overlay."},shipName:{required:!1,tsType:{name:"string"},description:"Ship identifier rendered in the center telemetry lockup.",defaultValue:{value:'"AAMUNKOI"',computed:!1}},callsign:{required:!1,tsType:{name:"string"},description:"Ship hull / OS designation code.",defaultValue:{value:'"Runko 150 m"',computed:!1}},statusLine:{required:!1,tsType:{name:"string"},description:"Live ship status banner displayed at completion of the handshake.",defaultValue:{value:'"Asemien välisessä varjossa"',computed:!1}},durationMs:{required:!1,tsType:{name:"number"},description:"Boot animation duration in milliseconds before calling `onComplete`.",defaultValue:{value:"1400",computed:!1}},onComplete:{required:!0,tsType:{name:"signature",type:"function",raw:"() => void",signature:{arguments:[],return:{name:"void"}}},description:"Invoked when the handshake completes or the user skips it."},theme:{required:!1,tsType:{name:"union",raw:`| "base"
+| "inverted"
+| "primary-light"
+| "primary-dark"
+| "secondary-light"
+| "secondary-dark"
+| "accent-light"
+| "accent-dark"
+| "royal"
+| "royal-dark"`,elements:[{name:"literal",value:'"base"'},{name:"literal",value:'"inverted"'},{name:"literal",value:'"primary-light"'},{name:"literal",value:'"primary-dark"'},{name:"literal",value:'"secondary-light"'},{name:"literal",value:'"secondary-dark"'},{name:"literal",value:'"accent-light"'},{name:"literal",value:'"accent-dark"'},{name:"literal",value:'"royal"'},{name:"literal",value:'"royal-dark"'}]},description:"Scoped `data-theme` applied to the overlay surface."}}};const C={title:"Suunnittelujarjestelma/Konsoli/ShipBootOverlay",component:c,tags:["autodocs"]},t={name:"Käynnistysanimaatio",render:()=>{const[n,r]=s.useState(!1);return e.jsxs("div",{className:"p-6",children:[e.jsx(j,{type:"button",onClick:()=>r(!0),children:"Käynnistä Aamunkoin pääte"}),e.jsx(c,{open:n,shipName:"Aamunkoi",callsign:"Runko 150 m",statusLine:"Asemien välisessä varjossa, häivejärjestelmät valmiustilassa",onComplete:()=>r(!1)})]})}};t.parameters={...t.parameters,docs:{...t.parameters?.docs,source:{code:`const Vuorovaikutteinen = () => {
+  const [open, setOpen] = React.useState(false);
+  return (
+    <div className="p-6">
+      <Button type="button" onClick={() => setOpen(true)}>
+        Käynnistä Aamunkoin pääte
+      </Button>
+      <ShipBootOverlay
+        open={open}
+        shipName="Aamunkoi"
+        callsign="Runko 150 m"
+        statusLine="Asemien välisessä varjossa, häivejärjestelmät valmiustilassa"
+        onComplete={() => setOpen(false)}
+      />
+    </div>
+  );
+};
+`,...t.parameters?.docs?.source}}};t.parameters={...t.parameters,docs:{...t.parameters?.docs,source:{originalSource:`{
+  name: "Käynnistysanimaatio",
+  render: () => {
+    const [open, setOpen] = React.useState(false);
+    return <div className="p-6">\r
+        <Button type="button" onClick={() => setOpen(true)}>\r
+          Käynnistä Aamunkoin pääte\r
+        </Button>\r
+        <ShipBootOverlay open={open} shipName="Aamunkoi" callsign="Runko 150 m" statusLine="Asemien välisessä varjossa, häivejärjestelmät valmiustilassa" onComplete={() => setOpen(false)} />\r
+      </div>;
+  }
+}`,...t.parameters?.docs?.source}}};const M=["Vuorovaikutteinen"];export{t as Vuorovaikutteinen,M as __namedExportsOrder,C as default};

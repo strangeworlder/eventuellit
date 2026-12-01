@@ -187,7 +187,9 @@ export const EntityCard = React.forwardRef<HTMLDivElement, EntityCardProps>(
         {/* Content area */}
         <HeadingLevelProvider>
           <div className="p-4 flex flex-col gap-1.5">
-            <Heading className="font-bold leading-tight">{name}</Heading>
+            <Heading variant="h4" className="font-bold leading-tight">
+              {name}
+            </Heading>
             {subtitle && <Text variant="body">{subtitle}</Text>}
             {children}
           </div>

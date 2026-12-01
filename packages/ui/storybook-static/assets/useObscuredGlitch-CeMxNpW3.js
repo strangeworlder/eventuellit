@@ -1,0 +1,1 @@
+import{R as a}from"./iframe-BIqWFfWk.js";function l(t){const i=a.useMemo(()=>t?4+Math.random()*5:6,[t]),o=a.useMemo(()=>t?Math.random()*6:0,[t]),e=t?{"--glitch-delay":`-${o.toFixed(2)}s`,"--glitch-duration":`${i.toFixed(2)}s`}:void 0;return{glitchDuration:i,glitchDelay:o,glitchStyle:e}}export{l as u};

@@ -1466,28 +1466,30 @@ function CharactersIndex({
         </div>
 
         {/* Grid of character cards */}
-        <div className="grid grid-cols-1 tablet:grid-cols-2 desktop:grid-cols-3 gap-6 animate-in fade-in duration-300">
-          {filteredEntries.map((char) => {
-            const factionDef = char.faction ? getFactionById(char.faction) : undefined;
-            const cardColor =
-              (char.color as "primary" | "secondary" | "accent") ??
-              factionDef?.color ??
-              "secondary";
+        <HeadingLevelProvider>
+          <div className="grid grid-cols-1 tablet:grid-cols-2 desktop:grid-cols-3 gap-6 animate-in fade-in duration-300">
+            {filteredEntries.map((char) => {
+              const factionDef = char.faction ? getFactionById(char.faction) : undefined;
+              const cardColor =
+                (char.color as "primary" | "secondary" | "accent") ??
+                factionDef?.color ??
+                "secondary";
 
-            return (
-              <EntityCard
-                key={char.id}
-                name={char.title}
-                subtitle={char.role || char.description}
-                color={cardColor}
-                secondaryColor={factionDef?.secondaryColor}
-                parentLabel={char.parent_label ?? factionDef?.name}
-                href={`${basePath}/hahmot/${char.id}`}
-                variant="npc"
-              />
-            );
-          })}
-        </div>
+              return (
+                <EntityCard
+                  key={char.id}
+                  name={char.title}
+                  subtitle={char.role || char.description}
+                  color={cardColor}
+                  secondaryColor={factionDef?.secondaryColor}
+                  parentLabel={char.parent_label ?? factionDef?.name}
+                  href={`${basePath}/hahmot/${char.id}`}
+                  variant="npc"
+                />
+              );
+            })}
+          </div>
+        </HeadingLevelProvider>
       </PageBody>
     </>
   );
@@ -1540,105 +1542,107 @@ function CharacterDetail({
 
         {/* Sidebar with affiliation and status */}
         <PageAside sticky>
-          <div className="space-y-4">
-            {/* Status / Role Card */}
-            <Card variant="outline">
-              <CardHeader>
-                <CardTitle>Tiedot</CardTitle>
-              </CardHeader>
-              <CardContent variant="dense">
-                <div className="space-y-3">
-                  {entry.role && (
-                    <div>
-                      <Text
-                        variant="caption"
-                        className="text-xs uppercase tracking-wider block mb-0.5"
-                      >
-                        Rooli
-                      </Text>
-                      <Text className="text-sm font-semibold">{entry.role}</Text>
-                    </div>
-                  )}
-                  {entry.status && (
-                    <div>
-                      <Text
-                        variant="caption"
-                        className="text-xs uppercase tracking-wider block mb-0.5"
-                      >
-                        Status
-                      </Text>
-                      <div className="inline-block mt-0.5">
-                        <Badge
-                          variant={
-                            entry.status === "Aktiivinen"
-                              ? "highlight"
-                              : entry.status === "Edesmennyt"
-                                ? "outline"
-                                : "ghost"
-                          }
-                        >
-                          {entry.status}
-                        </Badge>
-                      </div>
-                    </div>
-                  )}
-                  {entry.station && (
-                    <div>
-                      <Text
-                        variant="caption"
-                        className="text-xs uppercase tracking-wider block mb-0.5"
-                      >
-                        Sijainti / Asema
-                      </Text>
-                      <a
-                        href={`${basePath}/kynnys/${entry.station}`}
-                        className="text-sm font-medium text-[var(--theme-primary)] hover:underline inline-flex items-center gap-1 mt-0.5"
-                      >
-                        {entry.station_name || entry.station} →
-                      </a>
-                    </div>
-                  )}
-                </div>
-              </CardContent>
-            </Card>
-
-            {/* Faction card */}
-            {(factionDef || subfactionDef || entry.parent_label) && (
+          <HeadingLevelProvider>
+            <div className="space-y-4">
+              {/* Status / Role Card */}
               <Card variant="outline">
                 <CardHeader>
-                  <CardTitle>Ryhmittymä</CardTitle>
+                  <CardTitle>Tiedot</CardTitle>
                 </CardHeader>
                 <CardContent variant="dense">
-                  <div className="space-y-2">
-                    {factionDef && (
-                      <FactionBadge
-                        factionName={factionDef.name}
-                        color={factionDef.color}
-                        secondaryColor={factionDef.secondaryColor}
-                        iconName={factionDef.icon}
-                        href={`${basePath}/faktiot/${factionDef.id}`}
-                        variant="card"
-                        className="w-full"
-                      />
+                  <div className="space-y-3">
+                    {entry.role && (
+                      <div>
+                        <Text
+                          variant="caption"
+                          className="text-xs uppercase tracking-wider block mb-0.5"
+                        >
+                          Rooli
+                        </Text>
+                        <Text className="text-sm font-semibold">{entry.role}</Text>
+                      </div>
                     )}
-                    {subfactionDef && (
-                      <FactionBadge
-                        factionName={subfactionDef.name}
-                        color={subfactionDef.color}
-                        iconName={subfactionDef.icon}
-                        href={`${basePath}/faktiot/${subfactionDef.id}`}
-                        variant="card"
-                        className="w-full"
-                      />
+                    {entry.status && (
+                      <div>
+                        <Text
+                          variant="caption"
+                          className="text-xs uppercase tracking-wider block mb-0.5"
+                        >
+                          Status
+                        </Text>
+                        <div className="inline-block mt-0.5">
+                          <Badge
+                            variant={
+                              entry.status === "Aktiivinen"
+                                ? "highlight"
+                                : entry.status === "Edesmennyt"
+                                  ? "outline"
+                                  : "ghost"
+                            }
+                          >
+                            {entry.status}
+                          </Badge>
+                        </div>
+                      </div>
                     )}
-                    {!factionDef && !subfactionDef && entry.parent_label && (
-                      <Text className="text-sm font-medium">{entry.parent_label}</Text>
+                    {entry.station && (
+                      <div>
+                        <Text
+                          variant="caption"
+                          className="text-xs uppercase tracking-wider block mb-0.5"
+                        >
+                          Sijainti / Asema
+                        </Text>
+                        <a
+                          href={`${basePath}/kynnys/${entry.station}`}
+                          className="text-sm font-medium text-[var(--theme-primary)] hover:underline inline-flex items-center gap-1 mt-0.5"
+                        >
+                          {entry.station_name || entry.station} →
+                        </a>
+                      </div>
                     )}
                   </div>
                 </CardContent>
               </Card>
-            )}
-          </div>
+
+              {/* Faction card */}
+              {(factionDef || subfactionDef || entry.parent_label) && (
+                <Card variant="outline">
+                  <CardHeader>
+                    <CardTitle>Ryhmittymä</CardTitle>
+                  </CardHeader>
+                  <CardContent variant="dense">
+                    <div className="space-y-2">
+                      {factionDef && (
+                        <FactionBadge
+                          factionName={factionDef.name}
+                          color={factionDef.color}
+                          secondaryColor={factionDef.secondaryColor}
+                          iconName={factionDef.icon}
+                          href={`${basePath}/faktiot/${factionDef.id}`}
+                          variant="card"
+                          className="w-full"
+                        />
+                      )}
+                      {subfactionDef && (
+                        <FactionBadge
+                          factionName={subfactionDef.name}
+                          color={subfactionDef.color}
+                          iconName={subfactionDef.icon}
+                          href={`${basePath}/faktiot/${subfactionDef.id}`}
+                          variant="card"
+                          className="w-full"
+                        />
+                      )}
+                      {!factionDef && !subfactionDef && entry.parent_label && (
+                        <Text className="text-sm font-medium">{entry.parent_label}</Text>
+                      )}
+                    </div>
+                  </CardContent>
+                </Card>
+              )}
+            </div>
+          </HeadingLevelProvider>
         </PageAside>
       </PageBody>
     </>

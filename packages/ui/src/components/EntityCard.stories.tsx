@@ -226,3 +226,60 @@ export const AllFaktiotGrid: Story = {
     </MemoryRouter>
   ),
 };
+
+export const LongNpcNames: Story = {
+  render: () => (
+    <MemoryRouter>
+      <Grid cols={3} gap={6} className="p-6 max-w-6xl">
+        <EntityCard
+          name="Pyrkyri"
+          subtitle="Tutkimuskeskuksen administraattori"
+          color="secondary"
+          parentLabel="KW-konsortio"
+          variant="npc"
+          href="/world/hahmot/pyrkyri"
+        />
+        <EntityCard
+          name="Komentaja Uppoamaton Kolossi"
+          subtitle="Enklaavin kenttäkomentaja"
+          color="secondary"
+          parentLabel="Ratasvartio"
+          variant="npc"
+          href="/world/hahmot/komentaja-uppoamaton-kolossi"
+        />
+        <EntityCard
+          name="Tohtori Sydänmies"
+          subtitle="Johtava erikoissyyttäjä"
+          color="secondary"
+          parentLabel="Logiikan Inkvisitio"
+          variant="npc"
+          href="/world/hahmot/tohtori-sydanmies"
+        />
+        <EntityCard
+          name="Valkohanskainen Verikoira"
+          subtitle="Erikoistutkinnan jahtikommodori"
+          color="secondary"
+          parentLabel="Ratasvartio"
+          variant="npc"
+          href="/world/hahmot/valkohanskainen-verikoira"
+        />
+        <EntityCard
+          name="Hylätty Shakkikuningatar"
+          subtitle="Entinen Megapaavi"
+          color="accent"
+          parentLabel="Ekklesia"
+          variant="npc"
+          href="/world/hahmot/hylatty-shakkikuningatar"
+        />
+        <EntityCard
+          name="Keittiömestari Valkoinen"
+          subtitle="Kartanon keittiömestari ja taloudenhoitaja"
+          color="primary"
+          parentLabel="Erottajat"
+          variant="npc"
+          href="/world/hahmot/keittiomestari-valkoinen"
+        />
+      </Grid>
+    </MemoryRouter>
+  ),
+};
