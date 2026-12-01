@@ -10,7 +10,7 @@ station: 03-verso
 station_name: "Verso"
 role: "PR-tiedottaja ja suhdetoimintavirkailija"
 status: "Aktiivinen"
-color: primary
+color: secondary
 ---
 
 Lasiseinä toimii KW-Konsortion pragmaattisena tiedotusvirkailijana, suhdetoimintaedustajana ja neuvottelijana Verso-asemalla. Hänen tehtävänään on hallinnoida konsortion julkisuuskuvaa ja kriisiviestintää asemien välisissä neuvotteluissa, sovittaa yhteen Konsortion ja muiden ryhmittymien kaupallisia intressejä sekä suojella konsortion determinististä narratiivia.

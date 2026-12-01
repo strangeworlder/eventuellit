@@ -29,11 +29,9 @@ Huipentuma saavutettiin Sumujuhlassa: Holtin vesijohtoverkkoon ujuttamat stimula
 Nimi Kokemuspuolue annettiin liikkeelle alun perin ironisesti, mutta se juurtui pysyväksi osaksi Kynnyksen historiaa.
 
 ### Vaikutusvalta tänään
-Perustajat ovat poissa Versolta, mutta heidän sytyttämänsä liike elää. Versolla vanhat valtarakenteet ovat pirstaleina, ja Kokemuspuolueen iskulauseet kaikuvat edelleen viljelmien käytävillä.
+Verson vanhat valtarakenteet ovat sortuneet, ja Norsunluutornien tilalla levittäytyy nyt itiösumun peittämä, villiintynyt megaviidakko petoeläimineen. Paikalliset kylät ja mutaviljelijät sinnittelevät raunioiden keskellä, ja monet heistä ovat katkeroituneet Kokemuspuolueelle siitä, että vallankumouksen johtajat katosivat suurten lupausten jälkeen. Vaikka Holti on hiljattain näyttäytynyt uudelleen Versolla ja kyennyt yhä kääntämään paikallisten huomion Ratasvartion etsintäpartioita vastaan, aseman arki on kaukana luvatusta vapaudesta.
 
-Puolueen todellinen voima piilee sen luomassa ennakkotapauksessa: se osoitti käytännössä, että asemien valtakoneiston voi kaataa. Tämä tieto leviää asemalta toiselle vaarallisempana kuin yksikään ase. Tuhkan puolueen ja KW-konsortion johtokunnat joutuvat nyt ensimmäistä kertaa pelkäämään, että sama kapina toistuu heidän omilla asemillaan.
+Puolueen suurin voima muualla Kynnyksellä piilee yhä sen luomassa ennakkotapauksessa: se osoitti käytännössä, että asemien valtakoneiston voi kaataa. Tuhkan puolueen ja KW-konsortion johtokunnat joutuvat pelkäämään saman kipinän leviämistä muille asemille, vaikka Verson kaoottinen nykytila tarjoaa niille samalla varoittavan esimerkin vallankumouksen hinnasta.
 
 ### Sisäiset jännitteet
-Kokemuspuolueen perimmäinen kysymys — mitä jaetuilla kokemuksilla tehdään — on jakautunut useaan suuntaukseen. Verson kapina vastasi kysymykseen aseellisella voimalla, ja osa jäsenistä haluaa viedä saman mallin jokaiselle asemalle. Toiset haluavat palata arkistointiin ja todistamiseen, kun taas kolmas joukko tavoittelee kokemusten ympärille yhteisöllisiä kohtaamisia ja rituaaleja.
-
-Perustajien poissaolo kärjistää ristiriitoja: ilman keskitettyä johtoa Versolle jäänyt liike tulkitsee vallankumouksen perintöä omilla tavoillaan, eivätkä kaikki tulkinnat mahdu enää samaan pöytään.
+Kokemuspuolueen perimmäinen kysymys, mitä jaetuilla kokemuksilla tehdään, on repinyt liikkeen useaan suuntaan. Osa kannattajista haluaa viedä aseellisen kapinan jokaiselle asemalle, kun taas Verson kylissä selviytymisen ja ruoantuotannon uudelleenrakentaminen on syrjäyttänyt aatteelliset manifestit. Perustajien poissaolo ja Katedraalin suorassa lähetyksessä paljastunut Yunen perheside Kultakruunuun ovat herättäneet liikkeen riveissä epäluuloa siitä, kenen etua vallankumous lopulta palveli.

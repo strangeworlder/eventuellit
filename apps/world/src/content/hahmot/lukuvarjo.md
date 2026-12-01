@@ -7,17 +7,17 @@ faction: kw-konsortio
 station: 03-verso
 station_name: "Verso"
 role: "Verson konsortiojohtaja"
-status: "Aktiivinen"
+status: "Tuntematon"
 color: secondary
 ---
 
-Lukuvarjo toimii KW-konsortion korkeimpana hallinnollisena johtajana Verso-asemalla. Hänen vastuullaan ovat biodomin massiivisen ruoantuotannon taseet, energian ja lannoitteiden allokointi sekä asemien välisten toimitussopimusten toteutuminen. Häntä pidetään yhtenä Kynnyksen kylmimmistä ja tehokkaimmista teknokraateista.
+Lukuvarjo toimi KW-konsortion korkeimpana hallinnollisena johtajana Verso-asemalla. Hänen vastuullaan olivat biodomin massiivisen ruoantuotannon taseet, energian ja lannoitteiden allokointi sekä asemien välisten toimitussopimusten toteutuminen. Häntä pidettiin yhtenä Kynnyksen kylmimmistä ja tehokkaimmista teknokraateista.
 
 ### Ulkoasu ja profiili
-Lukuvarjo on askeettinen, huoliteltu ja eleetön mies, jonka terävät piirteet ja liikkumaton olemus heijastavat konsortion korkeimman johdon kurinalaisuutta. Hän pukeutuu geometrisesti leikattuun virkafrakkiin. Hänen ohimoilleen on istutettu suora laskentalinkki, jonka siniset valokuidut sykkivät hänen käsitellessään reaaliaikaista tuotantodataa. Lukuvarjo puhuu matalalla, lakonisella äänellä: hänen lausuntonsa muistuttavat suoraan tilinpäätöksen loppusummia.
+Lukuvarjo on askeettinen, huoliteltu ja eleetön mies, jonka terävät piirteet ja liikkumaton olemus heijastivat konsortion korkeimman johdon kurinalaisuutta. Hän pukeutui geometrisesti leikattuun virkafrakkiin. Hänen ohimoilleen oli istutettu suora laskentalinkki, jonka siniset valokuidut sykkivät hänen käsitellessään reaaliaikaista tuotantodataa. Lukuvarjo puhui matalalla, lakonisella äänellä kuin tilinpäätöksen loppusummia lukien.
 
 ### Asema ja vaikutusvalta
-Verson johtajana Lukuvarjo käyttää valtaa maatalouskupolin elintärkeisiin järjestelmiin ja toimii konsortion vastinparina Tuhkan puolueen perinteikkäälle sukuylimystölle. Hän valvoo satojentuhansien työläisten työnormeja ja hallitsee Verson satamalaitureiden logistiikkaa. Lukuvarjon päätöksenteko nojaa puhtaasti tilastolliseen mallintamiseen: hänelle asemien asukkaat ja työvuorot ovat numeroita, joiden tuottavuutta ja kulutussuhteita optimoidaan jatkuvasti matemaattisella tarkkuudella.
+Verson johtajana Lukuvarjo käytti valtaa maatalouskupolin kriittisiin järjestelmiin ja toimi konsortion vastinparina Tuhkan puolueen sukuylimystölle. Hän valvoi satojentuhansien työläisten työnormeja ja hallitsi Verson satamalaitureiden logistiikkaa. Lukuvarjon päätöksenteko nojasi tilastolliseen mallintamiseen: hänelle asemien asukkaat ja työvuorot olivat numeroita, joiden tuottavuutta optimoitiin matemaattisella tarkkuudella.
 
 ### Tunnetut toimet ja raportoidut tapahtumat
-Lukuvarjon kaudella Versolla otettiin käyttöön kiisteltyjä biomassan kierrätystoimenpiteitä ja salattuja lannoiteohjelmia, joilla pyrittiin paikkaamaan maaperän köyhtymistä. Verson vuosittaisissa Sumujuhlissa tapahtunut suuri sabotaasi-isku ja tietoverkkomurto paljastivat julkisuuteen konsortion salaiset optimointilistat, mikä johti laajoihin levottomuuksiin alatasojen Mudan kortteleissa. Iskusta huolimatta Lukuvarjo jatkaa konsortion toiminnan johtamista vahvistettujen turvaprotokollien takaa.
+Lukuvarjon kaudella Versolla otettiin käyttöön kiisteltyjä biomassan kierrätystoimenpiteitä ja salattuja lannoiteohjelmia maaperän köyhtymisen paikkaamiseksi. Verson Sumujuhlissa tapahtunut tietoverkkomurto paljasti julkisuuteen konsortion salaiset optimointilistat ja käynnisti Mudan työläiskapinan. Norsunluutornin räjähdyksen, Aksioksen saapumisen ja tornien sortumisen jälkeen Lukuvarjo katosi julkisuudesta, eikä hänen kohtalostaan ole vahvistettua tietoa.

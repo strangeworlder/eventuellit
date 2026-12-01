@@ -9,14 +9,17 @@ parent_label: "Ratasvartio"
 station: 11-evoluutio
 station_name: "Evoluutio"
 role: "Enklaavin kenttäkomentaja"
-status: "Aktiivinen"
+status: "Edesmennyt"
 color: secondary
 ---
 
-Komentaja Uppoamaton Kolossi johtaa Evoluutio-asemalle linnoittautunutta KW-konsortion ja Ratasvartion raskasta sotilasosastoa. Hänen komennossaan on aseman ylimmän sektorin laivateräksinen kuivatelakka ja siihen kytketyt raskaat suojavyöhykkeet, joiden sisällä valvotaan konsortion salaisimpia biomekaanisia prototyyppejä.
+Komentaja Uppoamaton Kolossi johti Evoluutio-asemalle linnoittautunutta KW-konsortion ja Ratasvartion raskasta sotilasosastoa. Hänen komennossaan oli aseman ylimmän kiekon Lohko 0:n laivateräksinen kuivatelakka ja siihen kytketyt suojavyöhykkeet, joiden sisällä valvottiin konsortion ja Ekklesian salaista biomekaanista aseprojektia.
 
 ### Ulkoasu ja profiili
-Komentaja on poikkeuksellisen massiivinen, lähes kolmemetrinen kyberneettisesti vahvistettu sotilas, jonka keho on kytketty Alasimen telakoilla taottuun raskaaseen teollisuuseksoskeletoniin. Hänen hahmossaan yhdistyvät hydrauliset männät, tärisevät painemittarit ja karkeasti hitsatut laivateräslevyt. Komentajan askeleet saavat ritilälattiat vapisemaan, ja hänen äänensä kajahtaa runkometallin läpi raskaana, vääristyneenä komentosarjana. Hän edustaa Ratasvartion tinkimätöntä, mekanisoitua kurinpitoa, jossa inhimilliset eleet on korvattu teollisen panssaroinnin suojaverkolla.
+Komentaja oli lähes kolmemetrinen kyberneettisesti vahvistettu sotilas, jonka keho oli kytketty Alasimen telakoilla taottuun raskaaseen teollisuuseksoskeletoniin. Hänen hahmossaan yhdistyivät hydrauliset männät, tärisevät painemittarit ja karkeasti hitsatut laivateräslevyt. Komentajan askeleet saivat ritilälattiat vapisemaan, ja hänen äänensä kajahti runkometallin läpi raskaana, vääristyneenä komentosarjana. Julkisivun takana valtavan panssarin ylläpito ja kirurgiset liitokset olivat kuitenkin sitoneet komentajan raskaisiin velkoihin Evoluution Med-Apex-konsernille.
 
 ### Asema ja vaikutusvalta
-Kenttäkomentajana Kolossi vastaa Evoluution kuivatelakan ehdottomasta koskemattomuudesta ja suojaprotokollista. Hän johtaa satoja Ratasvartion iskuryhmiä ja hallitsee aseman paineovia, bunkkerisiipiä sekä raskaiden mekaanisten lukitusten ohjauskeskuksia. Vaikka operaatio on toteutettu yhteistyössä Ekklesian korkean papiston kanssa, komentajan välit uskonnolliseen mediaorganisaatioon ovat äärimmäisen kireät: hän pitää julkisia seremonioita ja kuvausryhmiä turvallisuusriskinä, joka vaarantaa kuivatelakan painetasapainon ja sulkulinjat.
+Kenttäkomentajana Kolossi vastasi Evoluution kuivatelakan koskemattomuudesta ja suojaprotokollista. Hän johti satoja Ratasvartion iskuryhmiä ja hallitsi aseman paineovia, bunkkerisiipiä sekä raskaiden lukitusten ohjauskeskuksia. Vaikka Lohko 0:n hanke toteutettiin yhteistyössä Ekklesian kanssa, komentajan välit uskonnolliseen mediakoneistoon pysyivät äärimmäisen kireinä.
+
+### Tunnetut toimet ja raportoidut tapahtumat
+Evoluution Kasvosalissa järjestetyn Suuri Sakramentti -gaalan aikana komentajan eksoskeletonin hydraulinen servo vaurioitui kesken välikohtauksen salin lattialla. Heti tämän jälkeen juhlasaliin astui pyhimys Aksios, joka murskasi Uppoamattoman Kolossin savuavaksi romuksi ennen kuin Lohko 0:n päävirta katkaistiin ja salaisen aseprojektin ydin katosi pimeyden suojissa.

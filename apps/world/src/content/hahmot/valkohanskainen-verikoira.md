@@ -9,17 +9,17 @@ parent_label: "Ratasvartio"
 station: 19-krypta
 station_name: "Krypta"
 role: "Erikoistutkinnan jahtikommodori"
-status: "Aktiivinen"
+status: "Edesmennyt"
 color: secondary
 ---
 
-Valkohanskainen Verikoira on KW-konsortion ja Ratasvartion erikoistutkintayksikön jahtikommodori, joka toimii erikoistehtävissä Krypta-asemalla. Hänet kutsutaan paikalle silloin, kun asemien sisäiset poikkeamat vaativat tinkimätöntä etsintää, karkureiden jäljitystä tai salaisten arkistomurtojen selvittämistä.
+Valkohanskainen Verikoira oli KW-konsortion ja Ratasvartion erikoistutkintayksikön jahtikommodori, joka johti etsintä- ja puhdistusoperaatioita Krypta-asemalla. Hänet kutsuttiin paikalle silloin, kun asemien sisäiset poikkeamat vaativat tinkimätöntä jäljitystä tai arkistomurtojen selvittämistä.
 
 ### Ulkoasu ja profiili
-Kommodorin ulkoinen olemus on silmiinpistävän huoliteltu ja teatraalinen: hohtavan valkoinen paraatiunivormu verenpunaisella silkkivuorella, peilikirkkaat ratsusaappaat ja kirurgisen ohuet, tahrattomat valkoiset nahkahansikkaat. Hänen leukaperiinsä ja kaulansa ympärille on asennettu hienomekaaninen keraaminen sensoristo, joka mittaa huoneilman adrenaliinitasoja, kiihtynyttä pulssia ja kemiallisia jäämiä. Hän kantaa mustaa eebenpuista kävelykeppiä ja puhuu lempeällä, sivistyneellä baritonilla välttäen äänen korottamista silloinkin, kun tilanne on äärimmäisen jännittynyt.
+Kommodorin olemus oli silmiinpistävän huoliteltu ja kylmä: räätälöity harmaa univormu, peilikirkkaat saappaat ja tahrattomat valkoiset nahkahansikkaat, joiden alla piilivät vanhat kemikaalipalovammat. Hänen nenäänsä ja kaulaansa oli asennettu hienomekaaninen kyberneettinen hajusensoristo, joka mittasi ilmassa leijuvia kemiallisia jäämiä ja fysiologisia reaktioita. Hän puhui sivistyneellä, lempeällä äänellä välttäen äänen korottamista silloinkin, kun hän määräsi teloituksia.
 
 ### Asema ja vaikutusvalta
-Jahtikommodorina hän johtaa raskasta etsintäosastoa, johon kuuluu kokeneita murtomiehiä ja mekaanisesti vahvistettuja vainukoiria. Hänellä on poikkeukselliset valtuudet liikkua asemien luostaritilojen, hautaholvien ja asuinyksiköiden läpi ilman paikallisten viranomaisten ennakkoilmoitusta. Hänen tutkimusmetodinsa perustuvat hienovaraiseen psykologiseen painostukseen: hän asettuu kuulusteltavien tiloihin kohteliaana vieraana ja purkaa puolustusväitteet pala palalta analysoimalla pienimpiäkin eleitä ja fysiologisia reaktioita.
+Jahtikommodorina Verikoira johti raskasta etsintäosastoa, johon kuului Ratasvartion sotilaita sekä kyberneettisesti vahvistettuja vainukoiria. Hänellä oli poikkeustilavaltuudet sulkea asemien liikennettä ja miehittää luostaritiloja ilman paikallisten viranomaisten suostumusta. Hänen metodinsa nojasivat laskelmoituun psykologiseen painostukseen: hän asettui kuulusteltavien tiloihin kohteliaana vieraana ja mursi vastarinnan heti, kun kamerat kääntyivät pois.
 
 ### Tunnetut toimet ja raportoidut tapahtumat
-Kryptan holvistoihin kohdistuneen arkistovarkauden jälkeen kommodori johti laajaa jahti- ja saarto-operaatiota aseman asutusvyöhykkeillä. Etsintäpartiot haravoivat munkkien tiloja ja eristivät useita laipioita, kun anastetun tiedon ja sääntörekisterien kulkureittejä jäljitettiin. Kommodorin raportit johtivat useiden aseman asukkaiden siirtämiseen tiukkaan eristykseen jatkokuulusteluja varten.
+Kryptan katakombeihin kohdistuneen arkistovarkauden jälkeen Verikoira julisti asemalle poikkeustilan, pysäytti hautalaivojen jonot ja otti Pyhän Velkavankiflagelantin luostarin päämajakseen. Piiritys kärjistyi nopeasti: Verikoira teloitti luostarissa sekä protestoineen nuoren vierailijan että vanhan Sokean Runoilijan, ja hänen sotilaidensa kellariväkivalta vuoti suorana lähetyksenä Kynnyksen verkkoihin. Hetkeä myöhemmin ruokasalissa tapahtunut voimakas räjähdys surmasi Verikoiran ja hänen esikuntansa. Ratasvartio poltti kostoksi koko luostarin maan tasalle ennen vetäytymistään.
