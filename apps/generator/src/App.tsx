@@ -783,7 +783,7 @@ function InnerApp() {
   }, [characters]);
 
   return (
-    <Page theme={isOnMemorialPage ? "accent-dark" : undefined}>
+    <Page>
       <TopNav>
         <TopNavList>
           <TopNavLink to={`${basePath}/list`}>Hahmoluettelo</TopNavLink>

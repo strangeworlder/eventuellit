@@ -30,6 +30,10 @@ const RULESET_SECTION_TITLES: Record<string, string> = {
   poytakulttuuri: "Pöytäkulttuuri",
 };
 
+const GENERATOR_SECTION_TITLES: Record<string, string> = {
+  muistoseina: "Muistoseinä",
+};
+
 const toTitleCase = (value: string) =>
   value
     .split(" ")
@@ -82,6 +86,9 @@ export const buildDocumentTitle = (pathname: string): string => {
     }
     if (topLevelRoute === "ruleset" && index === 0) {
       return RULESET_SECTION_TITLES[segment] ?? normalizePathSegment(segment);
+    }
+    if (topLevelRoute === "generator" && index === 0) {
+      return GENERATOR_SECTION_TITLES[segment] ?? normalizePathSegment(segment);
     }
     return normalizePathSegment(segment);
   };

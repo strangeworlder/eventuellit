@@ -15,7 +15,7 @@ import {
   Stack,
   Text,
 } from "@repo/ui";
-import { useMemo } from "react";
+import { useEffect, useMemo } from "react";
 import { type CharacterListItem, isCharacterRemovedFromPlay } from "./api/characters";
 
 export interface MemorialWallProps {
@@ -31,6 +31,17 @@ function getRemovedTimestamp(char: CharacterListItem): number {
 }
 
 export function MemorialWall({ characters, isLoading, basePath }: MemorialWallProps) {
+  useEffect(() => {
+    const previousTheme = document.body.getAttribute("data-theme");
+    document.body.setAttribute("data-theme", "accent-dark");
+    return () => {
+      if (previousTheme === null) {
+        document.body.removeAttribute("data-theme");
+      } else {
+        document.body.setAttribute("data-theme", previousTheme);
+      }
+    };
+  }, []);
   const fallenCharacters = useMemo(() => {
     if (!characters) return [];
     return characters
