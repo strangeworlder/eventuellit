@@ -231,18 +231,26 @@ export function SectorPopupContent({
                 title={room.cabinCustomTitle || room.name}
                 subtitle={
                   room.occupant
-                    ? `${room.occupant.name}, ${room.occupant.archetype}`
+                    ? `${room.occupant.name}${
+                        room.occupant.isRemovedFromPlay ? " (kaatunut)" : ""
+                      }, ${room.occupant.archetype}`
                     : room.isLocked
                       ? "Lukittu osasto"
                       : "Vapaa asuinhuone"
                 }
-                statusTone={getRoomStatusRowTone({
-                  isLocked: room.isLocked,
-                  statusTone: room.statusTone,
-                  isOwn,
-                })}
+                statusTone={
+                  room.occupant?.isRemovedFromPlay
+                    ? "warning"
+                    : getRoomStatusRowTone({
+                        isLocked: room.isLocked,
+                        statusTone: room.statusTone,
+                        isOwn,
+                      })
+                }
                 badge={
-                  isOwn ? (
+                  room.occupant?.isRemovedFromPlay ? (
+                    <Badge variant="outline">Kaatuneen hytti</Badge>
+                  ) : isOwn ? (
                     <Badge variant="highlight">Oma hytti</Badge>
                   ) : room.occupant ? (
                     <Badge variant="outline">Varattu</Badge>

@@ -9,17 +9,17 @@ parent_label: "Erottajat"
 station: 17-poyta
 station_name: "Pöytä"
 role: "Erottajien edustaja ja kartanon isäntä"
-status: "Aktiivinen"
+status: "Edesmennyt"
 color: primary
 ---
 
-Pakollinen Uhrilammas on Erottajien vaikutusvaltainen edustaja ja diplomaattinen välittäjä Pöytä-asemalla. Hän hallinnoi yhtä spektrilasikuutioiden takana lukittujen huolto-ovien päässä sijaitsevista yksityisistä kartanoista, joissa Kynnyksen valtatahot neuvottelevat julkisuuden ulottumattomissa.
+Pakollinen Uhrilammas oli Erottajien vaikutusvaltainen edustaja ja diplomaattinen välittäjä Pöytä-asemalla. Hän hallinnoi yhtä spektrilasikuutioiden takana lukittujen huolto-ovien päässä sijainneista yksityisistä kartanoista, joissa Kynnyksen valtatahot neuvottelivat julkisuuden ulottumattomissa.
 
 ### Ulkoasu ja profiili
-Pakollinen Uhrilammas esiintyy huoliteltuna, hillittynä ja vaikeaselkoisena isäntänä, joka liikkuu sujuvasti Pöydän karanteenikäytäntöjen ja ylellisten edustussalien välillä. Hänen äänensä on tyyni ja kohtelias, ja hän hallitsee Pöydän neuvotteluetiketin yksityiskohtaisesti. Ulkoisen vieraanvaraisuuden alla hän tarkkailee keskustelukumppaneitaan kylmällä laskelmoinnilla ja punnitsee jokaisen sanan painoarvoa.
+Pakollinen Uhrilammas esiintyi huoliteltuna, hillittynä ja vaikeaselkoisena isäntänä, joka liikkui sujuvasti Pöydän karanteenikäytäntöjen ja ylellisten edustussalien välillä. Hänen äänensä oli tyyni ja kohtelias, ja hän hallitsi Pöydän neuvotteluetiketin yksityiskohtaisesti. Ulkoisen vieraanvaraisuuden alla hän tarkkaili keskustelukumppaneitaan kylmällä laskelmoinnilla ja punnitsi jokaisen sanan painoarvoa.
 
 ### Asema ja vaikutusvalta
-Erottajien keskeisenä neuvottelijana Uhrilammas päättää siitä, ketkä saavat kutsun spektrilasikuutioiden takaisiin yksityistiloihin. Hän ylläpitää laajaa arkistoa Kynnyksen poliittisten toimijoiden sopimuksista, veloista ja neuvotteluhistoriasta, minkä ansiosta eri ryhmittymien edustajat vastaavat hänen kutsuihinsa vastahakoisestikin.
+Erottajien keskeisenä neuvottelijana Uhrilammas päätti siitä, ketkä saivat kutsun spektrilasikuutioiden takaisiin yksityistiloihin. Hän ylläpiti laajaa arkistoa Kynnyksen poliittisten toimijoiden sopimuksista, veloista ja neuvotteluhistoriasta, minkä ansiosta eri ryhmittymien edustajat vastasivat hänen kutsuihinsa vastahakoisestikin.
 
 ### Tunnetut toimet ja raportoidut tapahtumat
-Kynnyksen viimeaikaisten kriisien kärjistettyä faktioiden välisiä jännitteitä Pakollinen Uhrilammas on laajentanut Pöydän suljettuja neuvottelutilaisuuksiaan. Hänen tiedetään lähettäneen viime aikoina kutsuja useille Kynnyksen eri asemien ja ryhmittymien vaikuttajille uutta, poikkeuksellisen arkaluontoista neuvottelukierrosta varten.
+Kynnyksen kriisien kärjistyessä Pakollinen Uhrilammas kutsui suljettuun kartanoonsa Pöytä-asemalla useiden eri ryhmittymien vaikuttajia arkaluontoiseen neuvottelutilaisuuteen. Suljettu ilta päättyi katastrofiin, jossa Uhrilammas menehtyi yhdessä vieraidensa ja taloutensa kanssa.

@@ -30,6 +30,7 @@ export interface ShipRoomOccupant {
   userId: number;
   ownerName: string;
   isOwn: boolean;
+  isRemovedFromPlay?: boolean;
 }
 
 export interface ShipRoom {
@@ -133,10 +134,14 @@ export interface CabinDetailsResponse {
     archetype: string;
     ownerName: string;
     isOwn: boolean;
+    isRemovedFromPlay?: boolean;
+    removedFromPlayAt?: string | null;
+    removalEpilogue?: string | null;
   };
   claimedRoom: ShipRoom | null;
   possessions: CabinPossession[];
   canEditInterior: boolean;
+  canVacate?: boolean;
   isGm: boolean;
 }
 

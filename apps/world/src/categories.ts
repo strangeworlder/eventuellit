@@ -14,6 +14,10 @@ export interface WorldCategory {
    * Optional custom caption shown on the World Hub card instead of the markdown article count.
    */
   countLabel?: string;
+  /**
+   * Optional label for the mobile dropdown selector in generic category layouts.
+   */
+  dropdownLabel?: string;
 }
 
 /**
@@ -31,6 +35,7 @@ export const worldCategories: WorldCategory[] = [
     title: "Kynnys",
     description: "Avaruusasemaverkosto — 20 asemaa täynnä faktioita, kauppaa ja salaisuuksia.",
     icon: "arrow-right",
+    dropdownLabel: "Valitse asema",
   },
   {
     id: "faktiot",
@@ -53,5 +58,13 @@ export const worldCategories: WorldCategory[] = [
     icon: "sparkles",
     useHubIndex: true,
     countLabel: "Kuulopuhearkisto",
+  },
+  {
+    id: "tekstit",
+    title: "Tekstit",
+    description: "Kynnyksellä kiertävät manifestit, teesit, asiakirjat ja kielletyt kirjoitukset.",
+    icon: "file-text",
+    useHubIndex: true,
+    dropdownLabel: "Valitse teksti",
   },
 ];

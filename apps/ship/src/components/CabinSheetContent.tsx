@@ -23,6 +23,7 @@ import {
   useDeletePossession,
   useUpdateCabinInterior,
   useUpdatePossession,
+  useVacateCabin,
 } from "../api/ship";
 import { formatCabinCode } from "./ship-zones";
 
@@ -45,8 +46,13 @@ export function CabinSheetContent({ overview, basePath, isGm, onClose }: CabinSh
     if (withCabin) return withCabin.id;
     if (overview.myCharacters[0]) return overview.myCharacters[0].id;
     const crewWithCabin = overview.crewCharacters.find((c) => Boolean(c.claimedRoom));
-    return crewWithCabin?.id ?? overview.crewCharacters[0]?.id ?? null;
-  }, [overview.crewCharacters, overview.myCharacters]);
+    if (crewWithCabin) return crewWithCabin.id;
+    if (overview.crewCharacters[0]) return overview.crewCharacters[0].id;
+    const fallenCabinRoom = overview.rooms.find(
+      (r) => r.kind === "cabin" && r.occupant?.isRemovedFromPlay,
+    );
+    return fallenCabinRoom?.occupant?.characterId ?? null;
+  }, [overview.crewCharacters, overview.myCharacters, overview.rooms]);
 
   const parsedCharId = characterId ? Number(characterId) : defaultCharacterId;
   const resolvedCharacterId =
@@ -57,6 +63,7 @@ export function CabinSheetContent({ overview, basePath, isGm, onClose }: CabinSh
   const createPossessionMutation = useCreatePossession();
   const updatePossessionMutation = useUpdatePossession();
   const deletePossessionMutation = useDeletePossession();
+  const vacateMutation = useVacateCabin();
 
   // Decoration preview/edit state
   const [showDecoration, setShowDecoration] = useState(true);
@@ -78,8 +85,9 @@ export function CabinSheetContent({ overview, basePath, isGm, onClose }: CabinSh
   const [editingGmNoteId, setEditingGmNoteId] = useState<number | null>(null);
   const [gmNoteDraft, setGmNoteDraft] = useState("");
 
-  // Delete confirmation state
+  // Delete / vacate confirmation state
   const [confirmDeleteItem, setConfirmDeleteItem] = useState<CabinPossession | null>(null);
+  const [confirmVacateOpen, setConfirmVacateOpen] = useState(false);
 
   const switcherOptions = useMemo(() => {
     const seen = new Set<number>();
@@ -92,8 +100,19 @@ export function CabinSheetContent({ overview, basePath, isGm, onClose }: CabinSh
         label: `${c.name}${c.claimedRoom ? ` (${c.claimedRoom.name})` : " (ei hyttiä)"}`,
       });
     }
+    for (const room of overview.rooms) {
+      const occ = room.occupant;
+      if (room.kind !== "cabin" || !occ || !occ.isRemovedFromPlay || seen.has(occ.characterId)) {
+        continue;
+      }
+      seen.add(occ.characterId);
+      options.push({
+        value: String(occ.characterId),
+        label: `${occ.name} (kaatunut · ${room.name})`,
+      });
+    }
     return options;
-  }, [overview.crewCharacters, overview.myCharacters]);
+  }, [overview.crewCharacters, overview.myCharacters, overview.rooms]);
 
   const title = cabin?.claimedRoom
     ? cabin.claimedRoom.cabinCustomTitle || cabin.claimedRoom.name
@@ -229,6 +248,31 @@ export function CabinSheetContent({ overview, basePath, isGm, onClose }: CabinSh
         </NoticePanel>
       ) : (
         <div className="space-y-4">
+          {cabin.character.isRemovedFromPlay && (
+            <NoticePanel variant="info" title="Kaatuneen hytti">
+              <div className="space-y-2">
+                <Text variant="small">
+                  {`${cabin.character.name} on poistunut pelistä. Hytin sisustus ja esineet ovat luettavissa muistona.`}
+                </Text>
+                {cabin.character.removalEpilogue?.trim() && (
+                  <Text variant="muted">{cabin.character.removalEpilogue.trim()}</Text>
+                )}
+                {cabin.claimedRoom && (cabin.canVacate ?? (cabin.character.isOwn || isGm)) && (
+                  <div className="pt-1">
+                    <ConsoleButton
+                      variant="danger"
+                      size="compact"
+                      loading={vacateMutation.isPending}
+                      onClick={() => setConfirmVacateOpen(true)}
+                    >
+                      Vapauta muistohytti
+                    </ConsoleButton>
+                  </div>
+                )}
+              </div>
+            </NoticePanel>
+          )}
+
           {!cabin.claimedRoom ? (
             <NoticePanel variant="info" title="Hyttiä ei ole vielä varattu">
               <Text variant="small">
@@ -554,6 +598,20 @@ export function CabinSheetContent({ overview, basePath, isGm, onClose }: CabinSh
         onConfirm={() => {
           if (confirmDeleteItem) {
             deletePossessionMutation.mutate(confirmDeleteItem.id);
+          }
+        }}
+      />
+      <ConfirmDialog
+        open={confirmVacateOpen}
+        onOpenChange={setConfirmVacateOpen}
+        title="Vapauta muistohytti?"
+        description="Kaatuneen hahmon omistukset säilyvät historiassa, mutta hytti vapautuu muun miehistön käyttöön."
+        confirmLabel="Vapauta hytti"
+        cancelLabel="Peruuta"
+        variant="danger"
+        onConfirm={() => {
+          if (cabin?.claimedRoom) {
+            vacateMutation.mutate(cabin.claimedRoom.key);
           }
         }}
       />

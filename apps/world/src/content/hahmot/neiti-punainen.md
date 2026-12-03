@@ -9,17 +9,17 @@ parent_label: "Verhonkutojat"
 station: 07-katedraali
 station_name: "Katedraali"
 role: "Tiedonvälittäjä ja seurapiirivaikuttaja"
-status: "Aktiivinen"
+status: "Edesmennyt"
 color: accent
 ---
 
-Neiti Punainen on Ekklesian Verhonkutojien kokenut tiedonvälittäjä ja seurapiirivaikuttaja Katedraali-asemalta. Hän operoi kirkon kulisseissa, joissa maineet rakennetaan, juorut hinnoitellaan ja julkiset urat katkaistaan ilman kameroita.
+Neiti Punainen oli Ekklesian Verhonkutojien kokenut tiedonvälittäjä ja seurapiirivaikuttaja Katedraali-asemalta. Hän operoi kirkon kulisseissa, joissa maineet rakennettiin, juorut hinnoiteltiin ja julkiset urat katkaistiin ilman kameroita.
 
 ### Ulkoasu ja profiili
-Neiti Punainen on itsevarma, teräväkielinen ja tarkkaan harkitusti esiintyvä nainen, joka säilyttää kylmän hymynsä ja salonkikelpoisen ryhtinsä myös karuissa olosuhteissa. Hän lukee keskustelukumppaniensa eleitä ja heikkouksia nopeasti ja muotoilee huomionsa piikikkäiksi mutta näennäisen kohteliaiksi kommenteiksi.
+Neiti Punainen oli itsevarma, teräväkielinen ja tarkkaan harkitusti esiintyvä nainen, joka säilytti kylmän hymynsä ja salonkikelpoisen ryhtinsä myös karuissa olosuhteissa. Hän luki keskustelukumppaniensa eleitä ja heikkouksia nopeasti ja muotoili huomionsa piikikkäiksi mutta näennäisen kohteliaiksi kommenteiksi.
 
 ### Asema ja vaikutusvalta
-Verhonkutojien sisäpiirissä Punaisella on vahvat yhteydet sekä Katedraalin ja Ikonin lähetysverkostoihin että Seulan tietopörssiin. Hänen vaikutusvaltansa perustuu tietoon: hän tuntee Kynnyksen julkisuuden henkilöiden taustat, skandaalit ja keskinäiset velkasuhteet ja osaa käyttää niitä oikealla hetkellä.
+Verhonkutojien sisäpiirissä Punaisella oli vahvat yhteydet sekä Katedraalin ja Ikonin lähetysverkostoihin että Seulan tietopörssiin. Hänen vaikutusvaltansa perustui tietoon: hän tunsi Kynnyksen julkisuuden henkilöiden taustat, skandaalit ja keskinäiset velkasuhteet ja osasi käyttää niitä oikealla hetkellä.
 
 ### Tunnetut toimet ja raportoidut tapahtumat
-Neiti Punainen kuului ennen Seulan huutokaupan tragediaa edesmenneen Iridiumkardinaalin lähipiiriin ja matkusti tämän seurueessa Seulalle. Kardinaalin kuoleman jälkeen Punainen on pysynyt tiiviisti mukana Verhonkutojien sisäisessä uudelleenjärjestäytymisessä ja Kynnyksen diplomaattisissa yhteyksissä.
+Neiti Punainen kuului ennen Seulan huutokaupan tragediaa edesmenneen Iridiumkardinaalin lähipiiriin ja matkusti tämän seurueessa Seulalle. Kardinaalin kuoleman jälkeen hän jatkoi aktiivisesti Kynnyksen diplomaattisissa yhteyksissä, kunnes menehtyi Pakollisen Uhrilampaan suljetussa neuvotteluillassa Pöytä-asemalla.

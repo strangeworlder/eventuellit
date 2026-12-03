@@ -228,27 +228,44 @@ function RulesetArticleView({ page, basePath }: { page: MarkdownPage; basePath: 
     activeSectionLabel,
   });
 
-  // Scroll to a specific section when navigated from search.
-  // Double-rAF ensures layout/paint for the new page content is complete.
+  const [pendingScrollSection, setPendingScrollSection] = useState<string | null>(null);
+
+  // Capture section scroll target from search or glossary links and clear router state
   useEffect(() => {
     const scrollTarget = (location.state as { scrollToSection?: string } | null)?.scrollToSection;
     if (!scrollTarget) return;
 
+    setPendingScrollSection(scrollTarget);
     navigate(pathname, { replace: true, state: {} });
+  }, [location.state, pathname, navigate]);
+
+  // Double-rAF ensures layout/paint for the new page content is complete before scrolling.
+  useEffect(() => {
+    if (!pendingScrollSection) return;
 
     let cancelled = false;
+    let firstFrame = 0;
+    let secondFrame = 0;
 
-    const doScroll = () => {
-      if (cancelled) return;
-      scrollElementIntoScrollRoot(scrollTarget);
-    };
-
-    requestAnimationFrame(() => requestAnimationFrame(doScroll));
+    firstFrame = requestAnimationFrame(() => {
+      secondFrame = requestAnimationFrame(() => {
+        if (cancelled) return;
+        if (!scrollElementIntoScrollRoot(pendingScrollSection)) {
+          document.getElementById(pendingScrollSection)?.scrollIntoView({
+            behavior: "smooth",
+            block: "start",
+          });
+        }
+        setPendingScrollSection(null);
+      });
+    });
 
     return () => {
       cancelled = true;
+      cancelAnimationFrame(firstFrame);
+      cancelAnimationFrame(secondFrame);
     };
-  }, [location.state, pathname, navigate]);
+  }, [pendingScrollSection]);
 
   const heroImage = page.images[0];
   const inContentImages = page.images.slice(1);
@@ -317,7 +334,7 @@ function RulesetIndex({ basePath }: { basePath: string }) {
       <HeadingLevelProvider>
         <Hero
           title="Säännöt"
-          description="Kampanjan sääntökirja — mekaniikat, maailma ja johdanto."
+          description="Kampanjan sääntökirja: johdanto, pöytäkulttuuri, maailma ja mekaniikat."
         />
       </HeadingLevelProvider>
       <PageBody>

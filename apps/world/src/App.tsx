@@ -599,7 +599,10 @@ function ArticleContent({
 
         <div
           ref={articleRef}
-          className={`animate-in fade-in duration-500 space-y-6${hasSidebar ? "" : "mx-auto max-w-3xl"}`}
+          className={cn(
+            "animate-in fade-in duration-500 space-y-6",
+            !hasSidebar && "mx-auto max-w-3xl",
+          )}
         >
           <HeadingLevelProvider>
             <MarkdownRenderer headingIdPrefix={`world-${entry.id}`}>
@@ -789,6 +792,7 @@ function KynnysLayout({
     : (categoryEntries.find((e) => e.id === lastSegment) ?? categoryEntries[0]);
 
   const categoryBasePath = `${basePath}/${categoryId}`;
+  const category = worldCategories.find((c) => c.id === categoryId);
 
   return (
     <Page>
@@ -814,7 +818,7 @@ function KynnysLayout({
             label: entry.title,
             to: `${categoryBasePath}/${entry.id}`,
           }))}
-          label="Valitse asema"
+          label={category?.dropdownLabel ?? "Valitse artikkeli"}
         />
       </div>
 

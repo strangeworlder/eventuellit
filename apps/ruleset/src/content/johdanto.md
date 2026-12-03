@@ -64,13 +64,12 @@ kehittyy mekaanisesti kunkin jakson vaatimusten ja tyylilajin mukaisesti.
 Pelikertojen tapahtumat ja teot tallentuvat verkossa ylläpidettävään **perimätietoon**, joka toimii 
 universumin yhteisenä muistina. Pelaajat voivat halutessaan kirjoittaa myös itse osan tästä historiasta.
 
-### Pelitapa ja turvallisuus
+### Pelipaikka ja valmistautuminen
 
 Pelipaikka vaihtelee tilanteen mukaan, mutta pelaamme kasvotusten **Helsingin seudulla** arkisin 
 työpäivän jälkeen. Toisinaan pelaamme jonkun pelaajan tarjoamassa tilassa, 
 toisinaan Helsingin keskustan kahviloissa. Kahvilassa pelattaessa on hyvä varautua mahdolliseen 
-tilamaksuun tai vähimmäisostokseen. Jotta peli pysyy kaikille turvallisena moraalisesti vaativien 
-teemojen äärellä, käytämme keskustelutyökaluja kuten **Lines & Veils** -menetelmää sekä **X-korttia**. 
+tilamaksuun tai vähimmäisostokseen. Lue yhteispelin periaatteet ja turvallisuustyökalut [Pöytäkulttuuri-sivulta](/ruleset/poytakulttuuri).
 
 Osallistuminen ei vaadi sääntökirjan muistamista tai teknistä valmistautumista. 
 Pelissä on pysyvä [ydinmekaniikka](/ruleset/mekaniikat), mutta järjestelmä joustaa kunkin jakson 

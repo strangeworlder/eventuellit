@@ -34,9 +34,19 @@ Opposed checks (especially conflicts) should prefer opposition-based resolution 
 
 ### Critical Success (Doubles)
 
-If an axis succeeds and at least two dice show the same face value → critical success with meaningful advantage.
+If an axis succeeds and at least two dice show the same face value, the roll is a critical success with a meaningful advantage. The matching dice do not need to beat the threshold individually as long as the axis succeeds. The GM may allow a critical success to compensate for failure on another axis in the same roll.
+
+### Multiple Successes & Demanding Axes
+
+- A single die reaching 2x the threshold counts as 2 successes, 3x counts as 3 successes, and so on.
+- A demanding axis can require more than one success to pass.
 
 ## Character Model
+
+### Archetypes (Hahmon tyyppi)
+
+- **Sotilas:** Starting Sisu `3n8`, 2 skills
+- **Ekspertti:** Starting Sisu `3n6`, 3 skills
 
 ### Core Attributes
 
@@ -48,67 +58,77 @@ Three categories, each with two attributes:
 | **Mieli** | Ymmärrys | Persoona |
 | **Terä** | Näkemys | Näppäryys |
 
-- Characters select two strong attributes → **+n4** each
-- When applicable, roll attribute die and add to axis result
+- Characters select two strong attributes (or the same attribute twice) for **+n4** each
+- When applicable, roll one attribute die and add its result to one d20 result on that axis (max 1 attribute die per axis)
 
 ### Kesto (Endurance)
 
 - Category Kesto starts at **8** for Keho, Mieli, and Terä
-- Each +n4 in an attribute raises parent category Kesto by **+2**
+- Each category increases by half the sum of its two attributes' max die values (e.g., `+n4` adds `+2` Kesto)
+- **Rasituksen siirto:** Replace 1 Kesto loss in one category by paying 2 Kesto from another category
 
 ### Skills & Equipment
 
-- **Skills** = narrative permission gates for specialized actions
-- **Equipment** = narrative/mechanical enabler (unlocks attempts, adds axes, defines damage die)
-- Missing skill/equipment: attempt by paying **1 Kesto** from relevant category
+- **Skills** = narrative permission gates for specialized actions (episode-specific or GM-approved)
+- **Equipment** = narrative/mechanical enabler (locks 1-5 Kesto while equipped; weapons define damage die and attack-axis dice limits)
+- Missing skill/equipment: attempt by paying **1-3 Kesto** from the relevant category
 - Positive fictional positioning may waive Kesto payment
 
 ## Cooperation
 
 ### Assist
-One character assists another's axis roll → on success, acting character gains **+1n20** next roll.
+One character assists another's axis roll. On success, the acting character gains **+1n20** on their next roll (max +1n20 per roll).
 
 ### Group Action
-Participants pool dice into shared axes. GM evaluates result quality against group size and scene demands.
+Participants pool dice into shared axes. Axes either require a combined number of successes from the group (typically between 1 and the number of acting characters) or one or more successes per character to avoid the axis's risk.
 
 ### Environment Effects
-- **Positive:** Can waive Kesto access costs
-- **Negative:** Can add mandatory axes and/or raise thresholds
+- Can add or remove axes (positive or negative), adjust Kesto costs, or modify success thresholds.
 
 ## Combat Flow: Ajastin 20-0
 
 ### Round Structure
-1. **Declaration:** GM telegraphs normal opponent intent → players declare and allocate → GM telegraphs special-opponent intent
-2. **Initiative:** Dice on Aloite axis define tempo (either `5 × dice committed` or highest die)
-3. **Movement:** Own axis; one die = one zone shift
-4. **Resolution:** Actions resolve in Ajastin order
+1. **Declaration:** GM telegraphs normal opponent intent and timer positions, players declare and allocate dice, then GM telegraphs special-opponent intent
+2. **Initiative:** Dice on Aloite axis define tempo: `5 * dice committed` or highest die rolled, whichever is higher
+3. **Movement:** Own axis; one die moves up to **6 m** (unobstructed movement requires no roll)
+4. **Defense:** Each hit on Puolustus removes one attacker hit of the defender's choice
+5. **Attack:** Successful attack deals damage; if dice were committed to Hyökkäys and the roll fails, still roll damage using only the target's Uhkanopat
+6. **Resolution:** Actions resolve in Ajastin order (highest first; players break ties)
 
 ## Damage System
 
 ### Sisu First
-Incoming damage interacts with **Sisu** first. Damage removes Sisu dice whose face value ≤ damage magnitude.
+Combine attacker damage dice and the target's Uhkanopat into **vaurionopat**. The defender rolls **Sisu** dice and compares 1:1: if a damage die is strictly greater than a Sisu die, remove that pair. Continue until Sisu runs out or all remaining Sisu dice are greater than or equal to the remaining damage dice.
 
 ### Uhkanopat
-If attack doesn't remove Sisu → creates/accumulates **Uhkanopat** (amplifies subsequent hits).
+If an attack causes no loss to Sisu, Kesto, or Harmi, add the attack's damage die to the target's **uhkanoppapino**. Otherwise, clear the target's uhkanoppapino.
 
 ### Kesto & Harmi
-- Sisu depleted → damage converts to Kesto loss (1:1) or **Harmi**
-- No Sisu → apply impact from highest relevant damage/threat die
+- Sisu depleted: lose Kesto equal to the highest remaining damage die, or take one **Harmi**
 - Each Harmi is a **named tag** (free-text label written by the player, e.g., "Palovamma", "Shokki")
 - **Active** (unhealed) Harmi tags reduce the action pool by **-1n20** each
 - **Healed** Harmi tags no longer reduce the pool but persist and count toward the removal threshold
-- At **5 total Harmi** (active + healed) → character removed from play
+- At **5 total Harmi** (active + healed), the character is removed from play
 
-## Recovery & Advancement
+## Recovery, Advancement & Downtime
 
 ### Recovery
-Between episodes: Sisu and Kesto recover. Harmi tags can be healed through downtime/maintenance procedures between episodes. Healed tags remain on the character but stop affecting the dice pool.
+- Start of combat: recover 1 lost Sisu die
+- Rest during an episode: recover full Sisu and 1 Kesto in each category, clear uhkanoppapino
+- Between episodes: recover full Sisu and Kesto, clear uhkanoppapino
+- Active Harmi tags require between-episode downtime healing and a narrative explanation
 
-### Advancement
-End of episode:
+### Advancement (Start of New Episode)
 - Add one **n4** to an attribute
-- Two equal dice combine → next tier: `n4 → n6 → n8 → n10 → n12`
-- Choose reward: new skill + **+1n6 Sisu** OR **+1n8 Sisu**
+- Three equal dice combine into the next tier: `3n4 -> n6 -> n8 -> n10 -> n12`
+- Recalculate Kesto (`8 + sum of category attribute max die values / 2`)
+- Choose reward: **(2 new skills + 1n6 Sisu)** OR **(1 new skill + 1n8 Sisu)**
+
+### Downtime (Väliaikatoiminnot on Aamunkoi)
+Between episodes, characters allocate their available dice pool (`5n20 - active Harmit`, without attribute dice) across:
+- **Harmien parantaminen:** 1 die heals 1 active Harmi (marks healed; stops reducing pool, still counts toward 5-Harmi limit)
+- **Tutkimus- ja projektikellot:** Clocks of `4 / 6 / 8 / 10 / 12` segments; each n20 hitting `OK 13` adds `+1` tick, and critical doubles (hit + matching pair) add `+1` extra tick
+- **Keikkavalmistautuminen:** Commit dice and describe preparation to carry an advantage into the next episode
 
 ## Technical Implementation Requirements
 

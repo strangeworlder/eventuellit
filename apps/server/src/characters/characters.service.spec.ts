@@ -195,7 +195,13 @@ describe("CharactersService", () => {
     const result = await service.findAll();
     expect(mockDb.select).toHaveBeenCalled();
     expect(result).toEqual([
-      { ...charRow, episodes: [], monkPowers: [], hasPlayedSessions: false },
+      {
+        ...charRow,
+        episodes: [],
+        monkPowers: [],
+        hasPlayedSessions: false,
+        removalEpisodeTitle: null,
+      },
     ]);
   });
 
@@ -1319,6 +1325,139 @@ describe("CharactersService", () => {
       expect(result.markdown).toContain("- **Tatuointi 2:** *Ei vielä kuvailtu.*");
       expect(result.markdown.indexOf("#### Tatuoinnit")).toBeLessThan(
         result.markdown.indexOf("#### Munkin voimat"),
+      );
+    });
+  });
+
+  describe("character death and removal lifecycle", () => {
+    it("allows manual removal with episode and epilogue and archives active personal ship clocks", async () => {
+      mockDb.query.characters.findFirst.mockResolvedValueOnce({
+        id: 10,
+        userId: 1,
+        name: "Kalle",
+        harmit: [{ text: "Palovamma", healed: false }],
+        removedFromPlayAt: null,
+        removalEpilogue: null,
+        removalEpisodeId: null,
+        monkAdvancementsAllowed: 0,
+        tattoos: [],
+      });
+      mockDb.query.episodes.findFirst.mockResolvedValueOnce({ id: 5, title: "Jakso 5" });
+      mockDb.returning.mockResolvedValueOnce([
+        {
+          id: 10,
+          userId: 1,
+          name: "Kalle",
+          removedFromPlayAt: new Date("2026-12-03T08:00:00.000Z"),
+          removalEpilogue: "Jäi pitämään ilmalukkoa auki muille.",
+          removalEpisodeId: 5,
+        },
+      ]);
+
+      const updated = await service.update(
+        10,
+        {
+          removedFromPlayAt: "2026-12-03T08:00:00.000Z",
+          removalEpisodeId: 5,
+          removalEpilogue: "  Jäi pitämään ilmalukkoa auki muille.  ",
+        },
+        1,
+        "player",
+      );
+
+      expect(updated.removalEpisodeId).toBe(5);
+      expect(mockDb.set).toHaveBeenNthCalledWith(
+        1,
+        expect.objectContaining({
+          removedFromPlayAt: new Date("2026-12-03T08:00:00.000Z"),
+          removalEpisodeId: 5,
+          removalEpilogue: "Jäi pitämään ilmalukkoa auki muille.",
+        }),
+      );
+      expect(mockDb.set).toHaveBeenNthCalledWith(
+        2,
+        expect.objectContaining({
+          status: "archived",
+        }),
+      );
+    });
+
+    it("preserves manual removedFromPlayAt when editing harmit below 5", async () => {
+      const removedAt = new Date("2026-12-03T08:00:00.000Z");
+      mockDb.query.characters.findFirst.mockResolvedValueOnce({
+        id: 10,
+        userId: 1,
+        name: "Kalle",
+        harmit: [{ text: "Palovamma", healed: false }],
+        removedFromPlayAt: removedAt,
+        monkAdvancementsAllowed: 0,
+        tattoos: [],
+      });
+      mockDb.returning.mockResolvedValueOnce([
+        {
+          id: 10,
+          removedFromPlayAt: removedAt,
+        },
+      ]);
+
+      await service.update(
+        10,
+        {
+          harmit: [
+            { text: "Palovamma", healed: false },
+            { text: "Shokki", healed: false },
+          ],
+        },
+        1,
+        "player",
+      );
+
+      expect(mockDb.set).toHaveBeenCalledTimes(1);
+      expect(mockDb.set).toHaveBeenCalledWith(
+        expect.objectContaining({
+          removedFromPlayAt: removedAt,
+        }),
+      );
+    });
+
+    it("restores a removed character with fewer than 5 harmit and rejects restore with 5 harmit", async () => {
+      mockDb.query.characters.findFirst.mockResolvedValueOnce({
+        id: 10,
+        userId: 1,
+        name: "Kalle",
+        harmit: [
+          { text: "H1", healed: false },
+          { text: "H2", healed: false },
+          { text: "H3", healed: false },
+          { text: "H4", healed: false },
+          { text: "H5", healed: false },
+        ],
+        removedFromPlayAt: new Date("2026-12-03T08:00:00.000Z"),
+        monkAdvancementsAllowed: 0,
+        tattoos: [],
+      });
+
+      await expect(service.update(10, { removedFromPlayAt: null }, 1, "player")).rejects.toThrow(
+        BadRequestException,
+      );
+
+      mockDb.query.characters.findFirst.mockResolvedValueOnce({
+        id: 10,
+        userId: 1,
+        name: "Kalle",
+        harmit: [{ text: "H1", healed: false }],
+        removedFromPlayAt: new Date("2026-12-03T08:00:00.000Z"),
+        monkAdvancementsAllowed: 0,
+        tattoos: [],
+      });
+      mockDb.returning.mockResolvedValueOnce([{ id: 10, removedFromPlayAt: null }]);
+
+      const restored = await service.update(10, { removedFromPlayAt: null }, 1, "player");
+      expect(restored.removedFromPlayAt).toBeNull();
+      expect(mockDb.set).toHaveBeenCalledWith(
+        expect.objectContaining({
+          removedFromPlayAt: null,
+        }),
       );
     });
   });

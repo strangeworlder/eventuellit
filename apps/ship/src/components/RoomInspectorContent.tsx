@@ -101,10 +101,9 @@ export function RoomInspectorContent({
     [overview.clocks, room.key],
   );
 
-  const isOwnOccupiedCabin = Boolean(
-    room.kind === "cabin" &&
-      room.occupant &&
-      overview.myCharacters.some((c) => c.id === room.occupant?.characterId),
+  const isFallenCabin = Boolean(room.kind === "cabin" && room.occupant?.isRemovedFromPlay);
+  const canVacateCabin = Boolean(
+    room.kind === "cabin" && room.occupant && (room.occupant.isOwn || isGm),
   );
 
   const revealed = !room.isLocked || isGm;
@@ -161,8 +160,18 @@ export function RoomInspectorContent({
           {room.statusLabel}
         </ConsolePill>
         {room.occupant && (
-          <ConsolePill tone={room.occupant.isOwn ? "accent" : "secondary"}>
-            {`Asukas: ${room.occupant.name}`}
+          <ConsolePill
+            tone={
+              room.occupant.isRemovedFromPlay
+                ? "alert"
+                : room.occupant.isOwn
+                  ? "accent"
+                  : "secondary"
+            }
+          >
+            {room.occupant.isRemovedFromPlay
+              ? `Kaatuneen hytti: ${room.occupant.name}`
+              : `Asukas: ${room.occupant.name}`}
           </ConsolePill>
         )}
       </div>
@@ -283,6 +292,15 @@ export function RoomInspectorContent({
         </NoticePanel>
       )}
 
+      {/* Fallen crew member memorial cabin notice */}
+      {isFallenCabin && room.occupant && (
+        <NoticePanel variant="info" title="Kaatuneen hytti">
+          <Text variant="small">
+            {`${room.occupant.name} on poistunut pelistä. Hytin tavarat ovat luettavissa, ja pelaaja tai pelinjohtaja voi vapauttaa hytin muun miehistön käyttöön.`}
+          </Text>
+        </NoticePanel>
+      )}
+
       {/* Room details with ObscuredWrapper for sealed rooms */}
       <ObscuredWrapper revealed={revealed}>
         <div className="space-y-3">
@@ -322,13 +340,13 @@ export function RoomInspectorContent({
               >
                 Avaa hytin näkymä
               </ConsoleButton>
-              {isOwnOccupiedCabin && (
+              {canVacateCabin && (
                 <ConsoleButton
                   variant="danger"
                   loading={vacateMutation.isPending}
                   onClick={() => setConfirmVacateOpen(true)}
                 >
-                  Luovu hytistä
+                  {isFallenCabin ? "Vapauta muistohytti" : "Luovu hytistä"}
                 </ConsoleButton>
               )}
             </div>
@@ -411,9 +429,13 @@ export function RoomInspectorContent({
       <ConfirmDialog
         open={confirmVacateOpen}
         onOpenChange={setConfirmVacateOpen}
-        title="Luovu hytistä?"
-        description="Hytin omistukset säilyvät hahmollasi, mutta hytti vapautuu muiden käyttöön."
-        confirmLabel="Luovu hytistä"
+        title={isFallenCabin ? "Vapauta muistohytti?" : "Luovu hytistä?"}
+        description={
+          isFallenCabin
+            ? "Kaatuneen hahmon omistukset säilyvät historiassa, mutta hytti vapautuu muun miehistön käyttöön."
+            : "Hytin omistukset säilyvät hahmollasi, mutta hytti vapautuu muiden käyttöön."
+        }
+        confirmLabel={isFallenCabin ? "Vapauta hytti" : "Luovu hytistä"}
         cancelLabel="Peruuta"
         variant="danger"
         onConfirm={() => {

@@ -465,4 +465,67 @@ describe("ShipService.updateRoom validation", () => {
     expect(updated.name).toBe("Paikattu kylkilaipio");
     expect(updated.statusTone).toBe("normal");
   });
+
+  it("exposes fallen character memorial cabin as read-only and vacatable by owner", async () => {
+    const removedAt = new Date("2026-12-03T08:00:00.000Z");
+    mockDb.limit.mockResolvedValueOnce([
+      {
+        id: 77,
+        userId: PLAYER_USER.id,
+        name: "Meri",
+        archetype: "Ekspertti",
+        removedFromPlayAt: removedAt,
+        removalEpilogue: "Katosi sumuun.",
+        harmit: [],
+        ownerName: "pelaaja",
+      },
+    ]);
+    mockDb.query.shipRooms.findFirst.mockResolvedValueOnce({
+      id: 12,
+      key: "cabin-b01",
+      deckNumber: 2,
+      kind: "cabin",
+      name: "Hytti B-01",
+      claimedByCharacterId: 77,
+    });
+    mockDb.orderBy.mockResolvedValueOnce([
+      {
+        id: 5,
+        characterId: 77,
+        name: "Kompassi",
+        description: "Vanha messinkikompassi",
+        gmMechanicalNotes: null,
+        orderIndex: 0,
+      },
+    ]);
+
+    const details = await service.getCabinDetails(77, PLAYER_USER);
+    expect(details.character.isRemovedFromPlay).toBe(true);
+    expect(details.character.removalEpilogue).toBe("Katosi sumuun.");
+    expect(details.canEditInterior).toBe(false);
+    expect(details.canVacate).toBe(true);
+    expect(details.possessions).toHaveLength(1);
+
+    // Owner can vacate the memorial cabin
+    mockDb.query.shipRooms.findFirst.mockResolvedValueOnce({
+      id: 12,
+      key: "cabin-b01",
+      claimedByCharacterId: 77,
+    });
+    mockDb.query.characters.findFirst.mockResolvedValueOnce({
+      id: 77,
+      userId: PLAYER_USER.id,
+      removedFromPlayAt: removedAt,
+    });
+    mockDb.returning.mockResolvedValueOnce([
+      {
+        id: 12,
+        key: "cabin-b01",
+        claimedByCharacterId: null,
+      },
+    ]);
+
+    const vacated = await service.vacateCabin("cabin-b01", PLAYER_USER);
+    expect(vacated.claimedByCharacterId).toBeNull();
+  });
 });

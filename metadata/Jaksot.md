@@ -2455,7 +2455,7 @@ Esimerkkejä motiiveista:
 #### Sessiot
 
 * #01 Sessio 1 (30.11.2026) — Pelattu
-* #02 Sessio 2 (2.12.2026) — Seuraava
+* #02 Sessio 2 (2.12.2026) — Pelattu
 
 #### Sijainti
 
@@ -2466,6 +2466,14 @@ Esimerkkejä motiiveista:
 Pelin alussa jokainen hahmo saa kolme salaista tietoa: henkilökohtaisen motiivinsa Pakollista Uhrilammasta vastaan, piiloteltavan salaisuuden sekä tiedon omasta roolistaan. Saat tietää, oletko murhaaja, murhaajan apuri vai oletko syyllistynyt kartanossa johonkin muuhun laittomaan.
 
 Väärän syyllisen luovuttaminen ei avaa ovia. Ulkona Erottajat irrottavat tuomitun *Sisäinen ääni* -implantin kuoleman jälkeen ja vertaavat sen muistoja uhrin implanttiin. Pääsette ulos vasta, kun oikea tekijä selviää.
+
+### Jakson yhteenveto
+
+Yume, Yune, Jusuk ja Irian saapuvat kukin omien kutsujensa perässä Pöytä-asemalle, riisuutuvat karanteenissa nuhjuisiin oloasuihin ja kulkevat spektrilasikuutioiden sokkelon läpi Erottajien edustajan, Pakollisen Uhrilampaan, suljettuun yksityiskartanoon. Heitä yhdistää heti alun tarkentunut yhteinen uni Suuren sodan aikaisesta kartanotaistelusta neljänä kapinasotilaana (Aledon, Mislie, Ragio ja Zona) sekä *Sisäiseen ääneen* piirtyvä harvinainen kaksoisvaroitus kahdesta Pyhimyksestä: Vaara 2 Harmoniasta ja Vaara 8 Aksioksesta. Ruokasalin kireän päivällisen ja sivuhuoneiden salakäytävälöytöjen jälkeen kartanon sähköt katkeavat äkisti. Valojen palattua Pakollinen Uhrilammas makaa kuolleena Työhuoneessaan, ruumiin kädestä paljastuu Kultakruunun sinettisormus (tunnistaen uhrin Yunen velipuoleksi), ja kartano lukittuu Pöydän kuolemantuomioprotokollan alle.
+
+Toisessa sessiossa Harmonia taivuttaa keittiössä syanidiomenasta lyyhistyneen Jusukin pelastamisen täydeksi lääkäridraamaksi, jossa Irian poistaa veitsillä luunsirpaleen hänen päästään. Ruokasalissa vieraiden äänestys tuomitsee Tohtori Purppuran ulos, mutta oven takana odottaakin raketinheittimellä varustautunut Aksios, joka tuhoaa syyttömän Purppuran ja astuu sisään kartanoon. Harmonian pyyhkiessä kartanoa steriilin valkoiseksi ryhmä selvittää sähkökaapin ajastimen, rikotut viestintälaitteet ja Kultakruunun sinettisormukseen piilotetun myrkkyneulan. Aksios vaatii kirjastossa olleelta nelikolta seuraavan nimen ja teloittaa syyttömän Herra Vihreän. Tämän jälkeen Irian pelastaa Uhrilampaan ruumiin katoamasta valkoiseen seinään, Yume etsii pakoreitin ja muut raahaavat ruumiin Aksiokselle käyden matkalla kipeät tunnustukset Zonan petoksesta sekä Ragion muistoista.
+
+Nelikko nimeää syylliseksi Uhrilampaan itsensä (3/4), ja Aksios vahvistaa hänet syylliseksi mutta jää silti puhdistamaan koko kartanon. Aksios surmaa kaikki kartanoon jääneet vieraat ja henkilökunnan jäsenet: Neiti Punaisen, Eversti Sinapin, Juristi Sinisen ja Keittiömestari Valkoisen. Yumen ja Irianin vääntäessä pako-oven auki, Jusukin paetessa lepohuoneen kautta ja Yunen juostessa tanssisalista salakäytävään Aksios silpoo Yunen oikean käden ja aiheuttaa hänen vasempaan kylkeensä massiivisen räjähdysvamman. Irian jää taakse heittäen naginatansa suoraan Aksiokseen vetääkseen pyhimyksen huomion pois Yunesta ja kaatuu Aksioksen murskaamana kampanjan ensimmäisenä kuolleena pelaajahahmona. Harmonia raahaa tajuttoman Yunen pakosukkulaan Yumen ja Jusukin rinnalle, ja aluksen irrotessa Pöydältä Irianin ääni jää kaikumaan rauhallisesta sinisestä pisteestä pyytäen Yumea viemään hytissään olevan kirjeen Beatrinalle Torille.
 
 ### Sessio #01 — Sessio 1
 
@@ -2549,4 +2557,77 @@ Pelaajat eivät ole vielä kirjoittaneet kertauksia.
 
 ### Sessio #02 — Sessio 2
 
-**Seuraava** — keskiviikkona 2. joulukuuta 2026
+**Pelattu** — keskiviikkona 2. joulukuuta 2026
+
+#### Pelinjohtajan kertaus
+
+##### **Myrkytetty omena ja keittiön lääkäridraama**
+
+Karvasmantelin maku iskee välittömästi. Jusuk romahtaa keittiön lattialle omena kädessään suu vaahdoten, ja kaikki muut tuntevat hänen tuskansa terävänä kipuaaltona *Sisäisen äänen* kautta. Irian huutaa implantin välityksellä kysyen Jusukin sijaintia, ja tämä saa puristettua ulos yhden ainoan sanan: *"Omena."* Yume ryntää ensimmäisenä keittiöön Yune ja Irian kintereillään.
+
+Samalla hetkellä **Harmonia** kaappaa kohtauksen ja taivuttaa pelastusyrityksen kiiltäväksi sairaaladraamaksi. Keittiön ylävalot kirkastuvat häikäiseviksi, taustalla alkaa soida sydänmonitorin tasainen piippaus, nelikon oloasut vaihtuvat valkoisiin lääkärintakkeihin ja näkymä leikkaa tiukoiksi lähikuviksi kasvoista toisiin kuvan ulkopuolisen käden pyyhkiessä hikeä otsalta. Välskärinä toimiva Irian pitää Jusukin hengissä ja neutraloi syanidimyrkytyksen Yumen ja Yunen avustamana.
+
+Myrkyn väistyessä sairaaladraama vaatii vielä yhden käänteen: kaatumisen voima on irrottanut Jusukin kymmenen vuotta vanhan päävamman kohdalta pienen luunsirpaleen verisuonten taakse. Suora leikkausreitti olisi tappava, joten Irian joutuu leikkaamaan keittiöveitsillä ja improvisoidulla steriloinnilla Yumen ja Yunen toimiessa avustajina. Pitkän, kenenkään häiritsemättömän operaation päätteeksi sirpale putoaa metalliseen astiaan terävällä kilahduksella.
+
+Harmonian kupla hälvenee yhtä äkkiä kuin alkoikin. Jusuk herää pää sidottuna ja päänsärystä kärsien ja selittää hämmentyneenä saaneensa äkillisen, selittämättömän mieliteon puraista aitoa omenaa. Samassa kaiuttimista kajahtaa viimeinen kutsu kokoontua ruokasaliin.
+
+##### **Ruokasalin äänestys ja Tohtori Purppuran teloitus**
+
+Ruokasalissa kuusi muuta vierasta ja henkilökunnan jäsentä odottavat jo pöydän ääressä kireän kyräilyn keskellä. Juristi Sininen ilmoittaa keskustelun kääntyneen uutta nelikkoa vastaan ja vieraiden olevan valmiita äänestämään syyllisen ulos saman tien. Nelikko pakottaa huoneen käymään ensin läpi alibit ja löydetyt todisteet:
+
+* Pimennyksen hetkellä vain **Yumella** ja **Keittiömestari Valkoisella** on yhteinen alibi kirjastosta. Muut väittävät olleensa yksin eri huoneissa.
+* **Yune** tivaa Valkoiselta keittiössä käyneiden nimet (Sininen, Vihreä ja Yune) sekä kadonneen viskipullon sijainnin. Valkoinen valehtelee silminnähden tietämättömyydestään, ja myös Herra Vihreä vaivaantuu; lähietäisyydeltä molempien hengitys haiskahtaa viskiltä.
+* **Irian** kokoaa syytöksen Juristi Sinistä vastaan: tämä yritti estää Irianin saapumisen, riiteli Uhrilampaan kanssa illallisella ja valehteli lakikirjan muotoisista klipsikorvakoruista, joille ei ole lävistyksiä kummallakaan. Neiti Punainen tuhahtaa halveksuvasti, ettei koskaan käyttäisi sellaista rihkamaa.
+* **Tohtori Purppura** paljastaa löytäneensä korvakorun parin pimennyksen aikana kartanon salakäytävän lattialta, mikä sitoo Sinisen salakäytäviin juuri murhan hetkellä. Sininen kiistää silti päässeensä koskaan työhuoneeseen asti.
+
+Aseman järjestelmä käynnistää salaisen äänestyksen *Sisäisen äänen* kautta. Ensimmäinen kierros päättyy tasapeliin **Yumen** ja **Tohtori Purppuran** välillä muiden vieraiden suunnatessa äänensä Yumea vastaan. Uusintakierros ratkeaa äänin 6-4 Purppuraa vastaan, ja kuulutus käskee toimittamaan hänet aulaan. Äänestyksen jälkeen Juristi Sininen näyttää laskelmoivan tyytyväiseltä, Eversti Sinappi kätkee kylmän turhautumisensa (ja hänen ihonsa alla erottuu korviin saakka ulottuva panssarointi), Herra Vihreä kiehuu pettymyksestä Yumen jäätyä henkiin ja Valkoinen tuijottaa jääkylmästi erityisesti Sinappia, Jusukia ja Yumea.
+
+Paniikkiin ajautunut Tohtori Purppura syöksyy ruokasalista lepohuoneeseen ja alkaa hapuilla epätoivoisesti kirjahyllyä salakäytävän avaamiseksi, mikä osoittaa hänen olleen liikkeellä täysin sokkona. Irian ehtii paikalle ennen Eversti Sinappia ja puhuu murtuneen tutkijan rauhallisesti kävelemään aulaan. Matkalla Purppura kertoo löytäneensä toisen korvakorun salakäytävästä työhuoneen takaa.
+
+Aulan ovilla nauhoitettu kuulutus pyytää syytettyä astumaan eteen. Kun ovet aukeavat, ensimmäinen näky on lattialle leviävä punainen lammikko ja korvia huumaava jysähdys: **Tohtori Purppura** räjähtää punaiseksi sumuksi. Oviaukossa seisoo kaksi ja puolimetrinen, purppuraiseen riimukirjailtuun voimahaarniskaan pukeutunut hahmo yhdellä kädellä kannettava raketinheitin kourassaan: **Aksios**. Pyhimys toteaa eleettömästi *"Hän ei ollut syyllinen"*, astuu sisään kartanoon ja ovet sulkeutuvat sen perässä. Irian lähettää implanttiin paniikkiviestin Aksioksen saapumisesta ja perääntyy varovasti kohti työhuonetta.
+
+##### **Steriili kartano, sinettisormus ja Herra Vihreän kuolema**
+
+Työhuoneessa Irian löytää Pakollisen Uhrilampaan ruumiin koskemattomana ja Yumen aidosti kyynelehtimässä syyttömänä teloitetun Purppuran vuoksi. Ruokasalissa Yune haastaa Keittiömestari Valkoisen kirjastokäynnistä; Valkoinen väittää Uhrilampaan kutsuneen hänet sinne kahden kesken. Kun tieto Aksioksen saapumisesta saavuttaa salin, **Herra Vihreä** murtuu täysin muistaessaan Norsunluutornin Sumujuhlan teurastuksen ja käpertyy tärisevänä nurkkaan toimintakyvyttömäksi.
+
+Jusuk köpöttelee Valkoisen luokse kysymään, mitä pahaa hän on tälle tehnyt, ja näyttää keittiöstä löytämänsä valokuvan Valkoisen tyttärestä ja itsestään. Valkoinen räjähtää raivoon ja tuskaan huutaen Jusukin ilmestyneen paikalle kymmenen vuoden jälkeen elossa kuin mitään ei olisi tapahtunut. Hän tempaa valokuvan takaisin ja lyyhistyy itkemään menetettyä tytärtään.
+
+Samaan aikaan valvomatta jäänyt **Harmonia** etenee vauhdilla. Kartanon vanhat huonekalut, tapetit ja rustiikkiset yksityiskohdat katoavat sileän, steriilin valkoisen näyteikkunapinnan alle uhaten pyyhkiä pois viimeisetkin fyysiset todisteet. Nelikko hajaantuu viimeiselle tutkintakierrokselle:
+
+* **Yume** löytää salakäytävästä sähkökaapin, johon on asennettu ammattimaisesti ja työkaluilla juotettu Tuhkan puolueen ajastin juuri tuota iltaa varten. Harmonian hienovaraisuudesta riisutun tyylilajin ansiosta hän nappaa takanreunukselta aseekseen myös avoimesti esillä olevan katanan ja lähettää *Astian* kautta Jamirille viestin peläten kuolevansa kartanossa.
+* **Jusuk** kartoittaa salakäytävät ja varmistaa niiden yhdistävän jokaista huonetta tirkistysaukkoineen; nopeimmat reitit työhuoneeseen kulkevat lepohuoneesta, kirjastosta ja tanssisalista. Hän tutkii lisäksi sinivaloiseksi laboratorioksi muuttuneen kasvihuoneen todeten sieltä löytyvän vain yrttejä ja tavallisia kasveja, ja yrittää jututtaa Eversti Sinappia saamatta tästä mitään irti.
+* **Irian** tarkistaa kirjaston viestintälaitteiston, toteaa sen tarkoituksella sabotoiduksi piuhat irti repimällä ja alkaa selittämättömän pakon ajamana korjata sitä. Samalla hän löytää kirjastosta kadonneen viskipullon, joka tuoksuu täysin puhtaalta ilman karvasmantelia (myrkky oli lisätty vain lasiin), ja selvittää ruumiista pistosjäljen syntyneen tavallista injektioneulaa paksummasta piikistä.
+* **Yune** käy läpi ennen kartanoon saapumistaan Neiti Punaisesta tekemänsä taustatarkistuksen, joka paljastaa Punaisen menettäneen useita kumppaneita näyttävissä suorissa lähetyksissä ja pitävän kytköksiä Pyhän Tragedian lapsiin. Juristi Sininen myöntää lakimieskollegalleen järkyttyneensä Aksioksesta odotettuaan tavanomaista lakiprosessia, kuvaa Punaista onnenonkijaksi, jonka Uhrilammas piti lähellään vihollisena, ja paljastaa Uhrilampaan ostaneen Kultakruunun katoamisen jälkeen kaikki Herra Vihreän velat ja omaisuuden. Eversti Sinapin käytös puolestaan paljastaa hänen suunnitelmiensa menneen pieleen heti illan alussa kirjaston katkenneen puheluyhteyden myötä.
+
+Kirjastoon kokoontunut nelikko liittää viimein palaset yhteen. Irianin havainto paksummasta pistosjäljestä sulkee pois tavallisen injektioneulan, eikä Juristi Sinisen klipsikorvakorussa ole piilomekanismia. Kun Yume ojentaa **Kultakruunun sinettisormuksen** Yunelle, tämä tunnistaa suvun perinteen välittömästi: sormukseen on piilotettu myrkkyneula. Koska sormus ja pistosjälki olivat Uhrilampaan eri käsissä, uhri on voinut pistää itseään ja lavastaa koko vierasjoukon kuolemaan.
+
+Ennen kuin ryhmä ehtii toimia oivalluksen pohjalta, Aksios vaatii seuraavaa nimeä suoraan kirjastossa olevalta nelikolta. Äkkitilanteessa ilmoille heitetään **Herra Vihreä**, jonka velkakytkös ja keittiökäynti painavat vaakakupissa. Aksios teloittaa syyttömän Vihreän ruokasalissa, ja Harmonia siivoaa jäljet hetkessä puhtaan valkoisiksi ilman veripisaraakaan.
+
+##### **Ruumiin pelastus, muistojen tunnustukset ja syyllisen tuomio**
+
+Irian saa kirjaston viestintälaitteiston korjattua juuri, kun Harmonia alkaa pyyhkiä työhuoneen todisteita tyhjäksi seinäksi. Irian ehtii kiskaista Pakollisen Uhrilampaan ruumiin ulos huoneesta sekunteja ennen kuin koko rikospaikka katoaa jäljettömiin. Yune varmistaa vielä kaksi viimeistä epäiltyä: Neiti Punainen kuiskaa hänen korvaansa *"Jos olisin syyllinen, olisin kuvannut kaiken. Kuolemassa ei ole mitään järkeä, jos kukaan ei näe"*, ja Eversti Sinappi myöntää suoraan tulleensa tappamaan Uhrilampaan teatraalisesti Jusukin edessä kostoksi kymmenen vuotta sitten myydystä ryhmästään, mutta vakuuttaa jonkun ehtineen ensin. Irian aseistautuu pitkällä kahden käden naginatalla.
+
+**Yume** lähtee etsimään pakoreittiä ja löytää raskaan huolto-oven, jonka takaa avautuu pitkä käytävä kohti spektrilasikuutioita ja satamaa. Samaan aikaan **Irian, Yune ja Jusuk** raahaavat Uhrilampaan ruumista kohti Aksiosta ja käyvät kaksi hiljaista keskustelua:
+
+* **Jusuk ja Irian:** Jusuk lähettää implanttiin yhden sanan kysymyksen: *"Ragio?"* Irian ei vastaa verkon kautta vaan katsoo Jusukia Zonan katseella ennen kuin oma ääni murtuu läpi: hän muistaa Zonan olleen petturi. Koko päivän hänen päässään on kuiskannut ääni, joka tahtoo lopettaa kapinan ennen kuin taivas syttyy jälleen palamaan, sillä Zona sai aikanaan selville, ettei Meripihkalla ollut suunnitelmaa sodan voittamiseksi vaan vain halu polttaa maailma antautumisen sijaan. Jusuk myöntää puolestaan Ragion kaipuun elämän pieniin iloihin saaneen hänet haukkaamaan omenaa miettimättä. Hän arvelee heidän implanttiensa kuuluneen aiemmin Ragiolle ja Zonalle, mutta Irian muistuttaa kokeneensa edellisellä tehtävällä täysin eri sotilaan, tanssia halunneen Rojan, muiston. Kryptan katakombeissa Moorin kanssa kuolleiden aktiivisia implantteja kuullut Jusuk toteaa vain yhden tahon tietävän totuuden: selviytyjän on kysyttävä *Astialta*.
+* **Irian ja Yune:** Kantaessaan ruumista eteenpäin Irian kysyy Yunelta suoraan, tappoiko tämä Uhrilampaan, toivoen vanhan tuttavansa jättäneen edes hänet ansaan houkuttelematta. Yune kiistää murhan, kertoo kuulleensa velipuolisuhteesta vasta Punaiselta ja toteaa jättäneensä Kultakruunun suvun taakseen, vaikka Uhrilammas osallistuikin hänen syntymäperheensä häivyttämiseen.
+
+Kolmikko tuo Pakollisen Uhrilampaan ruumiin aulan suuntaan, ja nelikosta kolme nimeää syylliseksi Uhrilampaan itsensä. Aksios ampuu ruumiin olemattomiin ja lausuu kylmästi: **"Syyllinen."** Murhan ratkeaminen ei kuitenkaan pysäytä pyhimystä. Aksios katsoo ympärilleen ja lähtee rankaisemaan muita kartanon sisällä olevia.
+
+##### **Pako Aksiokselta ja Irianin kuolema**
+
+Kartano syöksyy pakokauhuun. Aksios räjäyttää **Neiti Punaisen** olemattomiin raketinheittimellään, ja eri puolilta kartanoa alkavat kaikua räjähdykset huutojen vaimetessa vähitellen hiljaisuuteen, kun Aksios surmaa kaikki kartanoon jääneet vieraat ja henkilökunnan jäsenet. Nelikon kauhuksi Aksios tuntee myös kartanon salakäytävät ja astuu suoraan niiden sisään.
+
+**Yume ja Irian** vääntävät yhdessä raskaan pako-oven auki. **Yune** juoksee tanssisalin läpi lasista ja kasveista muodostuneen Harmonian ohi salakäytävään, ja **Jusuk** suuntaa lepohuoneeseen, jossa hän yrittää tönäistä Eversti Sinapin selkäytimestä nousevalla judoliikkeellä Aksioksen tielle; vanha komentaja torjuu liikkeen vaivatta. Aksios ampuu **Eversti Sinapin** kuoliaaksi ja saartaa salakäytävään jääneen Yunen. Räjähdys repii Yunen **oikean käden** punaiseksi sumuksi ja kuluttaa hänen viimeiset voimavaransa.
+
+Yunen ollessa puolustuskyvytön ja muiden vasta ulos pyrkimässä **Irian** jää taakse ostamaan heille aikaa. Hän lähettää Jusukille implantin kautta viestin, että tämän salaisuuksien on selvittävä ja että *Astialle* on vietävä terveisiä. Yume uhkaa samalla vetää häntä turpaan, jos hän menee kuolemaan. Irian astuu salakäytävään ja sinkoaa naginatansa täysosumalla suoraan Aksiokseen. Isku ei vahingoita pyhimystä, mutta kääntää Aksioksen raivon pois Yunesta.
+
+Aksios syöksyy Irianin kimppuun, iskee hänet seinään ja repii hänen kätensä irti. Yunen juostessa epätoivoisesti kohti avointa pakoreittiä Aksios kohottaa Irianin ilmaan ja murskaa hänet kuoliaaksi. Irian kaatuu kampanjan ensimmäisenä pelaajahahmona. Viimeisenä tekonaan hän lähettää Yumelle rauhallisen, kuin valmiiksi nauhoitetun viestin *Sisäisen äänen* kautta: *"Jos sä kuulet tän, mä olen kuolemassa. Mun hytissä on kirje, pidä huoli, että Beatrina saa sen."* Sen jälkeen hänen maailmansa supistuu pieneksi, tyyneksi siniseksi pisteeksi ilman kehoa tai aisteja.
+
+Oven kynnyksellä pakeneva Yune saa vielä vasempaan kylkeensä massiivisen räjähdysvamman ja lyyhistyy tajuttomaksi. Juuri kun Harmonian muovinen valkoisuus väistyy verijälkien tahrimilta käytäviltä ja Yume sekä hämmästyttävän ketterästi juokseva Jusuk ehtivät pakosukkulalle, **Harmonia** ilmestyy kuin sotaelokuvan pelastuskohtauksessa, raahaa tajuttoman Yunen alukseen todeten tämän tarvitsevan apua ja päästää kolmikon irtoamaan Pöydältä.
+
+Sukkulan noustessa avaruuteen Yume huutaa epätoivoisesti Irianin perään *Sisäisessä äänessä*. Sinisen pisteen hiljaisuudesta kuuluu vielä Irianin ääni, joka kertoo Beatrinan olleen viimeksi Torilla eikä enää tiedä missä itse on. Yume kiroaa hänet katkerasti keskeneräiseksi jääneestä velastaan, kunnes yhteys vaimenee tyhjyyteen.
+
+#### Pelaajien kertaukset
+
+Pelaajat eivät ole vielä kirjoittaneet kertauksia.

@@ -13,6 +13,7 @@ import { Hero } from "@repo/ui/components/Hero";
 import { Icon } from "@repo/ui/components/Icon";
 import { Input } from "@repo/ui/components/Input";
 import { Stack } from "@repo/ui/components/Layout";
+import { Link } from "@repo/ui/components/Link";
 import { LoadingState } from "@repo/ui/components/LoadingState";
 import { MfeNotFoundRedirect } from "@repo/ui/components/MfeNotFoundRedirect";
 import { NoticePanel } from "@repo/ui/components/NoticePanel";
@@ -39,6 +40,7 @@ import {
 import {
   type CharacterListItem,
   downloadCharactersMarkdown,
+  isCharacterRemovedFromPlay,
   isReservedRebellionSkillName,
   useCharacters,
   useClaimedAnchorIds,
@@ -47,6 +49,7 @@ import {
 } from "./api/characters";
 import { useActiveEpisodes, useEpisodeSkills } from "./api/episodes";
 import { CharacterSheet, NicknamesSection } from "./CharacterSheet";
+import { MemorialWall } from "./MemorialWall";
 import { MonkPowersAdmin } from "./MonkPowersAdmin";
 import { suggestNames } from "./name-generator";
 import { SessionPrepView } from "./SessionPrepView";
@@ -717,7 +720,8 @@ function InnerApp() {
   const getBasePath = () => {
     const segments = pathname.split("/").filter(Boolean);
     if (segments.length === 0) return "";
-    if (["list", "new", "character", "prep", "monk-powers"].includes(segments[0])) return "";
+    if (["list", "new", "character", "prep", "monk-powers", "muistoseina"].includes(segments[0]))
+      return "";
     return `/${segments[0]}`;
   };
 
@@ -733,37 +737,58 @@ function InnerApp() {
 
   const { data: characters, isLoading, refetch: refetchCharacters } = useCharacters();
 
-  // Refetch characters whenever the user navigates to the list page
+  // Refetch characters whenever the user navigates to the list or memorial page
   const isOnListPage =
     pathname.endsWith("/list") || pathname === basePath || pathname === `${basePath}/`;
+  const isOnMemorialPage = pathname.endsWith("/muistoseina") || pathname.includes("/muistoseina/");
   const linkEpisodeIdRaw = new URLSearchParams(search).get("linkEpisodeId");
   const linkEpisodeId =
     linkEpisodeIdRaw && !Number.isNaN(Number(linkEpisodeIdRaw)) ? Number(linkEpisodeIdRaw) : null;
   useEffect(() => {
-    if (isOnListPage) {
+    if (isOnListPage || isOnMemorialPage) {
       refetchCharacters();
     }
-  }, [isOnListPage, refetchCharacters]);
+  }, [isOnListPage, isOnMemorialPage, refetchCharacters]);
 
-  // Group characters by player/user for stacked presentation
-  const groupedCharacters = useMemo(() => {
-    if (!characters) return [];
-    const map = new Map<number | string, CharacterListItem[]>();
-    for (const char of characters) {
-      const key = char.userId ?? `char-${char.id}`;
-      const list = map.get(key) ?? [];
-      list.push(char);
-      map.set(key, list);
+  // Group active characters by player/user for stacked presentation, and separate removed characters
+  const { activeGroupedCharacters, removedCharacters } = useMemo(() => {
+    if (!characters) {
+      return {
+        activeGroupedCharacters: [] as CharacterListItem[][],
+        removedCharacters: [] as CharacterListItem[],
+      };
     }
-    return Array.from(map.values());
+    const activeMap = new Map<number | string, CharacterListItem[]>();
+    const removed: CharacterListItem[] = [];
+    for (const char of characters) {
+      if (isCharacterRemovedFromPlay(char)) {
+        removed.push(char);
+        continue;
+      }
+      const key = char.userId ?? `char-${char.id}`;
+      const list = activeMap.get(key) ?? [];
+      list.push(char);
+      activeMap.set(key, list);
+    }
+    removed.sort((a, b) => {
+      const aTime = a.removedFromPlayAt ? new Date(a.removedFromPlayAt).getTime() : 0;
+      const bTime = b.removedFromPlayAt ? new Date(b.removedFromPlayAt).getTime() : 0;
+      if (bTime !== aTime) return bTime - aTime;
+      return b.id - a.id;
+    });
+    return {
+      activeGroupedCharacters: Array.from(activeMap.values()),
+      removedCharacters: removed,
+    };
   }, [characters]);
 
   return (
-    <Page>
+    <Page theme={isOnMemorialPage ? "accent-dark" : undefined}>
       <TopNav>
         <TopNavList>
           <TopNavLink to={`${basePath}/list`}>Hahmoluettelo</TopNavLink>
           <TopNavLink to={`${basePath}/new`}>Uusi Hahmo</TopNavLink>
+          <TopNavLink to={`${basePath}/muistoseina`}>Muistoseinä</TopNavLink>
           {activeCharId && (
             <TopNavLink to={`${basePath}/character/${activeCharId}`}>Hahmosivu</TopNavLink>
           )}
@@ -814,7 +839,7 @@ function InnerApp() {
                       </div>
                     )}
                     {!isLoading &&
-                      groupedCharacters.map((playerChars) => {
+                      activeGroupedCharacters.map((playerChars) => {
                         const firstChar = playerChars[0];
                         const isOwnGroup = user && firstChar.userId === user.id;
                         const stackLabel = isOwnGroup
@@ -995,8 +1020,77 @@ function InnerApp() {
                           </CardStack>
                         );
                       })}
+                    {!isLoading && removedCharacters.length > 0 && (
+                      <>
+                        <div className="col-span-full border-t border-[var(--theme-border-soft)] pt-8 mt-4 flex items-center justify-between gap-4 flex-wrap">
+                          <Heading>Poistuneet hahmot</Heading>
+                          <Link href={`${basePath}/muistoseina`}>Avaa Muistoseinä</Link>
+                        </div>
+                        {removedCharacters.map((char) => {
+                          const isOwn = user && char.userId === user.id;
+                          const removalEpisodeLabel =
+                            char.removalEpisodeTitle ??
+                            (char.removalEpisodeId
+                              ? char.episodes?.find((ep) => ep.id === char.removalEpisodeId)?.title
+                              : null) ??
+                            null;
+                          const epilogue = char.removalEpilogue?.trim() ?? "";
+
+                          return (
+                            <Card
+                              key={char.id}
+                              variant="interactive"
+                              onClick={() => navigate(`${basePath}/character/${char.id}`)}
+                            >
+                              <CardHeader>
+                                <CardTitle>{char.name}</CardTitle>
+                                <div className="flex flex-wrap items-center gap-2">
+                                  <Badge variant="outline">Kuollut / pois pelistä</Badge>
+                                  <p className="text-xs font-bold uppercase tracking-widest text-[var(--theme-secondary)]">
+                                    {char.archetype}
+                                  </p>
+                                </div>
+                              </CardHeader>
+                              <CardContent variant="dense">
+                                <Stack gap={3} className="w-full">
+                                  {removalEpisodeLabel && (
+                                    <p className="text-xs text-text-muted">
+                                      Poistumisjakso:{" "}
+                                      <span className="text-[var(--theme-text)] font-medium">
+                                        {removalEpisodeLabel}
+                                      </span>
+                                    </p>
+                                  )}
+                                  {epilogue && (
+                                    <Text variant="muted" className="line-clamp-3">
+                                      {epilogue}
+                                    </Text>
+                                  )}
+                                  {char.ownerName && (
+                                    <p className="text-xs text-text-subtle border-t border-[var(--theme-border-soft)] pt-2 mt-1">
+                                      Pelaaja: {char.ownerName}
+                                      {isOwn && (
+                                        <span className="ml-2 text-[length:var(--font-size-2xs)] font-black tracking-widest text-[var(--theme-secondary)] uppercase">
+                                          sinun
+                                        </span>
+                                      )}
+                                    </p>
+                                  )}
+                                </Stack>
+                              </CardContent>
+                            </Card>
+                          );
+                        })}
+                      </>
+                    )}
                   </PageBody>
                 </HeadingLevelProvider>
+              }
+            />
+            <Route
+              path="muistoseina"
+              element={
+                <MemorialWall characters={characters} isLoading={isLoading} basePath={basePath} />
               }
             />
             <Route

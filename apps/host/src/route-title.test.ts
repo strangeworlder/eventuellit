@@ -12,6 +12,9 @@ describe("buildDocumentTitle", () => {
     expect(buildDocumentTitle("/alus")).toBe("Eventuellit: Alus");
     expect(buildDocumentTitle("/alus/valiaika")).toBe("Eventuellit: Alus - Väliaika");
     expect(buildDocumentTitle("/ruleset")).toBe("Eventuellit: Säännöt");
+    expect(buildDocumentTitle("/ruleset/poytakulttuuri")).toBe(
+      "Eventuellit: Säännöt - Pöytäkulttuuri",
+    );
     expect(buildDocumentTitle("/episodes")).toBe("Eventuellit: Jaksot");
     expect(buildDocumentTitle("/muutosloki")).toBe("Eventuellit: Muutosloki");
   });
@@ -23,6 +26,10 @@ describe("buildDocumentTitle", () => {
     expect(buildDocumentTitle("/world/pyhimykset")).toBe("Eventuellit: Maailma - Pyhimykset");
     expect(buildDocumentTitle("/world/pyhimykset/12")).toBe(
       "Eventuellit: Maailma - Pyhimykset / 12",
+    );
+    expect(buildDocumentTitle("/world/tekstit")).toBe("Eventuellit: Maailma - Tekstit");
+    expect(buildDocumentTitle("/world/tekstit/meripihkan-teesit")).toBe(
+      "Eventuellit: Maailma - Tekstit / Meripihkan Teesit",
     );
   });
 

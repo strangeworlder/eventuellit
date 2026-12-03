@@ -59,6 +59,7 @@ export interface CharacterListItem {
   name: string;
   archetype: string;
   ownerName?: string;
+  nicknames?: string[];
   harmit?: Array<{ text: string; healed: boolean }>;
   sisuDice?: Array<{ id: string; faces: number }>;
   removedSisuIds?: string[];
@@ -71,7 +72,18 @@ export interface CharacterListItem {
   monkAdvancementsUsed?: number;
   monkPowers?: MonkPower[];
   tattoos?: CharacterTattoo[];
+  removedFromPlayAt?: string | null;
+  removalEpilogue?: string | null;
+  removalEpisodeId?: number | null;
+  removalEpisodeTitle?: string | null;
   [key: string]: unknown;
+}
+
+export function isCharacterRemovedFromPlay(
+  char: Pick<CharacterListItem, "removedFromPlayAt" | "harmit">,
+): boolean {
+  const totalHarmit = Array.isArray(char.harmit) ? char.harmit.length : 0;
+  return Boolean(char.removedFromPlayAt) || totalHarmit >= 5;
 }
 
 export function useClaimedAnchorIds() {

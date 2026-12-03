@@ -164,5 +164,15 @@ export class UpdateCharacterDto {
 
   @IsOptional()
   @IsString()
-  removedFromPlayAt?: string;
+  removedFromPlayAt?: string | null;
+
+  @IsOptional()
+  @IsString()
+  @MaxLength(2000)
+  removalEpilogue?: string | null;
+
+  @IsOptional()
+  @IsInt()
+  @Min(1)
+  removalEpisodeId?: number | null;
 }

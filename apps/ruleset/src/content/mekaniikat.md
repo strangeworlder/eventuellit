@@ -1,6 +1,6 @@
 ---
 title: Mekaaninen sääntökirja
-order: 1
+order: 4
 images:
   - https://pub-af583d95f0c543179e569e08a407bc5e.r2.dev/images/pelip-yt-ily-2816.jpg
   - https://pub-af583d95f0c543179e569e08a407bc5e.r2.dev/images/pelip-yt-ily-2816.jpg
@@ -91,7 +91,7 @@ Valitse hahmonluonnissa kaksi **ominaisuutta**. Saat valintoihisi `+n4-bonusnopa
 * `VARUSTEET`: Toimivat taitojen lailla tarinallisina mahdollistajina. Varusteen käyttöönotto sitoo 1–5 pistettä sopivaa kestoa. Pisteet vapautuvat, kun luovut varusteesta.
   * **ASEET**: Määrittävät vahinkonopan (esim. **1n6**) ja rajoittavat sitä kuinka monta noppaa voit sitoa hyökkäysakseliin, ja kuinka monta hyökkäysakselia sinulla voi olla vuorossa.
 * `KESTOLLA MAKSAMINEN`: Jos taito tai varuste puuttuu, voit silti yrittää toimintoa maksamalla 1–3 pistettä pelinjohtajan määrittämää kestoa.
-* `YMPÄRISTÖ JA TILANNE`: Ympäristö tai tilanne voi muokkaa haasteen rakennetta:
+* `YMPÄRISTÖ JA TILANNE`: Ympäristö tai tilanne voi muokata haasteen rakennetta:
   * Lisätä akseleita heittoon (positiivisia tai negatiivisia)
   * Poistaa akseleita heitosta (positiivisia tai negatiivisia)
   * Vaikuttaa kesto-pistekustannukseen.
@@ -110,7 +110,7 @@ Konfliktit etenevät ajastimella, joka laskee korkeimmasta aloitearvosta alaspä
 * `ALOITE`: Paikkasi ajastimella on joko `5 x aloite-akselin noppien määrä` tai `heitettyjen noppien suurin silmäluku`. Valitse suurempi arvo.
 * `LIIKE`: Yksi noppa antaa liikkua maksimissaan 6 m. Jos liikkeelle ei ole estoa, se ei vaadi heittoa.
 * `PUOLUSTUS`: Jokainen osuma puolustusakselilla poistaa valitsemasi yhden hyökkääjän osuman.
-* `HYÖKKÄYS`: Onnistunut hyökkäys aiheuttaa vauriota. Jos hyökkäys-askeliin on sijoitettu noppia, mutta heitto epäonnistuu, tee silti vaurioheitto käyttäen vain kohteen uhkanoppia.
+* `HYÖKKÄYS`: Onnistunut hyökkäys aiheuttaa vauriota. Jos hyökkäysakseliin on sijoitettu noppia, mutta heitto epäonnistuu, tee silti vaurioheitto käyttäen vain kohteen uhkanoppia.
 * `MUUT TOIMINNOT`: Tilannekohtaiset teot vaativat omat noppansa.
 
 ### 4\. Vaurio ja selviytyminen
@@ -122,7 +122,7 @@ Vaurion käsittely tapahtuu seuraavasti:
 3. `UHKA`: Jos hyökkäys ei aiheuta menetystä **sisuun**, **kestoon** tai tuota **harmia**, lisää hyökkäyksen **vahinkonoppa** kohteen **uhkanoppapinoon**. Muussa tapauksessa tyhjennä uhkanoppapino.
 4. `KESTO JA HARMI`: Kun sisu loppuu, menetä kestoa tai ota yksi harmi.
   * Menetä suurimman jäljellä olevan vaurionopan silmäluvun verran sopivaa **kestoa**.
-  * Jokainen **harmi** poistaa pysyvästi yhden nopan noppakourastasi (-1n20). Viides harmi poistaa hahmon kampanjasta.
+  * Jokainen aktiivinen **harmi** poistaa yhden nopan noppakourastasi (-1n20). Harmin voi parantaa jaksojen välissä väliaikatoiminnolla, jolloin nopparangaistus poistuu, mutta merkintä jää hahmolomakkeelle. Viides harmi (aktiiviset ja parannetut yhteensä) poistaa hahmon kampanjasta.
 
 ### 5\. Kehitys ja toipuminen
 
@@ -131,7 +131,7 @@ Vaurion käsittely tapahtuu seuraavasti:
 * Taistelun aluksi palautuu yksi menetetty sisunoppa.
 * Sisu ja kesto palautuvat täysin **jaksojen välissä**. Uhkanoppapino tyhjenee.
 * **Jakson aikana lepo** palauttaa sisun täysin ja jokaista kestoa 1 pisteen. Uhkanoppapino tyhjenee.
-* **Harmit** vaativat tarinallisen selityksen jaksojen välissä.
+* Aktiiviset **harmit** parannetaan jaksojen välissä väliaikatoiminnolla, ja toipuminen selitetään tarinallisesti.
 
 #### Kehitys
 
@@ -140,3 +140,11 @@ Tee kehitys uuden jakson alussa:
 * `OMINAISUUKSIEN KASVU`: Lisää yksi n4 valitsemaasi ominaisuuteen. Kolme samanarvoista noppaa (esim. 3n4) korvautuu yhdellä askeleen suuremmalla nopalla (n6 -> n8 -> n10 -> n12).
 * `KESTON PÄIVITYS`: Laske uudet kestot (8 + keston ominaisuusnoppien maksimien summa / 2).
 * `UUDET TAIDOT`: Valitse joko (kaksi uutta taitoa ja +1n6 sisu) tai (yksi uusi taito ja +1n8 sisu).
+
+### 6\. Väliaikatoiminnot
+
+Jaksojen välissä hahmo toimii tukikohdassa aluksella **Aamunkoi**. Käytössä on vapaa noppakoura (`5n20` miinus aktiiviset harmit, ilman ominaisuusnoppia), joka jaetaan seuraaviin kohteisiin:
+
+* `HARMIEN PARANTAMINEN`: Yksi väliaikanoppa parantaa yhden aktiivisen harmin. Parannettu harmi ei enää pienennä noppakouraa, mutta jää pysyväksi merkinnäksi hahmolle ja lasketaan viiden harmin rajaan.
+* `KELLOT`: Tutkimus- ja projektikellot mittaavat pitkäjänteisiä hankkeita (4-12 osiota). Jokainen onnistunut noppa (`OK 13`) täyttää yhden osion, ja kriittiset tuplat (onnistuminen ja vähintään kaksi samaa silmälukua) täyttävät yhden ylimääräisen osion.
+* `KEIKKAVALMISTAUTUMINEN`: Sijoita noppia seuraavan jakson valmisteluun ja kuvaa, mitä hahmo hankkii, tarkistaa tai rakentaa. Heiton tulokset tuovat edun tulevaan jaksoon.

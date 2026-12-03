@@ -17,12 +17,17 @@ const WORLD_CATEGORY_TITLES: Record<string, string> = {
   faktiot: "Faktiot",
   hahmot: "Henkilöt",
   pyhimykset: "Pyhimykset",
+  tekstit: "Tekstit",
 };
 
 const SHIP_SECTION_TITLES: Record<string, string> = {
   hytti: "Hytti",
   valiaika: "Väliaika",
   komentopaate: "Komentopääte",
+};
+
+const RULESET_SECTION_TITLES: Record<string, string> = {
+  poytakulttuuri: "Pöytäkulttuuri",
 };
 
 const toTitleCase = (value: string) =>
@@ -67,13 +72,16 @@ export const buildDocumentTitle = (pathname: string): string => {
     return topLevelTitle ? `${HOST_TITLE}: ${topLevelTitle}` : HOST_TITLE;
   }
 
-  // For world and ship routes, resolve known sub-route segment labels before normalizing
+  // For world, ship, and ruleset routes, resolve known sub-route segment labels before normalizing
   const resolveNestedSegment = (segment: string, index: number): string => {
     if (topLevelRoute === "world" && index === 0) {
       return WORLD_CATEGORY_TITLES[segment] ?? normalizePathSegment(segment);
     }
     if (topLevelRoute === "alus" && index === 0) {
       return SHIP_SECTION_TITLES[segment] ?? normalizePathSegment(segment);
+    }
+    if (topLevelRoute === "ruleset" && index === 0) {
+      return RULESET_SECTION_TITLES[segment] ?? normalizePathSegment(segment);
     }
     return normalizePathSegment(segment);
   };

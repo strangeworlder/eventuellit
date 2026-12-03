@@ -21,6 +21,7 @@ import {
   episodes,
   monkPowers,
   sessions,
+  shipClocks,
   users,
 } from "../db/schema";
 import { NotificationsService } from "../notifications/notifications.service";
@@ -277,6 +278,8 @@ const characterWithOwnerColumns = {
   monkAdvancementsUsed: characters.monkAdvancementsUsed,
   tattoos: characters.tattoos,
   removedFromPlayAt: characters.removedFromPlayAt,
+  removalEpilogue: characters.removalEpilogue,
+  removalEpisodeId: characters.removalEpisodeId,
   createdAt: characters.createdAt,
   updatedAt: characters.updatedAt,
   ownerName: users.username,
@@ -335,7 +338,9 @@ async function attachEpisodesForCharacters(
   ]);
 
   const byChar = new Map<number, CharacterEpisodeRow[]>();
+  const episodeTitleById = new Map<number, string>();
   for (const row of linkRows) {
+    episodeTitleById.set(row.id, row.title);
     const list = byChar.get(row.characterId) ?? [];
     list.push({
       id: row.id,
@@ -347,10 +352,32 @@ async function attachEpisodesForCharacters(
     byChar.set(row.characterId, list);
   }
 
+  const missingRemovalEpisodeIds = [
+    ...new Set(
+      rows
+        .map((r) => r.removalEpisodeId)
+        .filter(
+          (epId): epId is number =>
+            typeof epId === "number" && epId > 0 && !episodeTitleById.has(epId),
+        ),
+    ),
+  ];
+
+  if (missingRemovalEpisodeIds.length > 0) {
+    const removalEpisodes = await db
+      .select({ id: episodes.id, title: episodes.title })
+      .from(episodes)
+      .where(inArray(episodes.id, missingRemovalEpisodeIds));
+    for (const ep of removalEpisodes) {
+      episodeTitleById.set(ep.id, ep.title);
+    }
+  }
+
   const withPlayedSessions = new Set<number>(playedRows.map((r) => r.characterId));
 
   return rows.map((r) => {
     const hasRebellion = Number(r.rebellionLevel ?? 0) >= 1;
+    const removalEpisodeId = typeof r.removalEpisodeId === "number" ? r.removalEpisodeId : null;
     return {
       ...r,
       ...(hasRebellion && {
@@ -358,9 +385,16 @@ async function attachEpisodesForCharacters(
       }),
       episodes: byChar.get(r.id as number) ?? [],
       hasPlayedSessions: withPlayedSessions.has(r.id as number),
+      removalEpisodeTitle: removalEpisodeId
+        ? (episodeTitleById.get(removalEpisodeId) ?? null)
+        : null,
     };
   }) as Array<
-    (typeof rows)[number] & { episodes: CharacterEpisodeRow[]; hasPlayedSessions: boolean }
+    (typeof rows)[number] & {
+      episodes: CharacterEpisodeRow[];
+      hasPlayedSessions: boolean;
+      removalEpisodeTitle: string | null;
+    }
   >;
 }
 
@@ -445,6 +479,14 @@ export class CharactersService implements OnModuleInit {
     await this.db.execute(sql`
       ALTER TABLE characters
       ADD COLUMN IF NOT EXISTS tattoos JSONB NOT NULL DEFAULT '[]'::jsonb
+    `);
+    await this.db.execute(sql`
+      ALTER TABLE characters
+      ADD COLUMN IF NOT EXISTS removal_epilogue TEXT
+    `);
+    await this.db.execute(sql`
+      ALTER TABLE characters
+      ADD COLUMN IF NOT EXISTS removal_episode_id INTEGER REFERENCES episodes(id) ON DELETE SET NULL
     `);
   }
 
@@ -665,8 +707,50 @@ export class CharactersService implements OnModuleInit {
       );
     }
 
+    const wasRemoved = Boolean(character.removedFromPlayAt) || this.hasFiveHarmit(character.harmit);
     const nextHarmit = data.harmit ?? character.harmit;
-    const shouldMarkRemoved = this.hasFiveHarmit(nextHarmit);
+    const hasFiveHarmit = this.hasFiveHarmit(nextHarmit);
+
+    let nextRemovedFromPlayAt: Date | null = character.removedFromPlayAt;
+    if (data.removedFromPlayAt === null) {
+      if (hasFiveHarmit) {
+        throw new BadRequestException(
+          "Hahmoa ei voi palauttaa peliin, kun sillä on 5 harmia. Poista ensin vähintään yksi harmi.",
+        );
+      }
+      nextRemovedFromPlayAt = null;
+    } else if (typeof data.removedFromPlayAt === "string") {
+      const parsed = new Date(data.removedFromPlayAt);
+      if (Number.isNaN(parsed.getTime())) {
+        throw new BadRequestException("Virheellinen poistumispäivämäärä.");
+      }
+      nextRemovedFromPlayAt = parsed;
+    } else if (hasFiveHarmit) {
+      nextRemovedFromPlayAt = character.removedFromPlayAt ?? new Date();
+    }
+
+    let nextRemovalEpisodeId: number | null | undefined;
+    if (data.removalEpisodeId !== undefined) {
+      if (data.removalEpisodeId === null) {
+        nextRemovalEpisodeId = null;
+      } else {
+        const removalEp = await this.db.query.episodes.findFirst({
+          where: eq(episodes.id, data.removalEpisodeId),
+        });
+        if (!removalEp) {
+          throw new NotFoundException("Jaksoa ei löytynyt.");
+        }
+        nextRemovalEpisodeId = removalEp.id;
+      }
+    }
+
+    const nextRemovalEpilogue =
+      data.removalEpilogue !== undefined
+        ? data.removalEpilogue === null
+          ? null
+          : data.removalEpilogue.trim() || null
+        : undefined;
+
     const updateData: Partial<typeof characters.$inferInsert> = {
       name: data.name,
       archetype: data.archetype,
@@ -696,11 +780,9 @@ export class CharactersService implements OnModuleInit {
         data.monkAdvancementsAllowed !== undefined && {
           monkAdvancementsAllowed: data.monkAdvancementsAllowed,
         }),
-      removedFromPlayAt: shouldMarkRemoved
-        ? (character.removedFromPlayAt ?? new Date())
-        : data.harmit
-          ? null
-          : character.removedFromPlayAt,
+      removedFromPlayAt: nextRemovedFromPlayAt,
+      ...(nextRemovalEpilogue !== undefined && { removalEpilogue: nextRemovalEpilogue }),
+      ...(nextRemovalEpisodeId !== undefined && { removalEpisodeId: nextRemovalEpisodeId }),
       updatedAt: new Date(),
     };
     const result = await this.db
@@ -708,6 +790,20 @@ export class CharactersService implements OnModuleInit {
       .set(updateData)
       .where(eq(characters.id, id))
       .returning();
+
+    const isNowRemoved = Boolean(nextRemovedFromPlayAt) || hasFiveHarmit;
+    if (!wasRemoved && isNowRemoved) {
+      await this.db
+        .update(shipClocks)
+        .set({ status: "archived", updatedAt: new Date() })
+        .where(
+          and(
+            eq(shipClocks.characterId, id),
+            eq(shipClocks.scope, "character"),
+            eq(shipClocks.status, "active"),
+          ),
+        );
+    }
 
     // Auto-dismiss update_names notification when nicknames are explicitly set
     if (data.nicknames !== undefined) {
@@ -1038,8 +1134,10 @@ export class CharactersService implements OnModuleInit {
     if (link.refreshedAt) {
       return { refreshed: true, alreadyRefreshed: true };
     }
+    if (character.removedFromPlayAt || this.hasFiveHarmit(character.harmit)) {
+      throw new BadRequestException("Pelistä poistunutta hahmoa ei voi virkistää.");
+    }
 
-    const shouldMarkRemoved = this.hasFiveHarmit(character.harmit);
     await this.db
       .update(characters)
       .set({
@@ -1047,7 +1145,6 @@ export class CharactersService implements OnModuleInit {
         currentMieli: character.mieli,
         currentTera: character.tera,
         removedSisuIds: [],
-        removedFromPlayAt: shouldMarkRemoved ? (character.removedFromPlayAt ?? new Date()) : null,
         updatedAt: new Date(),
       })
       .where(eq(characters.id, characterId));
@@ -1068,6 +1165,9 @@ export class CharactersService implements OnModuleInit {
     );
     if (link.advancedAt) {
       return { advanced: true, alreadyAdvanced: true };
+    }
+    if (character.removedFromPlayAt || this.hasFiveHarmit(character.harmit)) {
+      throw new BadRequestException("Pelistä poistunutta hahmoa ei voi kehittää.");
     }
 
     const currentValue = character[data.attribute];
@@ -1517,6 +1617,9 @@ export class CharactersService implements OnModuleInit {
       monkAdvancementsUsed?: number;
       tattoos?: unknown;
       removedFromPlayAt?: Date | string | null;
+      removalEpilogue?: string | null;
+      removalEpisodeId?: number | null;
+      removalEpisodeTitle?: string | null;
       episodes?: CharacterEpisodeRow[];
       monkPowers?: MonkPowerWithAcquired[];
     };
@@ -1565,6 +1668,12 @@ export class CharactersService implements OnModuleInit {
         lines.push(`- **Arkkityyppi:** ${char.archetype}`);
         lines.push(`- **Sukupuoli:** ${formatSexFi(char.sex)}`);
         lines.push(`- **Tila:** ${isRemoved ? "Poistettu pelistä" : "Aktiivinen"}`);
+        if (isRemoved && char.removalEpisodeTitle) {
+          lines.push(`- **Poistumisjakso:** ${char.removalEpisodeTitle}`);
+        }
+        if (isRemoved && char.removalEpilogue?.trim()) {
+          lines.push(`- **Epilogi:** ${char.removalEpilogue.trim()}`);
+        }
 
         const nicknames = Array.isArray(char.nicknames)
           ? char.nicknames.filter((n): n is string => typeof n === "string" && n.trim().length > 0)

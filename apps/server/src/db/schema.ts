@@ -115,6 +115,10 @@ export const characters = pgTable("characters", {
   monkAdvancementsUsed: integer("monk_advancements_used").default(0).notNull(),
   tattoos: jsonb("tattoos").default([]).notNull(), // Array<{ slot: number, title: string, description?: string }>
   removedFromPlayAt: timestamp("removed_from_play_at"),
+  removalEpilogue: text("removal_epilogue"),
+  removalEpisodeId: integer("removal_episode_id").references(() => episodes.id, {
+    onDelete: "set null",
+  }),
   createdAt: timestamp("created_at").defaultNow().notNull(),
   updatedAt: timestamp("updated_at").defaultNow().notNull(),
 });

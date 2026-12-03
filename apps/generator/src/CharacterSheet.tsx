@@ -7,6 +7,7 @@ import {
   Button,
   Card,
   ConfirmDialog,
+  Dialog,
   DicePoolTracker,
   EditableField,
   EnduranceBlock,
@@ -22,12 +23,15 @@ import {
   NoticePanel,
   PageBody,
   requestToast,
+  Select,
   SkillTagList,
   Stack,
   Tabs,
   TabsContent,
   TabsList,
   TabsTrigger,
+  Text,
+  TextArea,
   ToolButton,
 } from "@repo/ui";
 import { CardContent, CardHeader, CardTitle } from "@repo/ui/components/Card";
@@ -36,9 +40,11 @@ import { useMemo, useState } from "react";
 import { apiBaseUrl } from "./api/base-url";
 import {
   type CharacterTattoo,
+  isCharacterRemovedFromPlay,
   isReservedRebellionSkillName,
   REBELLION_SKILL_ACQUIRED_NAME,
 } from "./api/characters";
+import { useAllEpisodes } from "./api/episodes";
 import type { MonkPower } from "./api/monk-powers";
 import { useCharacterPrivateNotes, useMigratePublicNotes } from "./api/private-notes";
 import { CharacterPrivateNotesTab } from "./CharacterPrivateNotesTab";
@@ -85,6 +91,10 @@ interface Character {
   monkAdvancementsUsed?: number;
   monkPowers?: MonkPower[];
   tattoos?: CharacterTattoo[];
+  removedFromPlayAt?: string | null;
+  removalEpilogue?: string | null;
+  removalEpisodeId?: number | null;
+  removalEpisodeTitle?: string | null;
 }
 
 interface CharacterSnapshot {
@@ -121,7 +131,7 @@ export function CharacterSheet({
     },
   });
 
-  const { mutate: updateCharacter } = useMutation({
+  const { mutate: updateCharacter, isPending: isUpdating } = useMutation({
     mutationFn: async (updates: Partial<Character>) => {
       const token = localStorage.getItem("auth_token");
       const res = await fetch(`${apiBaseUrl}/characters/${characterId}`, {
@@ -168,13 +178,21 @@ export function CharacterSheet({
     },
     onSettled: () => {
       queryClient.invalidateQueries({ queryKey: ["character", characterId] });
+      queryClient.invalidateQueries({ queryKey: ["characters"] });
+      queryClient.invalidateQueries({ queryKey: ["ship", "overview"] });
     },
   });
 
   const [deleteCharacterOpen, setDeleteCharacterOpen] = useState(false);
+  const [removalDialogOpen, setRemovalDialogOpen] = useState(false);
+  const [restoreDialogOpen, setRestoreDialogOpen] = useState(false);
+  const [removalEpisodeDraft, setRemovalEpisodeDraft] = useState("");
+  const [removalEpilogueDraft, setRemovalEpilogueDraft] = useState("");
   const [selectedSnapshotId, setSelectedSnapshotId] = useState<number | null>(null);
   const [activeTab, setActiveTab] = useState("sheet");
   const [migrateDialogOpen, setMigrateDialogOpen] = useState(false);
+
+  const { data: allEpisodes = [] } = useAllEpisodes(removalDialogOpen);
 
   const isOwner = Boolean(user && character && user.id === character.userId);
   const canViewPrivateNotes = Boolean(
@@ -223,6 +241,79 @@ export function CharacterSheet({
   }
 
   const canEdit = user !== null && (user.id === character.userId || user.role === "gm");
+  const isRemovedFromPlay = isCharacterRemovedFromPlay(character);
+  const totalHarmitCount = character.harmit?.length ?? 0;
+  const removalEpisodeLabel =
+    character.removalEpisodeTitle ??
+    (character.removalEpisodeId
+      ? character.episodes?.find((ep) => ep.id === character.removalEpisodeId)?.title
+      : null) ??
+    null;
+
+  const episodeOptions = (() => {
+    const seen = new Set<number>();
+    const options: Array<{ value: string; label: string }> = [
+      { value: "", label: "Ei valittua jaksoa" },
+    ];
+    const sources = allEpisodes.length > 0 ? allEpisodes : (character.episodes ?? []);
+    for (const ep of sources) {
+      if (seen.has(ep.id)) continue;
+      seen.add(ep.id);
+      options.push({ value: String(ep.id), label: ep.title });
+    }
+    return options;
+  })();
+
+  const openRemovalDialog = () => {
+    const defaultEpisodeId =
+      character.removalEpisodeId ??
+      character.episodes?.find((ep) => ep.status === "active")?.id ??
+      character.episodes?.[character.episodes.length - 1]?.id ??
+      null;
+    setRemovalEpisodeDraft(defaultEpisodeId ? String(defaultEpisodeId) : "");
+    setRemovalEpilogueDraft(character.removalEpilogue ?? "");
+    setRemovalDialogOpen(true);
+  };
+
+  const handleConfirmRemoval = () => {
+    const parsedEpisodeId = removalEpisodeDraft ? Number(removalEpisodeDraft) : null;
+    updateCharacter(
+      {
+        removedFromPlayAt: character.removedFromPlayAt ?? new Date().toISOString(),
+        removalEpisodeId:
+          parsedEpisodeId && Number.isFinite(parsedEpisodeId) ? parsedEpisodeId : null,
+        removalEpilogue: removalEpilogueDraft.trim() || null,
+      },
+      {
+        onSuccess: () => {
+          setRemovalDialogOpen(false);
+          requestToast({
+            message: isRemovedFromPlay
+              ? "Poistumistiedot päivitetty."
+              : "Hahmo merkitty kuolleeksi / pois pelistä.",
+            variant: "info",
+          });
+        },
+      },
+    );
+  };
+
+  const handleConfirmRestore = () => {
+    updateCharacter(
+      {
+        removedFromPlayAt: null,
+      },
+      {
+        onSuccess: () => {
+          setRestoreDialogOpen(false);
+          requestToast({
+            message: "Hahmo palautettu takaisin peliin.",
+            variant: "success",
+          });
+        },
+      },
+    );
+  };
 
   const lockIfReadOnly = (current: number) => ({
     minAllowed: canEdit ? 0 : current,
@@ -610,7 +701,12 @@ export function CharacterSheet({
           </div>
 
           {canEdit && (
-            <div className="pt-4">
+            <Stack direction="row" gap={3} wrap className="pt-4">
+              {!isRemovedFromPlay && (
+                <Button variant="outline" onClick={openRemovalDialog}>
+                  Merkitse kuolleeksi / pois pelistä
+                </Button>
+              )}
               <Button
                 variant="danger"
                 loading={isDeleting}
@@ -628,7 +724,7 @@ export function CharacterSheet({
                 variant="danger"
                 onConfirm={() => deleteCharacter()}
               />
-            </div>
+            </Stack>
           )}
         </div>
       </HeadingLevelProvider>
@@ -648,13 +744,59 @@ export function CharacterSheet({
           />
         </PageBody>
 
+        {isRemovedFromPlay && (
+          <PageBody className="pb-0 pt-4">
+            <NoticePanel variant="error" title="Kuollut / pois pelistä">
+              <Stack gap={3}>
+                <Stack direction="row" gap={2} wrap align="center">
+                  {removalEpisodeLabel && <Badge variant="outline">{removalEpisodeLabel}</Badge>}
+                  {character.removedFromPlayAt && (
+                    <Text variant="muted">
+                      {new Date(character.removedFromPlayAt).toLocaleDateString("fi-FI")}
+                    </Text>
+                  )}
+                </Stack>
+                {character.removalEpilogue?.trim() && (
+                  <Text variant="body">{character.removalEpilogue.trim()}</Text>
+                )}
+                {totalHarmitCount >= 5 && canEdit && (
+                  <Text variant="muted">
+                    Hahmolla on 5 harmia. Jos haluat palauttaa hahmon peliin, poista ensin vähintään
+                    yksi harmi.
+                  </Text>
+                )}
+                <Stack direction="row" gap={3} wrap align="center">
+                  <Link href={`${basePath}/muistoseina`}>Näytä Muistoseinällä</Link>
+                  {canEdit && (
+                    <>
+                      <Button variant="outline" size="sm" onClick={openRemovalDialog}>
+                        Muokkaa epilogia
+                      </Button>
+                      <Button
+                        variant="outline"
+                        size="sm"
+                        disabled={totalHarmitCount >= 5}
+                        onClick={() => setRestoreDialogOpen(true)}
+                      >
+                        Palauta takaisin peliin
+                      </Button>
+                    </>
+                  )}
+                </Stack>
+              </Stack>
+            </NoticePanel>
+          </PageBody>
+        )}
+
         {!canEdit && character.ownerName && (
-          <NoticePanel variant="info" title="Katselutila" className="mb-6">
-            <p>
-              Tämä on <strong>{character.ownerName}</strong>:n hahmo. Voit katsella hahmosivua,
-              mutta et voi muokata sitä.
-            </p>
-          </NoticePanel>
+          <PageBody className="pb-0 pt-4">
+            <NoticePanel variant="info" title="Katselutila">
+              <p>
+                Tämä on <strong>{character.ownerName}</strong>:n hahmo. Voit katsella hahmosivua,
+                mutta et voi muokata sitä.
+              </p>
+            </NoticePanel>
+          </PageBody>
         )}
 
         {canViewPrivateNotes ? (
@@ -687,6 +829,61 @@ export function CharacterSheet({
         ) : (
           sheetBody
         )}
+
+        <Dialog
+          open={removalDialogOpen}
+          onClose={() => setRemovalDialogOpen(false)}
+          title={
+            isRemovedFromPlay
+              ? "Muokkaa poistumistietoja"
+              : `Merkitse ${character.name} kuolleeksi / pois pelistä?`
+          }
+          description={
+            isRemovedFromPlay
+              ? "Päivitä jakso ja epilogi, jotka näkyvät Muistoseinällä ja hahmolomakkeella."
+              : "Hahmo siirtyy Muistoseinälle ja poistuneiden hahmojen osioon. Aktiiviset henkilökohtaiset kellot Aamunkoilla arkistoidaan, ja mahdollinen hytti jää muistohytiksi kunnes se vapautetaan."
+          }
+          footer={
+            <Stack direction="row" gap={3} justify="end">
+              <Button variant="outline" onClick={() => setRemovalDialogOpen(false)}>
+                Peruuta
+              </Button>
+              <Button
+                variant={isRemovedFromPlay ? "solid" : "danger"}
+                loading={isUpdating}
+                onClick={handleConfirmRemoval}
+              >
+                {isRemovedFromPlay ? "Tallenna tiedot" : "Merkitse kuolleeksi / pois pelistä"}
+              </Button>
+            </Stack>
+          }
+        >
+          <Stack gap={4}>
+            <Select
+              label="Jakso (valinnainen)"
+              value={removalEpisodeDraft}
+              onChange={(e) => setRemovalEpisodeDraft(e.target.value)}
+              options={episodeOptions}
+            />
+            <TextArea
+              label="Epilogi / kuolinsyy (valinnainen)"
+              placeholder="Miten hahmo kaatui tai poistui pelistä?"
+              value={removalEpilogueDraft}
+              onChange={(e) => setRemovalEpilogueDraft(e.target.value)}
+              rows={4}
+            />
+          </Stack>
+        </Dialog>
+
+        <ConfirmDialog
+          open={restoreDialogOpen}
+          onOpenChange={setRestoreDialogOpen}
+          title="Palauta hahmo takaisin peliin?"
+          description={`Hahmo "${character.name}" palautetaan aktiivisten hahmojen listaan ja poistetaan Muistoseinältä.`}
+          confirmLabel="Palauta peliin"
+          cancelLabel="Peruuta"
+          onConfirm={handleConfirmRestore}
+        />
       </div>
     </HeadingLevelProvider>
   );

@@ -34,11 +34,7 @@ function RefTable({ rows }: { rows: Array<{ label: string; value: string; note?:
           <GameTerm variant="emphasis" className="tabular-nums">
             {row.value}
           </GameTerm>
-          {row.note && (
-            <Text variant="muted" className="text-xs">
-              {row.note}
-            </Text>
-          )}
+          {row.note && <Text variant="caption">{row.note}</Text>}
         </div>
       ))}
     </div>
@@ -49,11 +45,11 @@ function RefSteps({ steps }: { steps: string[] }) {
   return (
     <ol className="space-y-1.5">
       {steps.map((step, i) => (
-        <li key={step} className="flex items-start gap-2.5 text-sm">
+        <li key={step} className="flex items-start gap-2.5">
           <span className="shrink-0 w-5 h-5 rounded-full bg-[var(--theme-primary)] text-[var(--theme-primary-foreground)] text-xs font-black flex items-center justify-center mt-0.5">
             {i + 1}
           </span>
-          <Text className="leading-snug text-sm">{step}</Text>
+          <Text variant="small">{step}</Text>
         </li>
       ))}
     </ol>
@@ -64,11 +60,11 @@ function RefList({ items }: { items: Array<{ term: string; desc: string }> }) {
   return (
     <ul className="space-y-1.5">
       {items.map(({ term, desc }) => (
-        <li key={term} className="text-sm flex items-start gap-2">
+        <li key={term} className="flex items-start gap-2">
           <GameTerm variant="label" className="shrink-0 mt-0.5 text-xs">
             {term}
           </GameTerm>
-          <Text className="leading-snug text-sm">{desc}</Text>
+          <Text variant="small">{desc}</Text>
         </li>
       ))}
     </ul>
@@ -104,7 +100,7 @@ export function QuickReference({ open, onClose }: QuickReferenceProps) {
             steps={[
               "Muodosta vaurionopat: hyökkääjän vahinkonopat + kohteen uhkanoppapino.",
               "Puolustaja heittää sisunopat. Jokainen vaurionoppa joka on suurempi kuin sisunoppa poistaa sen (1:1).",
-              "Jos sisu ei menetä noppia → lisää vahinkonoppa uhkanoppapinoon.",
+              "Jos hyökkäys ei aiheuta menetystä sisuun, kestoon tai tuota harmia -> lisää vahinkonoppa uhkanoppapinoon.",
               "Kun sisu on loppunut: menetä kestoa suurimman jäljellä olevan vaurionopan verran, tai ota Harmi.",
             ]}
           />
@@ -118,11 +114,15 @@ export function QuickReference({ open, onClose }: QuickReferenceProps) {
             items={[
               {
                 term: "Julistus",
-                desc: "PJ kertoo tavallisten vastustajien aikeet → pelaajat jakavat nopat → PJ kertoo erikoisvastustajat.",
+                desc: "PJ kertoo tavallisten vastustajien aikeet -> pelaajat jakavat nopat -> PJ kertoo erikoisvastustajat.",
               },
               {
                 term: "Aloite",
-                desc: "5 × noppien määrä tai korkein silmäluku — valitaan suurempi.",
+                desc: "5 × noppien määrä tai korkein silmäluku, valitaan suurempi.",
+              },
+              {
+                term: "Liike",
+                desc: "1 noppa = enintään 6 m (ilman estettä ei vaadi heittoa).",
               },
               {
                 term: "Ratkaisu",
@@ -144,7 +144,7 @@ export function QuickReference({ open, onClose }: QuickReferenceProps) {
             items={[
               {
                 term: "Ominaisuus",
-                desc: "Lisää +n4 valitsemaasi ominaisuuteen. Kolme n4 → yksi n6 (jne.).",
+                desc: "Lisää +n4 valitsemaasi ominaisuuteen. Kolme n4 -> yksi n6 (jne.).",
               },
               {
                 term: "Taidot",
@@ -160,17 +160,46 @@ export function QuickReference({ open, onClose }: QuickReferenceProps) {
 
         <Separator variant="soft" />
 
+        {/* Väliaika */}
+        <RefSection title="Väliaika (Aamunkoi)">
+          <RefList
+            items={[
+              {
+                term: "Nopat",
+                desc: "Vapaa noppakoura (5n20 miinus aktiiviset harmit, ei ominaisuusnoppia).",
+              },
+              {
+                term: "Parannus",
+                desc: "1 noppa parantaa yhden aktiivisen harmin.",
+              },
+              {
+                term: "Kellot",
+                desc: "4-12 osiota. OK 13 = +1 osio, kriittiset tuplat = +1 lisäosio.",
+              },
+              {
+                term: "Valmistelu",
+                desc: "Keikkavalmistautumisen heitot siirtyvät etuna seuraavaan jaksoon.",
+              },
+            ]}
+          />
+        </RefSection>
+
+        <Separator variant="soft" />
+
         {/* Noppakoura muistutus */}
         <RefSection title="Noppakoura">
-          <div className="rounded-md bg-[var(--theme-surface-tint)] px-4 py-3 text-sm space-y-1">
-            <Text className="text-sm">
+          <div className="rounded-md bg-[var(--theme-surface-tint)] px-4 py-3 space-y-1">
+            <Text variant="small">
               Oletusarvo: <GameTerm variant="emphasis">5n20</GameTerm> per tilanne tai kierros.
             </Text>
-            <Text className="text-sm">Akselin tulos = korkein noppa kyseisellä akselilla.</Text>
-            <Text className="text-sm">Tyhjä akseli = automaattinen epäonnistuminen.</Text>
-            <Text className="text-sm">
-              Harmi poistaa <GameTerm variant="emphasis">−1n20</GameTerm> pysyvästi. Viides Harmi →
-              hahmo poistuu.
+            <Text variant="small">Akselin tulos = korkein noppa kyseisellä akselilla.</Text>
+            <Text variant="small">
+              Moninkertainen tulos: 2× OK = 2 onnistumista, 3× OK = 3 jne.
+            </Text>
+            <Text variant="small">Tyhjä akseli = automaattinen epäonnistuminen.</Text>
+            <Text variant="small">
+              Aktiivinen harmi poistaa <GameTerm variant="emphasis">-1n20</GameTerm>. Harmin voi
+              parantaa väliajalla, mutta 5 harmia yhteensä poistaa hahmon.
             </Text>
           </div>
         </RefSection>

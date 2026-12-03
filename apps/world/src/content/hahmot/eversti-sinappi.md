@@ -9,17 +9,17 @@ parent_label: "Ratasvartio"
 station: 09-kilpi
 station_name: "Kilpi"
 role: "Veteraaniupseeri ja asekauppias"
-status: "Aktiivinen"
+status: "Edesmennyt"
 color: secondary
 ---
 
-Eversti Sinappi on Kilven linnakeaseman ja Ratasvartion pitkän linjan veteraaniupseeri, joka toimii nykyisin myös raskaiden aseiden ja erikoiskaluston välittäjänä. Hänen uransa on muovautunut Kilven betonibunkkereiden kovassa kurissa ja Kynnyksen reunavyöhykkeiden aseellisissa yhteenotoissa.
+Eversti Sinappi oli Kilven linnakeaseman ja Ratasvartion pitkän linjan veteraaniupseeri, joka toimi viimeisinä vuosinaan myös raskaiden aseiden ja erikoiskaluston välittäjänä. Hänen uransa muovautui Kilven betonibunkkereiden kovassa kurissa ja Kynnyksen reunavyöhykkeiden aseellisissa yhteenotoissa.
 
 ### Ulkoasu ja profiili
-Eversti Sinappi on ryhdikäs, karheapiirteinen ja iäkkäämpi sotilas, jonka äänessä ja liikkeissä kuuluu vuosikymmenten komentajakokemus. Hän tarkkailee ympäristöään sotilaan silmin, arvioi kulkureitit ja poistumistiet heti huoneeseen astuessaan ja suhtautuu siviilibyrokraatteihin avoimella epäluulolla.
+Eversti Sinappi oli ryhdikäs, karheapiirteinen ja iäkkäämpi sotilas, jonka äänessä ja liikkeissä kuului vuosikymmenten komentajakokemus. Hän tarkkaili ympäristöään sotilaan silmin, arvioi kulkureitit ja poistumistiet heti huoneeseen astuessaan ja suhtautui siviilibyrokraatteihin avoimella epäluulolla.
 
 ### Asema ja vaikutusvalta
-Ratasvartion veteraanina ja asekauppiaana Sinapilla on suoria kontakteja sekä Kilven bunkkerikomennukseen että Pöydälle syväavaruuden hylkytavaraa ja varaosia toimittaviin kauppiaisiin. Hän tuntee sotilaskaluston, ammusten ja harvinaisten puolustuslaitteiden markkinat läpikotaisin.
+Ratasvartion veteraanina ja asekauppiaana Sinapilla oli suoria kontakteja sekä Kilven bunkkerikomennukseen että Pöydälle syväavaruuden hylkytavaraa ja varaosia toimittaviin kauppiaisiin. Hän tunsi sotilaskaluston, ammusten ja harvinaisten puolustuslaitteiden markkinat läpikotaisin.
 
 ### Tunnetut toimet ja raportoidut tapahtumat
-Noin kymmenen vuotta sitten Eversti Sinappi menetti oman alaisryhmänsä tuhoisassa väijytyksessä, mikä johti hänen syrjäyttämiseensä aktiivisesta kenttäkomennosta ja jätti häneen syvän katkeruuden. Sittemmin hän on rakentanut asemansa uudelleen itsenäisenä asekauppiaana ja kovaotteisena neuvottelijana Kilven ja Pöydän väylillä.
+Noin kymmenen vuotta sitten Eversti Sinappi menetti oman alaisryhmänsä tuhoisassa väijytyksessä, mikä johti hänen syrjäyttämiseensä aktiivisesta kenttäkomennosta ja jätti häneen syvän katkeruuden. Sittemmin hän rakensi asemansa uudelleen itsenäisenä asekauppiaana ja kovaotteisena neuvottelijana Kilven ja Pöydän väylillä, kunnes menehtyi Pakollisen Uhrilampaan suljetussa neuvotteluillassa Pöytä-asemalla.

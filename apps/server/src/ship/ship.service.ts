@@ -741,6 +741,8 @@ export class ShipService implements OnModuleInit {
         occupantArchetype: characters.archetype,
         occupantUserId: characters.userId,
         occupantOwnerName: users.username,
+        occupantRemovedFromPlayAt: characters.removedFromPlayAt,
+        occupantHarmit: characters.harmit,
       })
       .from(shipRooms)
       .leftJoin(characters, eq(shipRooms.claimedByCharacterId, characters.id))
@@ -773,6 +775,9 @@ export class ShipService implements OnModuleInit {
               userId: row.occupantUserId ?? 0,
               ownerName: row.occupantOwnerName ?? "Miehistön jäsen",
               isOwn: row.occupantUserId === user.id,
+              isRemovedFromPlay:
+                Boolean(row.occupantRemovedFromPlayAt) ||
+                parseHarmitEntries(row.occupantHarmit).length >= 5,
             }
           : null,
     }));
@@ -1083,6 +1088,7 @@ export class ShipService implements OnModuleInit {
         name: characters.name,
         archetype: characters.archetype,
         removedFromPlayAt: characters.removedFromPlayAt,
+        removalEpilogue: characters.removalEpilogue,
         harmit: characters.harmit,
         ownerName: users.username,
       })
@@ -1106,6 +1112,10 @@ export class ShipService implements OnModuleInit {
       .where(eq(cabinPossessions.characterId, characterId))
       .orderBy(asc(cabinPossessions.orderIndex), asc(cabinPossessions.id));
 
+    const isRemovedFromPlay =
+      Boolean(character.removedFromPlayAt) || parseHarmitEntries(character.harmit).length >= 5;
+    const isOwnerOrGm = character.userId === user.id || user.role === "gm";
+
     return {
       character: {
         id: character.id,
@@ -1114,13 +1124,17 @@ export class ShipService implements OnModuleInit {
         archetype: character.archetype,
         ownerName: character.ownerName ?? "Miehistön jäsen",
         isOwn: character.userId === user.id,
+        isRemovedFromPlay,
+        removedFromPlayAt: character.removedFromPlayAt,
+        removalEpilogue: character.removalEpilogue,
       },
       claimedRoom: claimedRoom ?? null,
       possessions: possessions.map((item) => ({
         ...item,
         isLockedByGm: isPossessionLocked(item.gmMechanicalNotes),
       })),
-      canEditInterior: character.userId === user.id || user.role === "gm",
+      canEditInterior: !isRemovedFromPlay && isOwnerOrGm,
+      canVacate: isOwnerOrGm,
       isGm: user.role === "gm",
     };
   }

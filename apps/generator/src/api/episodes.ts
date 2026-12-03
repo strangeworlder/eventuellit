@@ -40,6 +40,21 @@ export const useActiveEpisodes = () => {
   });
 };
 
+export const useAllEpisodes = (enabled = true) => {
+  return useQuery<Episode[]>({
+    queryKey: ["episodes", "all"],
+    enabled,
+    queryFn: async () => {
+      const response = await fetch(`${apiBaseUrl}/episodes`, {
+        headers: getAuthHeaders(),
+        credentials: "include",
+      });
+      if (!response.ok) throw new Error("Failed to fetch episodes");
+      return response.json();
+    },
+  });
+};
+
 export const useEpisode = (episodeId: number | null) => {
   return useQuery<Episode>({
     queryKey: ["episode", episodeId],

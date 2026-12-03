@@ -137,6 +137,8 @@ export class DashboardService {
         characterId: characterEpisodes.characterId,
         episodeId: characterEpisodes.episodeId,
         name: characters.name,
+        removedFromPlayAt: characters.removedFromPlayAt,
+        harmit: characters.harmit,
       })
       .from(characterEpisodes)
       .innerJoin(characters, eq(characterEpisodes.characterId, characters.id))
@@ -147,11 +149,21 @@ export class DashboardService {
         ),
       );
 
-    // Build episodeId → { id, name } map
-    const linkedCharByEpisode = new Map<number, { id: number; name: string }>();
+    // Build episodeId → { id, name } map, preferring a living character if multiple are linked
+    const linkedCharByEpisode = new Map<
+      number,
+      { id: number; name: string; isRemovedFromPlay: boolean }
+    >();
     for (const link of junctionLinks) {
-      if (!linkedCharByEpisode.has(link.episodeId)) {
-        linkedCharByEpisode.set(link.episodeId, { id: link.characterId, name: link.name });
+      const isRemovedFromPlay =
+        Boolean(link.removedFromPlayAt) || (Array.isArray(link.harmit) && link.harmit.length >= 5);
+      const existing = linkedCharByEpisode.get(link.episodeId);
+      if (!existing || (existing.isRemovedFromPlay && !isRemovedFromPlay)) {
+        linkedCharByEpisode.set(link.episodeId, {
+          id: link.characterId,
+          name: link.name,
+          isRemovedFromPlay,
+        });
       }
     }
 
@@ -645,12 +657,14 @@ export class DashboardService {
       { id: number; name: string; isRemovedFromPlay: boolean }
     >();
     for (const link of gmJunctionLinks) {
-      if (!linkedCharByUser.has(link.userId)) {
+      const isRemovedFromPlay =
+        !!link.removedFromPlayAt || (Array.isArray(link.harmit) && link.harmit.length >= 5);
+      const existing = linkedCharByUser.get(link.userId);
+      if (!existing || (existing.isRemovedFromPlay && !isRemovedFromPlay)) {
         linkedCharByUser.set(link.userId, {
           id: link.characterId,
           name: link.characterName,
-          isRemovedFromPlay:
-            !!link.removedFromPlayAt || (Array.isArray(link.harmit) && link.harmit.length >= 5),
+          isRemovedFromPlay,
         });
       }
     }

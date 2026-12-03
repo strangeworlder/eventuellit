@@ -7,7 +7,7 @@ import { Text } from "@repo/ui/components/Text";
 import { cn } from "@repo/ui/components/utils";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useNavigate } from "react-router-dom";
-import { glossary } from "./glossary";
+import { getGlossaryTermId, glossary } from "./glossary";
 
 interface SearchablePage {
   id: string;
@@ -21,6 +21,7 @@ interface SearchResult {
   pageId?: string;
   pageTitle?: string;
   sectionId?: string;
+  termId?: string;
   label: string;
   snippet: string;
 }
@@ -156,6 +157,7 @@ function search(query: string, sectionIndex: ReturnType<typeof buildSectionIndex
 
     results.push({
       type: "glossary",
+      termId: getGlossaryTermId(entry.term),
       label: entry.term,
       snippet: extractSnippet(entry.definition, query),
     });
@@ -196,7 +198,9 @@ export function RulesetSearch({ open, onClose, pages, basePath }: RulesetSearchP
 
       if (result.type === "glossary") {
         const target = basePath === "/" ? "/sanasto" : `${basePath}/sanasto`;
-        navigate(target);
+        navigate(target, {
+          state: result.termId ? { scrollToTerm: result.termId } : undefined,
+        });
         return;
       }
 

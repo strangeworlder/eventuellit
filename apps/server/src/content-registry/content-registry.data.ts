@@ -332,11 +332,11 @@ export const RULESET_CHAPTERS: RulesetEntry[] = [
     description: "Pelin esittely ja yleiset periaatteet.",
   },
   {
-    id: "mekaniikat",
-    title: "Mekaniikat",
-    url: "/ruleset/mekaniikat",
+    id: "poytakulttuuri",
+    title: "Pöytäkulttuuri",
+    url: "/ruleset/poytakulttuuri",
     contentType: "ruleset",
-    description: "Pelimekaniikot: testit, taistelut, haitat ja kehitys.",
+    description: "Yhteispelin periaatteet ja turvallisuustyökalut pelipöydässä.",
   },
   {
     id: "maailma",
@@ -344,6 +344,13 @@ export const RULESET_CHAPTERS: RulesetEntry[] = [
     url: "/ruleset/maailma",
     contentType: "ruleset",
     description: "Kynnys-maailman säännöt ja lore-taustoitus.",
+  },
+  {
+    id: "mekaniikat",
+    title: "Mekaniikat",
+    url: "/ruleset/mekaniikat",
+    contentType: "ruleset",
+    description: "Pelimekaniikot: testit, taistelut, haitat ja kehitys.",
   },
 ];
 

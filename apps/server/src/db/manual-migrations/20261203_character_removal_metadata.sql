@@ -1,0 +1,5 @@
+ALTER TABLE characters
+ADD COLUMN IF NOT EXISTS removal_epilogue TEXT;
+
+ALTER TABLE characters
+ADD COLUMN IF NOT EXISTS removal_episode_id INTEGER REFERENCES episodes(id) ON DELETE SET NULL;
