@@ -6,6 +6,7 @@ category: kynnys
 tension: "Matala"
 ruling_faction: tuhkan-puolue
 disrupting_factions: erottajat
+image: https://pub-af583d95f0c543179e569e08a407bc5e.r2.dev/images/16950c86-1860-4486-bd7f-8dbe3983769b-1376.jpg
 ---
 
 ### Yleiskuvaus
