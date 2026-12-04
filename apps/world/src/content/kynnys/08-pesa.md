@@ -20,11 +20,11 @@ Pesä rakentuu sisäkkäisiksi kehiksi, joiden tunnelma muuttuu asteittain ulkor
 
 Keskikerroksissa aukeaa Kynnyksen tiivein vanhakaupunki. Korotetut kiskot kolisevat kaakeloitujen ja tiilisten asuinkorttelien yllä, ja kujien varrella toimivat pienet teetuvat, kulmakuppilat ja perhemajatalot. Aseman ytimessä avautuu avara keskusaukio suurine yhteiskeittiöineen ja pitopöytineen. Aivan ytimen vierestä puhkaisee ulos syvä virtaussataman kuilu, josta suuremmat alukset irtoavat voimakkaan avaruusvirtauksen mukana suoraan pois Louhoksen kehästä.
 
-#### Vieraanvaraisuus ja näkymätön muuri
+#### Vieraanvaraisuus, tulisijan perinne ja näkymätön muuri
 
-Pesän ja ympäröivän Louhoksen välillä liikutaan päivittäin kävellen, junakuljetuksilla ja pienoissukkuloilla. Ketjusiltojen päissä ja asemalaitureilla ei seiso raskaita tarkastuspisteitä tai sotilaita.
+Pesän ja ympäröivän Louhoksen välillä liikutaan päivittäin kävellen, junakuljetuksilla ja pienoissukkuloilla ilman raskaita tarkastuspisteitä tai sotilaita. Asemat erottaa toisistaan näkymätön sosiaalinen muuri. Tiiviissä kortteleissa naapurit tunnistavat kutsumattoman kulkijan yhdellä silmäyksellä, etenkin Louhoksen kuparin vihertämän ihon ja suolan hajun. Kutsumaton ulkopuolinen kohtaa suljettuja ovia, lyhyitä vastauksia ja hiljaista torjuntaa, kunnes poistuu takaisin junalaiturille.
 
-Asemat erottaa toisistaan näkymätön sosiaalinen muuri. Tiiviissä kortteleissa naapurit tunnistavat kutsumattoman kulkijan yhdellä silmäyksellä, etenkin Louhoksen kuparin vihertämän ihon ja suolan hajun. Kutsuttu vieras nauttii Pesän kuuluisasta vieraanvaraisuudesta ja saa ruokapöydässä jakamattoman suojan. Kutsumaton ulkopuolinen taas kohtaa suljettuja ovia, lyhyitä vastauksia ja hiljaista torjuntaa, kunnes poistuu takaisin junalaiturille.
+Kutsuttu vieras nauttii Pesän kuuluisasta vieraanvaraisuudesta ja saa ruokapöydässä jakamattoman suojan. Pesäläinen juhlakeittiö on puoliksi tarkkaa käsityötiedettä ja puoliksi vanhojen tiiliuunien äärellä varjeltuja rituaaleja, joiden avulla tavalliset raaka-aineet muuttuvat arinan lämmössä ainutlaatuisiksi. Aseman kerran vuodessa järjestettäviin suuriin tulisijajuhliin liittyy rakas perinne: jokainen keittiön jäsen saa kutsua salin kunniavieraaksi yhden itselleen tärkeän henkilön, sillä pesäläisten mukaan aito kodin lämpö syntyy vain silloin, kun ruokaa tehdään omille läheisille eikä pelkille arvohenkilöille.
 
 ### Hallinta
 
