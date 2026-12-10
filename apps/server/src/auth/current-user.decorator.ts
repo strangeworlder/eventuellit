@@ -2,11 +2,7 @@ import { createParamDecorator, type ExecutionContext } from "@nestjs/common";
 
 export interface AuthUser {
   id: number;
-  email: string;
-  username: string;
   role: string;
-  avatarUrl?: string | null;
-  anchorId?: string | null;
 }
 
 export const CurrentUser = createParamDecorator(

@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8">
+  <title>Jakso 13: Henkilökohtaiset vieraat</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    @page {
+      size: A4 portrait;
+      margin: 0;
+    }
+
+    @media print {
+      body {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Inter", "Arial", sans-serif;
+      background: #ffffff;
+      color: #1f1b18;
+      width: 210mm;
+      height: 297mm;
+      overflow: hidden;
+    }
+
+    .page {
+      width: 210mm;
+      height: 297mm;
+      padding: 7mm 7mm;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .grid {
+      flex: 1;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      grid-template-rows: 1fr 1fr 1fr;
+      border-top: 1px dashed #8a7f74;
+      border-left: 1px dashed #8a7f74;
+    }
+
+    .cut-cell {
+      border-right: 1px dashed #8a7f74;
+      border-bottom: 1px dashed #8a7f74;
+      padding: 3.5mm;
+      display: flex;
+    }
+
+    .guest-card {
+      flex: 1;
+      background: #fbf7f0;
+      border: 1.8px solid #6b2e26;
+      padding: 4.5mm 5mm;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+    }
+
+    .guest-card::before {
+      content: "";
+      position: absolute;
+      inset: 1.5mm;
+      border: 0.6px solid rgba(107, 46, 38, 0.35);
+      pointer-events: none;
+    }
+
+    .card-header {
+      border-bottom: 1px solid rgba(107, 46, 38, 0.3);
+      padding-bottom: 2.2mm;
+      margin-bottom: 2.2mm;
+    }
+
+    .faction-stamp {
+      font-size: 6.8pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.9px;
+      color: #6b2e26;
+      margin-bottom: 1mm;
+    }
+
+    .card-title {
+      font-family: "Cormorant Garamond", Georgia, serif;
+      font-size: 14.5pt;
+      font-weight: 700;
+      color: #1f1b18;
+      line-height: 1.1;
+    }
+
+    .card-quote {
+      font-family: "Cormorant Garamond", Georgia, serif;
+      font-style: italic;
+      font-size: 10.5pt;
+      font-weight: 600;
+      color: #7c352b;
+      margin-top: 1mm;
+    }
+
+    .card-body {
+      font-size: 8.2pt;
+      line-height: 1.44;
+      color: #2c2622;
+      flex: 1;
+    }
+
+    .prompt-q {
+      font-size: 7.7pt;
+      font-weight: 600;
+      color: #5a2620;
+      margin-top: 2mm;
+      line-height: 1.35;
+    }
+
+    .fill-block {
+      margin-top: 2.8mm;
+      padding-top: 2.2mm;
+      border-top: 1px dashed rgba(107, 46, 38, 0.35);
+      display: flex;
+      flex-direction: column;
+      gap: 2.2mm;
+    }
+
+    .fill-line {
+      display: flex;
+      align-items: baseline;
+      gap: 2mm;
+      font-size: 7.6pt;
+      font-weight: 700;
+      color: #4a3f38;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+    }
+
+    .line-rule {
+      flex: 1;
+      border-bottom: 1px solid #8a7f74;
+      height: 3.2mm;
+    }
+
+    .custom-card {
+      background: #f5efe5;
+      border-style: double;
+      border-width: 3px;
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <div class="grid">
+      <!-- 1 -->
+      <div class="cut-cell">
+        <div class="guest-card">
+          <div>
+            <div class="card-header">
+              <div class="faction-stamp">Tuhkan puolue · Kutsuvieras 01</div>
+              <div class="card-title">Hylätty vanhempi tai kasvattaja</div>
+              <div class="card-quote">"Et koskaan riittänyt."</div>
+            </div>
+            <p class="card-body">
+              Hän opetti sinulle kaiken työnteosta ja kunniasta, eikä ole koskaan sanonut olevansa ylpeä sinusta. Tuhkan puolue istutti hänet salin parhaalle paikalle. Hän seuraa tarjoiluasi pettynein silmin ja vähättelee valintojasi koko pöydän kuullen.
+            </p>
+            <p class="prompt-q">Mitä hänen sanomaansa lausetta et pysty sivuuttamaan edes kiireessä?</p>
+          </div>
+          <div class="fill-block">
+            <div class="fill-line"><span>Nimi</span><span class="line-rule"></span></div>
+            <div class="fill-line"><span>Suhde</span><span class="line-rule"></span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2 -->
+      <div class="cut-cell">
+        <div class="guest-card">
+          <div>
+            <div class="card-header">
+              <div class="faction-stamp">Tuhkan puolue · Kutsuvieras 02</div>
+              <div class="card-title">Taakse jätetty sisar tai toveri</div>
+              <div class="card-quote">"Sinä lähdit, minä maksoin."</div>
+            </div>
+            <p class="card-body">
+              Kun sinä valitsit uuden elämän ja katosit korttelista, hän jäi kantamaan velat, hoitamaan perheen tai kärsimään seuraukset. Hän istuu salissa jääkylmä hymy kasvoillaan ja vaatii sinulta selityksen tänä iltana, vaikka keskellä kiireisintä kattausta.
+            </p>
+            <p class="prompt-q">Minkä hinnan hän maksoi puolestasi, kun sinä lähdit?</p>
+          </div>
+          <div class="fill-block">
+            <div class="fill-line"><span>Nimi</span><span class="line-rule"></span></div>
+            <div class="fill-line"><span>Suhde</span><span class="line-rule"></span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3 -->
+      <div class="cut-cell">
+        <div class="guest-card">
+          <div>
+            <div class="card-header">
+              <div class="faction-stamp">Tuhkan puolue · Kutsuvieras 03</div>
+              <div class="card-title">Katkera entinen rakkaus</div>
+              <div class="card-quote">"Yksi ilta liian myöhään."</div>
+            </div>
+            <p class="card-body">
+              Teidän piti rakentaa yhteinen koti Pesälle, mutta sinä katosit selittämättä. Tuhkan puolue kutsui hänet kunniavieraaksi. Hän istuu salissa parhaassa juhla-asussaan ja kysyy hiljaa heti kun osut pöydän viereen, oliko mikään teidän välillänne koskaan totta.
+            </p>
+            <p class="prompt-q">Minkä lupauksen jätit täyttämättä sinä yönä kun lähdit?</p>
+          </div>
+          <div class="fill-block">
+            <div class="fill-line"><span>Nimi</span><span class="line-rule"></span></div>
+            <div class="fill-line"><span>Suhde</span><span class="line-rule"></span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4 -->
+      <div class="cut-cell">
+        <div class="guest-card">
+          <div>
+            <div class="card-header">
+              <div class="faction-stamp">Tuhkan puolue · Kutsuvieras 04</div>
+              <div class="card-title">Sokeasti luottava suojatti</div>
+              <div class="card-quote">"Olen niin ylpeä sinusta!"</div>
+            </div>
+            <p class="card-body">
+              Hän ihailee sinua ehdoitta ja uskoo sinun vihdoin nousseen rehellisellä työllä Pesän arvostetuimpaan keittiöön. Hän ei tiedä kapinasta eikä kestäisi totuutta, ja hän on liian innostunut ja utelias pysyäkseen kaukana keittiön heiluriovesta.
+            </p>
+            <p class="prompt-q">Miksi sinun on pakko pitää hänet poissa tästä sodasta?</p>
+          </div>
+          <div class="fill-block">
+            <div class="fill-line"><span>Nimi</span><span class="line-rule"></span></div>
+            <div class="fill-line"><span>Suhde</span><span class="line-rule"></span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 5 -->
+      <div class="cut-cell">
+        <div class="guest-card">
+          <div>
+            <div class="card-header">
+              <div class="faction-stamp">Tuhkan puolue · Kutsuvieras 05</div>
+              <div class="card-title">Kunniavelan perijä</div>
+              <div class="card-quote">"Olet meille elämän velkaa."</div>
+            </div>
+            <p class="card-body">
+              Hän pelasti sinut tai perheesi vuosia sitten, kun olit ahtaalla. Nyt tämä suvun vanhin tai vanha suojelija istuu Tuhkan puolueen pöydässä muistuttamassa arvovaltaisella rauhallaan, että kunniavelkasi maksetaan tänä iltana nöyryydellä ja kuuliaisuudella.
+            </p>
+            <p class="prompt-q">Mistä pulasta hän pelasti sinut, ja mitä hän voi pyytää kesken illan?</p>
+          </div>
+          <div class="fill-block">
+            <div class="fill-line"><span>Nimi</span><span class="line-rule"></span></div>
+            <div class="fill-line"><span>Suhde</span><span class="line-rule"></span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 6: Custom / Blank -->
+      <div class="cut-cell">
+        <div class="guest-card custom-card">
+          <div>
+            <div class="card-header">
+              <div class="faction-stamp">Tuhkan puolue · Vapaa kutsuvieras</div>
+              <div class="card-title">Oma henkilökohtainen vieras</div>
+              <div class="card-quote">"Keittiön lämpö kuuluu omille."</div>
+            </div>
+            <p class="card-body">
+              Pesän vuotuisen tavan mukaisesti Tuhkan puolue on kutsunut yhden sinulle tärkeän henkilön salin kunniavieraaksi. Jos sinulla on jo valmis läheinen hahmosi menneisyydestä, kirjaa hänen kipein jännitteensä tähän.
+            </p>
+          </div>
+          <div class="fill-block">
+            <div class="fill-line"><span>Nimi</span><span class="line-rule"></span></div>
+            <div class="fill-line"><span>Suhde</span><span class="line-rule"></span></div>
+            <div class="fill-line"><span>Kipupiste</span><span class="line-rule"></span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

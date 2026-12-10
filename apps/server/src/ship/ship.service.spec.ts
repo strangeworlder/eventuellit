@@ -27,15 +27,11 @@ type MockDb = {
 
 const PLAYER_USER: AuthUser = {
   id: 10,
-  email: "pelaaja@example.com",
-  username: "Pelaaja",
   role: "player",
 };
 
 const GM_USER: AuthUser = {
   id: 1,
-  email: "pj@example.com",
-  username: "Pelinjohtaja",
   role: "gm",
 };
 

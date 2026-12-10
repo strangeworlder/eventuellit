@@ -36,7 +36,14 @@ export const CHANGELOG_RELEASES: ChangelogRelease[] = [
       },
     ],
     major: [],
-    minor: [],
+    minor: [
+      {
+        title: "Kirjautumistunnisteen tietosisällön tiivistäminen",
+        description:
+          "Istuntokohtainen JWT-kirjautumistunniste sisältää nyt ainoastaan sisäisen käyttäjätunnisteen ja roolin ilman sähköpostiosoitetta tai käyttäjänimeä, ja tietosuojaselosteen evästekuvaus on tarkennettu vastaamaan tätä.",
+        link: { label: "Lue tietosuojaseloste", to: "/tietosuoja" },
+      },
+    ],
   },
   {
     version: "0.2.0",

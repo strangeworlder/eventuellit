@@ -23,9 +23,7 @@ export class OptionalJwtAuthGuard implements CanActivate {
       const payload = this.jwtService.verify(token);
       request.user = {
         id: payload.sub,
-        email: payload.email,
         role: payload.role,
-        username: payload.username,
       };
     } catch {
       // Invalid token — treat as anonymous, don't throw

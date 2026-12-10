@@ -11,7 +11,8 @@ describe("AuthController", () => {
   let controller: AuthController;
   let service: Record<string, ReturnType<typeof vi.fn>>;
 
-  const mockUser: AuthUser = { id: 1, email: "test@test.fi", username: "testuser", role: "player" };
+  const mockUser: AuthUser = { id: 1, role: "player" };
+  const mockDbUser = { id: 1, email: "test@test.fi", username: "testuser", role: "player" };
   const mockReq = mockUser;
 
   const mockRes = () => {
@@ -26,11 +27,11 @@ describe("AuthController", () => {
   beforeEach(async () => {
     service = {
       requestMagicLink: vi.fn().mockResolvedValue(undefined),
-      verifyToken: vi.fn().mockResolvedValue({ user: mockUser, jwt: "token" }),
-      validateUser: vi.fn().mockResolvedValue(mockUser),
+      verifyToken: vi.fn().mockResolvedValue({ user: mockDbUser, jwt: "token" }),
+      validateUser: vi.fn().mockResolvedValue(mockDbUser),
       exportUserData: vi.fn().mockResolvedValue({
         exportedAt: "2026-03-24T00:00:00.000Z",
-        user: mockUser,
+        user: mockDbUser,
         characters: [],
       }),
       deleteUserAccount: vi.fn().mockResolvedValue(undefined),
@@ -63,7 +64,7 @@ describe("AuthController", () => {
       expect(service.exportUserData).toHaveBeenCalledWith(mockUser.id);
       expect(result).toEqual({
         exportedAt: "2026-03-24T00:00:00.000Z",
-        user: mockUser,
+        user: mockDbUser,
         characters: [],
       });
     });

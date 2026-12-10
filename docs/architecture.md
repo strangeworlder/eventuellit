@@ -58,7 +58,7 @@ No global Zustand store is currently in production code. If cross-MFE global sta
 
 ## Authentication
 - **Magic link authentication:** Users log in via email magic links (no passwords). Magic links are valid for 15 minutes and single-use.
-- **JWT sessions:** Upon successful token verification, the server issues a JWT stored in an httpOnly cookie (`auth_token`) with 7-day expiry. This cookie is automatically sent with all requests to the API.
+- **JWT sessions:** Upon successful token verification, the server issues an `HS256` JWT stored in an httpOnly cookie (`auth_token`) with 7-day expiry. The JWT payload contains only `{ sub, role }` (no email or username PII). This cookie is automatically sent with all requests to the API.
 - **Email allowlist:** Only emails that exist in the `users` table can request magic links. No self-registration; new users must be added to the database manually.
 - **Shared auth package:** `@repo/auth` provides `useAuth()` and `useRequireAuth()` hooks that any MFE can use. Each MFE's TanStack Query instance independently calls `/auth/me`; the httpOnly cookie is the single source of truth.
 - **Protected routes:** Routes can be protected using `useRequireAuth()`, which redirects unauthenticated users to `/kirjaudu`.

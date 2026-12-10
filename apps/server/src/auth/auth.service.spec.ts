@@ -148,9 +148,7 @@ describe("AuthService", () => {
       expect(result.user.email).toBe("Player@Domain.COM");
       expect(mockJwtService.sign).toHaveBeenCalledWith({
         sub: 1,
-        email: "Player@Domain.COM",
         role: "player",
-        username: "PlayerOne",
       });
     });
 

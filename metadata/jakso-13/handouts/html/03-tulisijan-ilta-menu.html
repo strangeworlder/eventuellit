@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8">
+  <title>Jakso 13: Tulisijan ilta - Menu ja keittiöohje</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;0,700;1,500&family=Special+Elite&display=swap" rel="stylesheet">
+  <style>
+    @page {
+      size: A4 portrait;
+      margin: 0;
+    }
+
+    @media print {
+      body {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: #ffffff;
+      color: #1c1815;
+    }
+
+    .page {
+      width: 210mm;
+      min-height: 297mm;
+      max-height: 297mm;
+      overflow: hidden;
+      position: relative;
+      box-sizing: border-box;
+    }
+
+    .page-break {
+      page-break-after: always;
+      break-after: page;
+    }
+
+    /* ================= PAGE 1: DINING HALL MENU ================= */
+    .menu-page {
+      background: #f7f1e3;
+      padding: 15mm 18mm;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      font-family: "Cormorant Garamond", Georgia, serif;
+    }
+
+    .menu-frame {
+      flex: 1;
+      border: 2px solid #5c2820;
+      padding: 10mm 12mm;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .menu-frame::before {
+      content: "";
+      position: absolute;
+      inset: 2.5mm;
+      border: 0.75px solid rgba(92, 40, 32, 0.45);
+      pointer-events: none;
+    }
+
+    .menu-header {
+      text-align: center;
+      border-bottom: 1px solid rgba(92, 40, 32, 0.35);
+      padding-bottom: 6mm;
+    }
+
+    .emblem-wrap {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 3mm;
+    }
+
+    .kicker {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 7.5pt;
+      letter-spacing: 2.2px;
+      text-transform: uppercase;
+      color: #6b3b2c;
+      margin-bottom: 2mm;
+    }
+
+    .menu-title {
+      font-size: 30pt;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #241914;
+      line-height: 1.05;
+    }
+
+    .menu-sub {
+      font-style: italic;
+      font-size: 13pt;
+      color: #5c2820;
+      margin-top: 2mm;
+    }
+
+    .courses {
+      display: flex;
+      flex-direction: column;
+      gap: 6.5mm;
+      padding: 5mm 0;
+      text-align: center;
+    }
+
+    .course-num {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 7.5pt;
+      letter-spacing: 1.8px;
+      text-transform: uppercase;
+      color: #7c4230;
+      margin-bottom: 1mm;
+    }
+
+    .course-name {
+      font-size: 16.5pt;
+      font-weight: 700;
+      color: #1f1713;
+      line-height: 1.15;
+    }
+
+    .course-desc {
+      font-size: 11.2pt;
+      color: #3d322b;
+      line-height: 1.38;
+      max-width: 132mm;
+      margin: 1.2mm auto 0;
+    }
+
+    .course-pairing {
+      font-style: italic;
+      font-size: 10.2pt;
+      color: #6b3b2c;
+      margin-top: 1mm;
+    }
+
+    .divider {
+      width: 34mm;
+      height: 1px;
+      background: rgba(92, 40, 32, 0.35);
+      margin: 0 auto;
+    }
+
+    .seating-box {
+      border-top: 1px solid rgba(92, 40, 32, 0.35);
+      padding-top: 5mm;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6mm;
+    }
+
+    .seating-col h4 {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 7.5pt;
+      letter-spacing: 1.4px;
+      text-transform: uppercase;
+      color: #5c2820;
+      margin-bottom: 2mm;
+    }
+
+    .seating-list {
+      list-style: none;
+      font-size: 10.6pt;
+      line-height: 1.48;
+      color: #241914;
+    }
+
+    .seating-list span {
+      color: #6b4e40;
+      font-style: italic;
+    }
+
+    .menu-footer {
+      text-align: center;
+      font-style: italic;
+      font-size: 9.8pt;
+      color: #5a463a;
+      border-top: 0.75px solid rgba(92, 40, 32, 0.25);
+      padding-top: 3.5mm;
+    }
+
+    /* ================= PAGE 2: KITCHEN WALL SHEET ================= */
+    .kitchen-page {
+      background: #efeae0;
+      padding: 8.5mm 12mm;
+      font-family: "IBM Plex Mono", monospace;
+      color: #1e1c1a;
+      display: flex;
+      flex-direction: column;
+      gap: 3.2mm;
+    }
+
+    .kitchen-top {
+      border-bottom: 2.5px solid #1e1c1a;
+      padding-bottom: 2.4mm;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+    }
+
+    .kitchen-title {
+      font-family: "Special Elite", "IBM Plex Mono", monospace;
+      font-size: 18pt;
+      letter-spacing: 0.8px;
+      color: #1a1816;
+    }
+
+    .kitchen-meta {
+      text-align: right;
+      font-size: 7.4pt;
+      line-height: 1.4;
+      color: #4a453f;
+    }
+
+    .stamp-red {
+      display: inline-block;
+      border: 2px solid #9e221b;
+      color: #9e221b;
+      font-weight: 700;
+      font-size: 7.8pt;
+      padding: 0.6mm 2.2mm;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      transform: rotate(-2deg);
+      margin-top: 1.2mm;
+    }
+
+    .kitchen-grid {
+      display: grid;
+      grid-template-columns: 1.18fr 0.82fr;
+      gap: 4.5mm;
+    }
+
+    .panel {
+      background: #f8f5ee;
+      border: 1.4px solid #3c3833;
+      padding: 3.2mm 4.2mm;
+      display: flex;
+      flex-direction: column;
+      gap: 2mm;
+    }
+
+    .panel-title {
+      font-size: 8pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      border-bottom: 1.4px solid #3c3833;
+      padding-bottom: 1mm;
+      color: #1a1816;
+    }
+
+    .step-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 1.6mm;
+      font-size: 7.35pt;
+      line-height: 1.36;
+    }
+
+    .step-list li {
+      padding-left: 4.2mm;
+      position: relative;
+    }
+
+    .step-list li::before {
+      content: attr(data-num);
+      position: absolute;
+      left: 0;
+      top: 0;
+      font-weight: 700;
+      color: #9e221b;
+    }
+
+    .warn-box {
+      border: 2px solid #9e221b;
+      background: #f6e9e6;
+      padding: 2.4mm 3.2mm;
+      font-size: 7.25pt;
+      line-height: 1.34;
+    }
+
+    .warn-title {
+      font-weight: 700;
+      text-transform: uppercase;
+      color: #9e221b;
+      letter-spacing: 0.6px;
+      margin-bottom: 0.8mm;
+      font-size: 7.5pt;
+    }
+
+    .schedule-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 7.1pt;
+    }
+
+    .schedule-table th,
+    .schedule-table td {
+      border: 1px solid #6e675e;
+      padding: 0.95mm 2mm;
+      text-align: left;
+      vertical-align: top;
+      line-height: 1.26;
+    }
+
+    .schedule-table th {
+      background: #e3dcd0;
+      font-weight: 700;
+      text-transform: uppercase;
+      font-size: 7pt;
+    }
+
+    .noise-strip {
+      border-top: 1.4px dashed #5a544c;
+      padding-top: 2.5mm;
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 4mm;
+      font-size: 7pt;
+      line-height: 1.35;
+      color: #46413b;
+      margin-top: auto;
+    }
+
+    .noise-strip strong {
+      color: #1c1815;
+      display: block;
+      margin-bottom: 0.6mm;
+      text-transform: uppercase;
+    }
+  </style>
+</head>
+<body>
+  <!-- SIVU 1: SALIN JUHLAMENU -->
+  <div class="page menu-page page-break">
+    <div class="menu-frame">
+      <div class="menu-header">
+        <div class="emblem-wrap">
+          <svg width="46" height="46" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="32" cy="32" r="29" stroke="#5c2820" stroke-width="1.8"/>
+            <circle cx="32" cy="32" r="24" stroke="#5c2820" stroke-width="0.9" stroke-dasharray="3 3"/>
+            <path d="M32 14 C36 22, 43 27, 43 36 C43 42.5, 38 47, 32 47 C26 47, 21 42.5, 21 36 C21 27, 28 22, 32 14 Z" stroke="#5c2820" stroke-width="1.8" fill="rgba(92,40,32,0.1)"/>
+            <path d="M32 25 C34.5 29.5, 37 32.5, 37 36.5 C37 39.5, 34.8 42, 32 42 C29.2 42, 27 39.5, 27 36.5 C27 32.5, 29.5 29.5, 32 25 Z" fill="#5c2820"/>
+            <line x1="16" y1="50" x2="48" y2="50" stroke="#5c2820" stroke-width="1.8"/>
+          </svg>
+        </div>
+        <div class="kicker">Pesä · Keskusaukion perhemajatalo · Vuotuiset tulisijapidot</div>
+        <h1 class="menu-title">Tulisijan ilta</h1>
+        <div class="menu-sub">Tuhkan puolueen kutsupöytä · Valosykli 13 · Rotaatio 4</div>
+      </div>
+
+      <div class="courses">
+        <div class="course">
+          <div class="course-num">I · Alkuruoka</div>
+          <div class="course-name">Kirkas tuhkajuuriliemi ja arinaleipä</div>
+          <div class="course-desc">
+            Kaksi rotaatiota kirkastettu kuilusuolaliemi, ohuet viipaleet arinassa kypsytettyä tuhkajuurta ja lämmin hapanleipä savuvoilla.
+          </div>
+          <div class="course-pairing">Tarjoillaan viileän kellarisiiderin kera</div>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="course">
+          <div class="course-num">II · Pääruoka</div>
+          <div class="course-name">Pesän juhlapata ja paahdettu tuhkajuuri</div>
+          <div class="course-desc">
+            Valurautapadassa hitaasti haudutettua ylikypsää lihaa, tummassa liemessä glaseerattua tuhkajuurta, paahdettuja juureksia ja pajan yrttiöljyä.
+          </div>
+          <div class="course-pairing">Tarjoillaan vanhan varaston maustetun punaviinin kera</div>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="course">
+          <div class="course-num">III · Jälkiruoka ja maljat</div>
+          <div class="course-name">Karamellisoitu juurikakku ja tuhkatisle</div>
+          <div class="course-desc">
+            Lämmin maustekakku paahdetulla sokerikuorella, kermavaahto ja lasillinen kellarin tammitynnyrissä kypsynyttä juhlatislettä sovintomaljaksi.
+          </div>
+          <div class="course-pairing">Tarjoillaan keskusaukion paahdetun juomasekoituksen kera</div>
+        </div>
+      </div>
+
+      <div class="seating-box">
+        <div class="seating-col">
+          <h4>Pääpöytä · Sovintoneuvottelu</h4>
+          <ul class="seating-list">
+            <li><strong>Keltahiuksinen Lurjus</strong> <span>(Muotinvalajat)</span></li>
+            <li><strong>Emäntä Käärmeenpesä</strong> <span>(Heimolaiset)</span></li>
+            <li><strong>Selkäänpuukottaja</strong> <span>(Erottajat)</span></li>
+            <li><strong>Sovittelija Riitasointu</strong> <span>(Puolueeton välittäjä)</span></li>
+          </ul>
+        </div>
+        <div class="seating-col">
+          <h4>Kunniavieraiden pöytä</h4>
+          <ul class="seating-list">
+            <li>Keittiön väen omat läheiset</li>
+            <li><span>Kutsuttu Tuhkan puolueen toimesta Pesän vanhan tulisijaperinteen mukaisesti</span></li>
+            <li><strong>Keittiömestari:</strong> Poissaoleva Isähahmo</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="menu-footer">
+        "Kutsuttu vieras nauttii pöydän jakamattomasta suojasta. Tulisijan äärellä syödään aseetta ja avoimin käsin."
+      </div>
+    </div>
+  </div>
+
+  <!-- SIVU 2: KEITTIÖN SEINÄOHJE (KÄÄNTÖPUOLI) -->
+  <div class="page kitchen-page">
+    <div class="kitchen-top">
+      <div>
+        <div class="kitchen-title">KEITTIÖOHJE · VUORO 13-4</div>
+        <div style="font-size: 8pt; margin-top: 1mm;">Keskusaukion vanha tiiliuuni · Vastuuhenkilö: Poissaoleva Isähahmo</div>
+      </div>
+      <div class="kitchen-meta">
+        Laituri 4 / Kellarivarasto B<br>
+        Tarkistettu ennen valosyklin vaihdosta<br>
+        <span class="stamp-red">Vain keittiöväelle</span>
+      </div>
+    </div>
+
+    <div class="kitchen-grid">
+      <!-- Vasen sarake: Tuhkajuuren käsittely ja vesisekvenssi -->
+      <div class="panel">
+        <div class="panel-title">Tuhkajuuren käsittely ja uunin vesisekvenssi</div>
+        <ul class="step-list">
+          <li data-num="1."><strong>Esikäsittely:</strong> Harjaa kuilun kuparipöly pois kuivana. Upota mukulat 6 % suolaliuokseen (42 °C) tasan 12 minuutiksi. Leikkaa 4 mm viipaleiksi, kuivaa valurautapellillä ja nosta tiiliuuni tasan 240 °C asteeseen.</li>
+          <li data-num="2."><strong>Vesisekvenssi - vaihe I (keitto):</strong> Ennen jokaista kattausta täytä raskas kuparikattila kylmällä kellarivedellä tasan 3/4 täyteen. Keitä hitaasti sivuliedellä ilman kantta 3 min ja kuori vaahto puulusikalla pois.</li>
+          <li data-num="3."><strong>Vesisekvenssi - vaihe II (viilennys ja uusintakierto):</strong> Nosta kattila uunin kylkeen jäähtymään tasan <strong>60 °C asteeseen</strong> hitaasti myötäpäivään hämmentäen (älä käytä jäätä äläkä kylmää vettä). Nosta takaisin liedelle <strong>95 °C asteeseen</strong> kiehumatta yli. Toista jäähdytys ja lämmitys kerran uudelleen kattilaa jättämättä.</li>
+          <li data-num="4."><strong>Vesisekvenssi - vaihe III (vetäytyminen ja kuja):</strong> Laske viimeiseen 60 °C -veteen yksi kokonainen kuorimaton tuhkajuuri ja ripaus raakasuolaa. Himmennä uuninurkkauksen valo ja anna seistä uunin edessä tasan <strong>4 min koskematta</strong>. Heitä juures jätteisiin, kanna kattila takaovesta ulos ja <strong>kaada kaikki vesi hitaasti kujalle viemäriritilään</strong>. Vettä ei käytetä ruokiin.</li>
+          <li data-num="5."><strong>Kypsennys ja viimeistely:</strong> Työnnä tuhkajuuripata uuniin vasta kun kattila on palautettu tyhjänä takaisin. Ota pata ulos heti kun kitkerä kuparin haju taittuu makeaksi paahdoksi.</li>
+        </ul>
+
+        <div class="warn-box">
+          <div class="warn-title">Ehdottomat kiellot uunilla</div>
+          Älä koskaan oikaise vesisekvenssiä jäällä tai jätä vettä kaatamatta kujalle. Älä kaada kylmää vettä arinalle äläkä osoita kirkkaalla työvalolla alempaan tuhkaluukkuun. Jos luukusta kuuluu sihinää, sulje vetoaukko ja odota.
+        </div>
+      </div>
+
+      <!-- Oikea sarake: Talon rajat ja huoltotiedot -->
+      <div class="panel" style="justify-content: space-between;">
+        <div style="display: flex; flex-direction: column; gap: 2.4mm;">
+          <div class="panel-title">Talon tekniset rajat (lue ennen vuoroa)</div>
+          <ul class="step-list">
+            <li data-num="A."><strong>Sähkö- ja kaasulinja:</strong> Vanha tiilitalo on 90 sykliä vanha. Pääuunin puhallin, teollisuusastianpesukone ja salin lämmittimet kaatavat sulaketaulun, jos kaikki kolme käyvät täysillä yhtä aikaa. Ajoita tiskaus kattauksien väliin.</li>
+            <li data-num="B."><strong>Heilurioven raja:</strong> Salin vieraat pysyvät salin puolella. Yksikään neuvottelija tai kunniavieras ei saa nähdä keittiön linjastoa tai astua heilurioven taakse.</li>
+            <li data-num="C."><strong>Rasvakaivo:</strong> Lattiakaivo kulmassa tulvii, jos kuuma pesuvesi ja padan huuhtelu kaadetaan yhtä aikaa. Käytä suodatinverkkoa.</li>
+            <li data-num="D."><strong>Lämpötilakuri:</strong> Pidä keittiön takaovi suljettuna lukuun ottamatta vesisekvenssin tyhjennystä, jotta kuilun kylmä veto ei riko uunin lämpötasapainoa.</li>
+          </ul>
+        </div>
+        <div style="border-top: 1.2px dashed #6e675e; padding-top: 2.4mm; display: flex; flex-direction: column; gap: 1.6mm; font-size: 7pt; line-height: 1.35; color: #46413b;">
+          <div><strong style="color:#1c1815; text-transform:uppercase;">Varasulakkeet:</strong> Takaeteisen peltikaapin ylähylly (16 A posliinisulakkeita 4 kpl).</div>
+          <div><strong style="color:#1c1815; text-transform:uppercase;">Kellarivarasto B:</strong> Avain naulassa jääkaapin vieressä. Punaviinit alahyllyllä, juhlatisle lukitussa korissa.</div>
+          <div><strong style="color:#1c1815; text-transform:uppercase;">Jätehuolto:</strong> Tuhkat vain kuivina rautaämpäriin pihan puolelle. Kiskojuna tyhjentää rotaation vaihtuessa.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Täysleveä vuorolista ja serviisiaikataulu -->
+    <div class="panel">
+      <div class="panel-title">Vuorolista ja serviisiaikataulu</div>
+      <table class="schedule-table">
+        <thead>
+          <tr>
+            <th style="width: 19mm;">Kello</th>
+            <th style="width: 27mm;">Vaihe</th>
+            <th>Tehtävät ja ajoitus</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>10:00</strong></td>
+            <td>Avaus</td>
+            <td>Tiiliuunin sytytys ja lämmitys (240 °C), liemen kirkastus, lihapadan haudutus käyntiin</td>
+          </tr>
+          <tr>
+            <td><strong>11:30</strong></td>
+            <td>Kuormat</td>
+            <td>Tuhkajuuri, juurekset, pajan yrtit ja kellarin juomat vastaan; kuivaharjaus ja suolaliuos</td>
+          </tr>
+          <tr>
+            <td><strong>13:00</strong></td>
+            <td>Mise en place</td>
+            <td>Hapanleivän kohotus ja paisto, juuresten leikkaukset, kastikepohjat, juurikakkupohjat</td>
+          </tr>
+          <tr>
+            <td><strong>16:00</strong></td>
+            <td>Linjasto</td>
+            <td>Pisteiden kasaus, kuparikattiloiden tarkistus, salin kattaus ja lasien kiillotus</td>
+          </tr>
+          <tr>
+            <td><strong>16:30</strong></td>
+            <td>Vuororuokailu</td>
+            <td>Henkilökunnan lyhyt ateria ja vuorokatsaus</td>
+          </tr>
+          <tr>
+            <td><strong>17:15</strong></td>
+            <td>Puhdistus</td>
+            <td>Keittiön pintojen pyyhintä, 1. vesisekvenssi käyntiin sivuliedellä</td>
+          </tr>
+          <tr>
+            <td><strong>18:00</strong></td>
+            <td>Ovet</td>
+            <td>Vieraat saliin, alkujuomat ja savuvoi-leipäpöytä valmiiksi</td>
+          </tr>
+          <tr>
+            <td><strong>~18:25</strong></td>
+            <td>Kattaus I</td>
+            <td>+25 min ovista: tuhkajuuriliemi (syönti ja poisotto ~35 min) · 2. vesisekvenssi heti perään</td>
+          </tr>
+          <tr>
+            <td><strong>~19:05</strong></td>
+            <td>Kattaus II</td>
+            <td>Salin kutsusta (~40 min I:stä): juhlapata ja tuhkajuuri (~55 min) · 3. vesisekvenssi +20 min</td>
+          </tr>
+          <tr>
+            <td><strong>~20:05</strong></td>
+            <td>Kattaus III</td>
+            <td>Salin kutsusta (~55 min II:stä): juurikakku ja tammitynnyrin tuhkatisle (~40 min)</td>
+          </tr>
+          <tr>
+            <td><strong>21:00-22:30</strong></td>
+            <td>Alasajo</td>
+            <td>Linjaston purku, lattioiden pesu, rasvakaivo, kuivat tuhkat rautaämpäriin (90 min)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</body>
+</html>

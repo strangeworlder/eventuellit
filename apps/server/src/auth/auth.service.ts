@@ -92,8 +92,8 @@ export class AuthService {
       throw new UnauthorizedException("User not found");
     }
 
-    // Generate JWT (include username so guards can populate req.user without DB)
-    const payload = { sub: user.id, email: user.email, role: user.role, username: user.username };
+    // Generate JWT containing only internal user ID and role (no PII)
+    const payload = { sub: user.id, role: user.role };
     const jwt = this.jwtService.sign(payload);
 
     return { user, jwt };

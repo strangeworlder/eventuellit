@@ -12,7 +12,7 @@ describe("CharactersController", () => {
   let controller: CharactersController;
   let service: Record<string, ReturnType<typeof vi.fn>>;
 
-  const mockUser: AuthUser = { id: 1, role: "player", email: "p@test.com", username: "p" };
+  const mockUser: AuthUser = { id: 1, role: "player" };
   const mockReq = mockUser;
 
   beforeEach(async () => {

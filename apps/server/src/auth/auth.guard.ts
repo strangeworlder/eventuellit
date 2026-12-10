@@ -24,12 +24,10 @@ export class JwtAuthGuard implements CanActivate {
     try {
       const payload = this.jwtService.verify(token);
 
-      // Trust the JWT payload — it contains id, email, role, and username
+      // Trust the JWT payload — it contains only sub (user ID) and role
       request.user = {
         id: payload.sub,
-        email: payload.email,
         role: payload.role,
-        username: payload.username,
       };
       return true;
     } catch {

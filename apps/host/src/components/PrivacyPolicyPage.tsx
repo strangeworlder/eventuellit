@@ -105,10 +105,11 @@ export function PrivacyPolicyPage() {
             <ul className="list-disc pl-6 space-y-2">
               <li>
                 <strong>auth_token</strong> (eväste) — httpOnly-eväste, joka sisältää
-                kirjautumistunnisteen. Voimassa 7 päivää. Ei sisällä henkilötietoja.
+                kirjautumistunnisteen. Voimassa 7 päivää. Sisältää vain sisäisen käyttäjätunnisteen
+                ja roolin — ei nimeä tai sähköpostiosoitetta.
               </li>
               <li>
-                <strong>auth_token</strong> (localStorage) — kirjautumistunniste selaimen
+                <strong>auth_token</strong> (localStorage) — sama kirjautumistunniste selaimen
                 paikallisessa tallennustilassa.
               </li>
               <li>

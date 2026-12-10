@@ -24,23 +24,17 @@ function createQueryChain(resolvedValue: unknown) {
 
 const playerUser: AuthUser = {
   id: 10,
-  email: "pelaaja@example.com",
   role: "player",
-  username: "PelaajaA",
 };
 
 const otherPlayerUser: AuthUser = {
   id: 20,
-  email: "toinen@example.com",
   role: "player",
-  username: "PelaajaB",
 };
 
 const gmUser: AuthUser = {
   id: 1,
-  email: "pj@example.com",
   role: "gm",
-  username: "Pelinjohtaja",
 };
 
 describe("SaintsService", () => {
