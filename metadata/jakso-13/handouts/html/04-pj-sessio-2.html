@@ -1,0 +1,895 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8">
+  <title>Jakso 13: PJ-kooste - Sessio 2 (14.12.2026)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    @page {
+      size: A4 portrait;
+      margin: 0;
+    }
+
+    @media print {
+      body {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Montserrat", "Arial", sans-serif;
+      background: #ffffff;
+      color: #111111;
+    }
+
+    .page {
+      width: 210mm;
+      height: 297mm;
+      padding: 7.5mm 9.5mm;
+      display: flex;
+      flex-direction: column;
+      gap: 2.6mm;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .page-break {
+      page-break-after: always;
+      break-after: page;
+    }
+
+    .header-row {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      border-bottom: 2px solid #1d439b;
+      padding-bottom: 1.5mm;
+    }
+
+    .main-title {
+      font-size: 14pt;
+      font-weight: 800;
+      color: #c81e1e;
+      text-transform: uppercase;
+      letter-spacing: 0.3px;
+      line-height: 1.05;
+    }
+
+    .header-sub {
+      font-size: 7.6pt;
+      font-weight: 700;
+      color: #1d439b;
+      text-transform: uppercase;
+      letter-spacing: 0.3px;
+      text-align: right;
+    }
+
+    .blue-box {
+      background: #ffffff;
+      border: 2px solid #1d439b;
+      border-radius: 14px;
+      box-shadow: 0 2px 5px rgba(29, 67, 155, 0.14);
+      padding: 2.6mm 3.5mm;
+      display: flex;
+      flex-direction: column;
+      gap: 1.4mm;
+    }
+
+    .red-box {
+      border-color: #c81e1e;
+      box-shadow: 0 2px 5px rgba(200, 30, 30, 0.14);
+    }
+
+    .box-title {
+      font-size: 9pt;
+      font-weight: 800;
+      color: #c81e1e;
+      text-transform: uppercase;
+      letter-spacing: 0.25px;
+      line-height: 1.1;
+      border-bottom: 1.2px solid rgba(29, 67, 155, 0.25);
+      padding-bottom: 0.9mm;
+    }
+
+    .red-box .box-title {
+      border-bottom-color: rgba(200, 30, 30, 0.28);
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2.6mm;
+    }
+
+    .three-col {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2.4mm;
+    }
+
+    .bullet-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 1.2mm;
+      font-size: 7.35pt;
+      font-weight: 500;
+      line-height: 1.3;
+    }
+
+    .bullet-list li {
+      padding-left: 2.2mm;
+      border-left: 2px solid #1d439b;
+    }
+
+    .bullet-list li.red-item {
+      border-left-color: #c81e1e;
+      background: #fef2f2;
+      padding: 1mm 1.8mm 1mm 2.2mm;
+      border-radius: 0 7px 7px 0;
+    }
+
+    .bullet-list strong {
+      color: #1d439b;
+      font-weight: 800;
+    }
+
+    .bullet-list li.red-item strong {
+      color: #991b1b;
+    }
+
+    .pc-card {
+      border: 1.6px solid rgba(29, 67, 155, 0.45);
+      border-radius: 10px;
+      padding: 2mm 2.4mm;
+      display: flex;
+      flex-direction: column;
+      gap: 1mm;
+      background: #f8fafc;
+    }
+
+    .pc-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      border-bottom: 1px solid rgba(29, 67, 155, 0.22);
+      padding-bottom: 0.7mm;
+    }
+
+    .pc-name {
+      font-size: 9pt;
+      font-weight: 800;
+      color: #c81e1e;
+      text-transform: uppercase;
+    }
+
+    .pc-player {
+      font-size: 6.9pt;
+      font-weight: 700;
+      color: #1d439b;
+    }
+
+    .pc-stats {
+      font-size: 7pt;
+      font-weight: 700;
+      color: #111111;
+    }
+
+    .pc-note {
+      font-size: 7pt;
+      line-height: 1.28;
+      color: #1f2937;
+    }
+
+    .lost-tag {
+      display: inline-block;
+      background: #fee2e2;
+      color: #991b1b;
+      font-size: 6.7pt;
+      font-weight: 700;
+      padding: 0.4mm 1.5mm;
+      border-radius: 5px;
+      margin-top: 0.4mm;
+    }
+
+    .clock-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 3mm;
+      background: #eff6ff;
+      border: 1.5px solid #1d439b;
+      border-radius: 10px;
+      padding: 1.8mm 3mm;
+      font-size: 7.5pt;
+      font-weight: 700;
+    }
+
+    .boxes {
+      display: inline-flex;
+      gap: 1.2mm;
+      vertical-align: middle;
+      margin-left: 1.5mm;
+    }
+
+    .cbox {
+      width: 4.2mm;
+      height: 4.2mm;
+      border: 1.5px solid #1d439b;
+      background: #ffffff;
+      display: inline-block;
+    }
+
+    .cbox.filled {
+      background: #1d439b;
+    }
+
+    .cbox.red {
+      border-color: #c81e1e;
+    }
+
+    .cbox.red.filled {
+      background: #c81e1e;
+    }
+
+    .ladder-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 7.2pt;
+    }
+
+    .ladder-table th,
+    .ladder-table td {
+      border: 1px solid rgba(29, 67, 155, 0.28);
+      padding: 1.25mm 2mm;
+      text-align: left;
+      vertical-align: top;
+      line-height: 1.26;
+    }
+
+    .ladder-table th {
+      background: #eff6ff;
+      color: #1d439b;
+      font-weight: 800;
+      text-transform: uppercase;
+      font-size: 6.9pt;
+    }
+
+    .ladder-table tr.hot td {
+      background: #fef2f2;
+    }
+
+    .badge-num {
+      display: inline-block;
+      min-width: 5.5mm;
+      text-align: center;
+      font-weight: 800;
+      color: #ffffff;
+      background: #1d439b;
+      border-radius: 4px;
+      padding: 0.3mm 1mm;
+    }
+
+    .hot .badge-num {
+      background: #c81e1e;
+    }
+
+    .course-box {
+      border: 1.6px solid #1d439b;
+      border-radius: 11px;
+      padding: 2.2mm 2.8mm;
+      display: flex;
+      flex-direction: column;
+      gap: 1.1mm;
+    }
+
+    .course-head {
+      font-size: 8.2pt;
+      font-weight: 800;
+      color: #c81e1e;
+      text-transform: uppercase;
+      border-bottom: 1px solid rgba(29, 67, 155, 0.25);
+      padding-bottom: 0.6mm;
+    }
+
+    .small-muted {
+      font-size: 6.9pt;
+      color: #4b5563;
+      line-height: 1.28;
+    }
+
+    .interlude-strip {
+      border: 1.6px dashed #1d439b;
+      background: #eff6ff;
+      border-radius: 10px;
+      padding: 1.6mm 2.6mm;
+      font-size: 7.2pt;
+      line-height: 1.28;
+    }
+
+    .interlude-strip strong {
+      color: #1d439b;
+      font-weight: 800;
+    }
+
+    .axis-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 7pt;
+    }
+
+    .axis-table th,
+    .axis-table td {
+      border: 1px solid rgba(29, 67, 155, 0.26);
+      padding: 1.1mm 1.7mm;
+      text-align: left;
+      vertical-align: middle;
+      line-height: 1.22;
+    }
+
+    .axis-table th {
+      background: #eff6ff;
+      color: #1d439b;
+      font-weight: 800;
+      text-transform: uppercase;
+      font-size: 6.5pt;
+    }
+
+    .axis-table tr.axis-ritual td {
+      background: #fef2f2;
+    }
+
+    .axis-table tr.axis-food td {
+      background: #f8fafc;
+    }
+
+    .axis-name {
+      font-weight: 800;
+      color: #111111;
+      display: block;
+    }
+
+    .axis-ritual .axis-name {
+      color: #991b1b;
+    }
+
+    .axis-desc {
+      font-size: 6.5pt;
+      color: #4b5563;
+      display: block;
+      margin-top: 0.25mm;
+    }
+
+    .hit-cell {
+      text-align: center !important;
+      white-space: nowrap;
+      width: 19mm;
+    }
+
+    .hit-box {
+      width: 3.8mm;
+      height: 3.8mm;
+      border: 1.4px solid #1d439b;
+      background: #ffffff;
+      display: inline-block;
+      margin: 0 0.45mm;
+      vertical-align: middle;
+    }
+
+    .axis-ritual .hit-box {
+      border-color: #c81e1e;
+    }
+
+    .hit-count {
+      font-size: 6.5pt;
+      font-weight: 800;
+      color: #1d439b;
+      margin-left: 0.6mm;
+      vertical-align: middle;
+    }
+
+    .axis-ritual .hit-count {
+      color: #c81e1e;
+    }
+
+    .interlude-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2mm;
+    }
+
+    .interlude-card {
+      border: 1.2px solid rgba(29, 67, 155, 0.38);
+      border-radius: 8px;
+      padding: 1.5mm 2.2mm;
+      background: #f8fafc;
+      font-size: 7pt;
+      line-height: 1.26;
+    }
+
+    .interlude-card-head {
+      font-size: 7.4pt;
+      font-weight: 800;
+      color: #c81e1e;
+      text-transform: uppercase;
+      margin-bottom: 0.6mm;
+    }
+
+    .interlude-axis-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1.5mm;
+      padding: 0.45mm 0;
+      border-top: 0.8px dotted rgba(29, 67, 155, 0.24);
+    }
+
+    .interlude-axis-row:first-of-type {
+      border-top: none;
+    }
+
+    .sum-pill {
+      display: inline-block;
+      background: #1d439b;
+      color: #ffffff;
+      font-size: 6.8pt;
+      font-weight: 800;
+      padding: 0.35mm 1.8mm;
+      border-radius: 5px;
+      margin-left: 1.5mm;
+      vertical-align: middle;
+    }
+
+    .red-box .sum-pill {
+      background: #c81e1e;
+    }
+  </style>
+</head>
+<body>
+  <!-- SIVU 1: NYKYTILA, KELLOT JA 3 KATTAUKSEN AJOSUUNNITELMA -->
+  <div class="page page-break">
+    <div class="header-row">
+      <div class="main-title">Jakso 13: Tulisija · PJ-kooste (Sessio 2)</div>
+      <div class="header-sub">Ma 14.12.2026 · Klo 18:00 Ovet auki · Sivu 1 / 3</div>
+    </div>
+
+    <!-- Ydinperiaate & Kellot -->
+    <div class="clock-bar">
+      <div>
+        Särökello (0→6):
+        <span class="boxes">
+          <span class="cbox"></span><span class="cbox"></span><span class="cbox"></span><span class="cbox"></span><span class="cbox"></span><span class="cbox"></span>
+        </span>
+      </div>
+      <div>
+        Kärsivällisyys (4→0):
+        <span class="boxes">
+          <span class="cbox red filled"></span><span class="cbox red filled"></span><span class="cbox red filled"></span><span class="cbox red filled"></span>
+        </span>
+      </div>
+      <div>
+        Primus (nyt 5/12):
+        <span class="boxes">
+          <span class="cbox red filled"></span><span class="cbox red filled"></span><span class="cbox red filled"></span><span class="cbox red filled"></span><span class="cbox red filled"></span><span class="cbox red"></span><span class="cbox red"></span><span class="cbox red"></span><span class="cbox red"></span><span class="cbox red"></span><span class="cbox red"></span><span class="cbox red"></span>
+        </span>
+      </div>
+    </div>
+
+    <!-- Pelaajahahmot -->
+    <div class="blue-box">
+      <div class="box-title">Pelaajahahmot klo 18:00 (Ei lepoa kattauksien välissä · Kesto +1 / 3 Kestoa uusinta · Sisu uusinta / +noppa)</div>
+      <div class="three-col">
+        <div class="pc-card">
+          <div class="pc-head">
+            <span class="pc-name">Auguste</span>
+            <span class="pc-player">Tuomas H · Sotilas</span>
+          </div>
+          <div class="pc-stats">Keho 9/10 · Mieli 8/8 · Terä 8/10 · Sisu 3×n8</div>
+          <div class="pc-note"><strong>Taidot:</strong> Keittiömestari, Raaka-ainehankkija. Salaisuus: entinen sotilas &amp; salamurhaaja. Käännytti Käärmeenpesän perijät ovelta. Haluaa skipata vesisekvenssin. Tekee kerman voista + maidosta.</div>
+          <div><span class="lost-tag">Kadonnut: Kokkitatuoinnit</span></div>
+        </div>
+
+        <div class="pc-card">
+          <div class="pc-head">
+            <span class="pc-name">Gabbro</span>
+            <span class="pc-player">Mänzy · Sotilas</span>
+          </div>
+          <div class="pc-stats">Keho 9/12 · Mieli 6/8 · Terä 8/8 · Sisu 2×n8</div>
+          <div class="pc-note"><strong>Taidot:</strong> Talonmies, Tiskilinjan raivaaja. Hoitaa salia ja rikkoutuvaa tiskikonetta (rele 30 s). Juttelee murisevalle uunille. Pesäpallomaila oven pielessä sedän varalta!</div>
+          <div><span class="lost-tag">Kadonnut: Luottamus äitiin</span></div>
+        </div>
+
+        <div class="pc-card">
+          <div class="pc-head">
+            <span class="pc-name">Mile</span>
+            <span class="pc-player">Aura N · Ekspertti</span>
+          </div>
+          <div class="pc-stats">Keho 8/8 · Mieli 12/12 · Terä 10/10 · Sisu 4×n6</div>
+          <div class="pc-note"><strong>Taidot:</strong> Maustemestari, Leivonta, Nukutusyrttien tuntija, Luuveistäjä, Hautalaivuri. Vaivaa Kivisaarten ruisleivät käsin (taikinakone myyty). Aloitti 1. vesisekvenssin klo 17:15!</div>
+          <div><span class="lost-tag">Kadonnut: Leppoisuus (jupisee)</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 3 Kattauksen ajosuunnitelma -->
+    <div class="blue-box" style="flex: 1; justify-content: space-between;">
+      <div class="box-title">3 kattauksen ajosuunnitelma · Keittiö &amp; Perheet pääosassa, sosiaalinen romahdus ilman taistelua</div>
+
+      <div class="course-box">
+        <div class="course-head">Kattaus I (~18:00-19:00) · Alkuruoka: Kirkas tuhkajuuriliemi &amp; arinaleipä · Primus 5 → 6 (Orator)</div>
+        <ul class="bullet-list">
+          <li><strong>Ovet aukeavat:</strong> Pääpöytä (Lurjus, Käärmeenpesä, Selkäänpuukottaja, Riitasointu) sekä <strong>Raakel + kuokkavieras-setä</strong> ja <strong>Milen nuori äiti</strong> astuvat suoraan käytävämäiseen valtaistuinsaliin (<strong>Leta</strong> on jo sisällä).</li>
+          <li><strong>Alkuruoan paine:</strong> Raakel tunkee sedän pöytään (+1 ilman annosta) ja haluaa "auttaa". Emäntä Käärmeenpesä kyselee Poissaolevan Isähahmon perään ja tunnistaa Augusten velkaperintäillalta. Milen 1. vesisekvenssi loppuun, käsin vaivatun leivän paisto, tiskikoneen rele paukkuu.</li>
+          <li><strong>Primus taso 6 (Orator):</strong> Puhe salissa lukittuu kohteliaisiin muotteihin ja kiskoille. Kaikki myrkylliset piikit sanotaan jäätävän korrektiina juhlapuheena. Riitasointu avaa ensimmäisen särön (<strong>Särö 2/6</strong>).</li>
+        </ul>
+      </div>
+
+      <div class="course-box" style="border-color: #c81e1e;">
+        <div class="course-head">Kattaus II (~19:05-20:00) · Pääruoka: Pesän juhlapata &amp; tuhkajuuri · FISHES-RÄJÄHDYS · Primus 7 (Lamenta) → 8 (Aksios)</div>
+        <ul class="bullet-list">
+          <li class="red-item"><strong>Kunniavieraiden pöytä räjähtää (Fishes):</strong> <strong>Raakel ja setä</strong> riitelevät ääneen pöydässä; <strong>Milen nuori äiti</strong> loukkaantuu luostari- ja ruumiinavauspuheista ja yrittää järjestää Milen "korjattavaksi" uuteen kehoon; <strong>Leta yrittää avoimesti iskeä Gabbroa</strong> Augusten silmien edessä ja striimaa koko sotkua verkkoon!</li>
+          <li class="red-item"><strong>2. vesisekvenssi &amp; Hiilinen (HINTA):</strong> Jos Auguste pakottaa sekvenssin skipattavaksi tai se epäonnistuu/hosutaan → <strong>Hiilinen nousee esiin hintana</strong> (tuhkaluukku auki, uuni hylkii Tuhkajuurta, kipinöivä musta olento keittiössä). Hoitamattomat viat jakautuvat kahdeksi (Gremlins).</li>
+          <li><strong>Pääpöytä &amp; Primus 7-8:</strong> Tasolla <strong>7 (Lamenta)</strong> Primus kaappaa <strong>neuvottelujen narratiivin narsistisesti itseensä</strong> (kaikki Verson/Pöydän kärsimys kääntyy hänen omaan kohteluunsa!). Tasolla <strong>8 (Aksios)</strong> Primukseen ja neuvotteluihin liittyvät todennäköisyydet menevät <strong>0 % / 100 %</strong>:iin. Riitasointu kiihdyttää (<strong>Särö 4/6</strong>).</li>
+        </ul>
+      </div>
+
+      <div class="interlude-strip">
+        <strong>VÄLIKOHTAUS (II → III, klo ~20:00) · Heilurioven toisella puolella:</strong> Pelaajat saavat astua saliin puhumaan perheilleen tai keräämään tietoa ennen jälkiruokaa. <strong>Hinta: 1 Kesto per akselille asetettu noppa!</strong> Omat akselit: Leta (Pettymys isäänsä / Ihastus), Raakel (Nähdä hyvä poikansa tekemisissä), Milen äiti (Keskustelu &amp; lähtöviesti / Milen nuoruus) + Vapaa tiedonkeruu (ks. Sivu 3).
+      </div>
+
+      <div class="course-box">
+        <div class="course-head">Kattaus III (~20:05-21:00) · Jälkiruoka: Juurikakku &amp; tuhkatisle · Primus 9 (Kronos) → 10 (Astra) → 11 (Logos)</div>
+        <ul class="bullet-list">
+          <li><strong>Keittiön ääriraja:</strong> Puuttuvan kerman korvaaminen voilla ja maidolla ilman vatkainta; 3. vesisekvenssi (tai villiintyneen Hiilisen kesytys). Kestot ja Sisut pohjassa (Rasituksen siirto käyttöön!).</li>
+          <li class="red-item"><strong>Primus 9 (Kronos) &amp; 10 (Astra) iskevät hahmoihin:</strong> Tasolla <strong>9</strong> treeniflashbackit ja serviisi sekoittuvat yhdeksi (Poissaoleva Isähahmo / vanhat perhehetket vuotavat keittiöön!). Tasolla <strong>10</strong> <strong>kaikki salaisuudet katoavat</strong>: Augusten salamurhaajamenneisyys, Riitasoinnun kapinarooli, Gabbron valheet, Milen luurasia ja äidin hylkäys paljastuvat. Tasolla <strong>11 (Logos)</strong> Primus voi sanella asioita todeksi.</li>
+          <li><strong>Loppuratkaisu (Sosiaalinen romahdus, ei taistelua):</strong> Pesän aseeton vieraanvaraisuuslaki pysyy. Pääpöydän kolme siipeä nöyryyttävät toisensa julkisesti peruuttamattomaan välirikkoon (<strong>Särö 6/6</strong>) Letan striimatessa. Kliimaksi = viimeinen täydellinen lautanen, perheiden kohtaaminen ja hiljainen alasajo.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- SIVU 2: PRIMUS 5->12 PORTAIKKO, HIILINEN/GREMLINS JA SALIN NPC:T -->
+  <div class="page page-break">
+    <div class="header-row">
+      <div class="main-title">Jakso 13: Primus-portaikko, Hiilinen &amp; Salin kaarti</div>
+      <div class="header-sub">Vain PJ:lle · Älä nimeä Primuksen kaikuja pelaajille · Sivu 2 / 3</div>
+    </div>
+
+    <!-- Primus 5->12 + Forma -->
+    <div class="blue-box red-box">
+      <div class="box-title">Primuksen uhkakello (nyt 5/12) &amp; Forma (taso 6, jää Primuksen varjoon)</div>
+      <p class="small-muted">
+        <strong>Muista:</strong> Ulkopuolinen <em>Sisäinen ääni</em> on poikki. Älä kerro pelaajille, että Primus kierrättää kaikkien pyhimysten kyvyt, vaan kuvaile vain ilmiöt. Käytä Primusta tukemaan hahmojen ja läheisten draamaa.
+      </p>
+      <table class="ladder-table">
+        <thead>
+          <tr>
+            <th style="width: 11mm;">Taso</th>
+            <th style="width: 24mm;">Pyhimys</th>
+            <th>Vaikutus Sessiossa 2 (mitä pöydässä tapahtuu)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="badge-num">5</span></td>
+            <td><strong>Kustodi</strong> <em>(nyt)</em></td>
+            <td>Ravintola, keittiö, sali ja kellari ovat jo suoristuneet yhdeksi mutkattomaksi putkeksi/käytäväksi.</td>
+          </tr>
+          <tr>
+            <td><span class="badge-num">6</span></td>
+            <td><strong>Orator</strong></td>
+            <td>Rajoittaa ja ohjaa, millaisia keskusteluja salissa voi käydä (kohteliaat muotit, pakotetut keskusteluraiteet).</td>
+          </tr>
+          <tr class="hot">
+            <td><span class="badge-num">7</span></td>
+            <td><strong>Lamenta</strong></td>
+            <td><strong>Neuvottelut (ei keittiö!):</strong> Primus kaappaa pääpöydän narratiivin <strong>narsistisesti itseensä</strong>: kaikki tragediat ja moitteet kääntyvät häneen.</td>
+          </tr>
+          <tr>
+            <td><span class="badge-num">8</span></td>
+            <td><strong>Aksios</strong></td>
+            <td>Primukseen ja neuvotteluihin liittyvät todennäköisyydet menevät binäärisiksi (<strong>0 % tai 100 %</strong>).</td>
+          </tr>
+          <tr class="hot">
+            <td><span class="badge-num">9</span></td>
+            <td><strong>Kronos</strong></td>
+            <td><strong>Iskee pelaajahahmoihin:</strong> Flashbackit ja nykyhetken serviisi sekoittuvat yhdeksi (Isähahmo / vanhat muistot vuotavat saliin ja keittiöön).</td>
+          </tr>
+          <tr class="hot">
+            <td><span class="badge-num">10</span></td>
+            <td><strong>Astra</strong></td>
+            <td><strong>Kaikki salaisuudet katoavat</strong> (myös flashbackeista): Augusten salamurhat, Riitasoinnun juoni, Milen luurasia ja äidin hylkäys, Gabbron valheet.</td>
+          </tr>
+          <tr>
+            <td><span class="badge-num">11</span></td>
+            <td><strong>Logos</strong></td>
+            <td>Primus voi sanella asioita suoraan todeksi salissa tai keittiössä.</td>
+          </tr>
+          <tr>
+            <td><span class="badge-num">12</span></td>
+            <td><strong>Primus</strong></td>
+            <td>Katsotaan pöydässä, mitä tapahtuu, jos kello yltää loppuun asti.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Salin vieraat: Pääpöytä & Kunniavieraat -->
+    <div class="two-col">
+      <div class="blue-box">
+        <div class="box-title">Pääpöytä (3 siipeä + Riitasointu)</div>
+        <ul class="bullet-list">
+          <li><strong>Keltahiuksinen Lurjus (Muotinvalajat):</strong> Vaaleankeltaiset hiukset, hillitty hymy. Haluaa jäädyttää Pesän ja vaientaa Verson. Kipupiste: Kultakruunu &amp; polttolista.</li>
+          <li><strong>Emäntä Käärmeenpesä (Heimolaiset):</strong> Tunnistaa Tuhkajuuren tuoksusta. Vaatii ruokamonopolia &amp; pakolaiskieltoa. <strong>Kytkös:</strong> Isähahmon velkoja, joka tunnistaa Augusten!</li>
+          <li><strong>Selkäänpuukottaja (Erottajat):</strong> Vainoharhainen Pöydän verilöylyn jäljiltä. Vaatii aseistautumista ja tekniikkaa. Räjähtää heikkousvihjeistä.</li>
+          <li><strong>Sovittelija Riitasointu (Kapina):</strong> Ei poistu pöydästä. Antaa keittiölle <em>Sisäisessä äänessä</em> viestejä: <em>"20 min vielä, Käärmeenpesä on murtumassa!"</em></li>
+        </ul>
+      </div>
+
+      <div class="blue-box red-box">
+        <div class="box-title">Kunniavieraiden pöytä (Fishes-draama &amp; petrinimet)</div>
+        <ul class="bullet-list">
+          <li class="red-item"><strong>Raakel / "Nalkuttava marttyyri" + setä:</strong> Katkera ex-teeputiikin omistaja Versolta. Tuo sedän deittinä ilman kutsua (+1 ruoka &amp; tuoli!). Arvostelee Gabbroa ja haluaa tulla keittiöön "näyttämään mallia".</li>
+          <li class="red-item"><strong>Milen äiti / "Sinivihreä puuma":</strong> Parikymppiseltä näyttävä, hienosti pukeutunut. Ei tiennyt luostarista; loukkaantuu ruumiinavauspuheista ja yrittää pakottaa Milen ottamaan uuden kehon.</li>
+          <li class="red-item"><strong>Leta / "Intohimon roihu":</strong> Jo salissa! Ekklesia/Pyhän Tragedian lapset -vaikuttaja. <strong>Yrittää avoimesti iskeä Gabbroa</strong> Augusten edessä, ihmettelee isän kadonnutta tatuointia ja striimaa koko romahduksen.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Hiilinen + Gremlins 1n8 -->
+    <div class="two-col" style="flex: 1;">
+      <div class="blue-box red-box">
+        <div class="box-title">Hiilinen (Hinta vesisekvenssin mokasta!)</div>
+        <ul class="bullet-list">
+          <li class="red-item"><strong>Laukaisija:</strong> Jos 1., 2. tai 3. vesisekvenssi epäonnistuu, jää väliin (Augusten "simputus"!) tai oikaistaan jäällä/väärällä kaadolla. <em>Jos onnistuvat täydellisesti, Hiilinen pysyy arinan alla.</em></li>
+          <li><strong>Olemus (Rare Exports -kliinisyys):</strong> Kissan kokoinen, noesta musta, valuraudankova, hehkuvasilmäinen, sihahtava ja kipinöitä sylkevä vanha olento arinan alla.</li>
+          <li><strong>Seuraus:</strong> Tuhkajuuri hylkii kypsennystä ja muuttuu kitkeräksi; tuhkaluukku pamahtaa auki; savu ja kipinät uhkaavat keittiötä (ja salia!).</li>
+          <li><strong>Ratkaisu:</strong> Suoritettava korjaava vesisekvenssi paineessa TAI kesytettävä Gabbron puheella / Milen laululla + Kestoilla ja ohjattava takaisin arinalle pimeään.</li>
+        </ul>
+      </div>
+
+      <div class="blue-box">
+        <div class="box-title">Gremlins-ketjureaktio (1n8 · Hoitamaton vika → 2 uutta)</div>
+        <ul class="bullet-list">
+          <li><strong>1 · Sulaketaulu:</strong> Uunipuhallin + tiskikone + salilämmitys pamahtaa; savu työntyy saliin.</li>
+          <li><strong>2 · Rasvakaivo:</strong> Liukas haiseva vesi nousee lattialle kuumien patojen tielle.</li>
+          <li><strong>3 · Tuhkajuuri kovettuu:</strong> Osa erästä jää kitkeräksi, joten uusi erä on pestävä ja kypsennettävä alusta.</li>
+          <li><strong>4 · Tuhkapilvi:</strong> Uuniluukku lyö kuuman tuhkapilven ja palovammariskin linjastoon.</li>
+          <li><strong>5 · Tiskikone (rele):</strong> Rele kuolee kokonaan: seuraavan kattauksen lautaset on pestävä käsin.</li>
+          <li><strong>6 · Väärä pullo/lasi:</strong> Väärän suvun merkki tai halpa korvike päätyy pääpöytään.</li>
+          <li><strong>7 · Läheinen murtuu:</strong> Raakel, setä, Milen äiti tai Leta työntyy heiluriovelle juuri nyt.</li>
+          <li><strong>8 · Kastike leikkaa:</strong> Kaasulinja vinkuu, kastike palaa pohjaan 3 min ennen ulostuloa.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- SIVU 3: SERVIISIN AKSELIT & VÄLIKOHTAUS -->
+  <div class="page">
+    <div class="header-row">
+      <div class="main-title">Jakso 13: Serviisin akselit &amp; Välikohtaus</div>
+      <div class="header-sub">Kaikki akselit OK 13 · 15 / 16 / 18 osumaa · Sivu 3 / 3</div>
+    </div>
+
+    <div class="clock-bar" style="justify-content: space-between; font-size: 7.1pt;">
+      <span><strong>Noppakoura:</strong> 3 × 5n20 = 15 noppaa yhteensä</span>
+      <span><strong>Kynnys:</strong> Kaikki akselit OK 13 (Kestolla/Sisulla 26+ = 2 osumaa)</span>
+      <span><strong>Ruoka-akselit:</strong> Abstrakteja, vapaa työnjako</span>
+    </div>
+
+    <!-- KATTAUS I & KATTAUS II -->
+    <div class="two-col">
+      <div class="blue-box">
+        <div class="box-title">Kattaus I: Alkuruoka <span class="sum-pill">15 osumaa · 8 akselia</span></div>
+        <table class="axis-table">
+          <thead>
+            <tr>
+              <th>Akseli &amp; fokus</th>
+              <th class="hit-cell">Osumat</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="axis-ritual">
+              <td><span class="axis-name">1. Vesisekvenssi</span><span class="axis-desc">17:15 aloitettu loppuun &amp; kujalle. Vaje: Hiilinen herää!</span></td>
+              <td class="hit-cell"><span class="hit-box"></span><span class="hit-count">1</span></td>
+            </tr>
+            <tr>
+              <td><span class="axis-name">Raakel ja +1</span><span class="axis-desc">Setä + ylimääräinen annos, Raakel pois keittiöstä.</span></td>
+              <td class="hit-cell"><span class="hit-box"></span><span class="hit-box"></span><span class="hit-count">2</span></td>
+            </tr>
+            <tr>
+              <td><span class="axis-name">Tiskikone</span><span class="axis-desc">30 s rele, sähkökuorma ja puhtaat liemikulhot.</span></td>
+              <td class="hit-cell"><span class="hit-box"></span><span class="hit-box"></span><span class="hit-count">2</span></td>
+            </tr>
+            <tr>
+              <td><span class="axis-name">Seurueiden hyvinvointi salin etuosassa</span><span class="axis-desc">Pääpöytä, siiderikaadot, Käärmeenpesän tuijotus.</span></td>
+              <td class="hit-cell"><span class="hit-box"></span><span class="hit-box"></span><span class="hit-count">2</span></td>
+            </tr>
+            <tr class="axis-food">
+              <td><span class="axis-name">Ruokien saaminen paikalleen ajallaan</span><span class="axis-desc">Kulhot, leivät ja juomat kuumina yhtä aikaa.</span></td>
+              <td class="hit-cell"><span class="hit-box"></span><span class="hit-box"></span><span class="hit-count">2</span></td>
+            </tr>
+            <tr class="axis-food">
+              <td><span class="axis-name">Liemen kirkkaus</span><span class="axis-desc">Kuilusuolaliemi peilikirkkaana ilman sakkaa/rasvaa.</span></td>
+              <td class="hit-cell"><span class="hit-box"></span><span class="hit-box"></span><span class="hit-count">2</span></td>
+            </tr>
+            <tr class="axis-food">
+              <td><span class="axis-name">Makujen harmonia</span><span class="axis-desc">Tuhkajuuri, suolatasapaino, hapanleipä ja savuvoi.</span></td>
+              <td class="hit-cell"><span class="hit-box"></span><span class="hit-box"></span><span class="hit-count">2</span></td>
+            </tr>
+            <tr class="axis-food">
+              <td><span class="axis-name">Savun ja uunin yhteispeli</span><span class="axis-desc">Tiiliuunin arinapaisto leivälle ja tuhkajuurelle.</span></td>
+              <td class="hit-cell"><span class="hit-box"></span><span class="hit-box"></span><span class="hit-count">2</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="blue-box red-box">
+        <div class="box-title">Kattaus II: Pääruoka <span class="sum-pill">16 osumaa · 9 akselia</span></div>
+        <table class="axis-table">
+          <thead>
+            <tr>
+              <th>Akseli &amp; fokus</th>
+              <th class="hit-cell">Osumat</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="axis-ritual">
+              <td><span class="axis-name">2. Vesisekvenssi</span><span class="axis-desc">Alusta loppuun ruuhkassa (tai Hiilinen). Vaje: Hiilinen!</span></td>
+              <td class="hit-cell"><span class="hit-box"></span><span class="hit-box"></span><span class="hit-count">2</span></td>
+            </tr>
+            <tr class="axis-ritual">
+              <td><span class="axis-name">Leta</span><span class="axis-desc">Iskee Gabbroa Augusten edessä ja kuvaa salia.</span></td>
+              <td class="hit-cell"><span class="hit-box"></span><span class="hit-count">1</span></td>
+            </tr>
+            <tr class="axis-ritual">
+              <td><span class="axis-name">Raakel ja +1</span><span class="axis-desc">Äänekäs riita sedän kanssa, Raakel tunkee keittiöön.</span></td>
+              <td class="hit-cell"><span class="hit-box"></span><span class="hit-count">1</span></td>
+            </tr>
+            <tr>
+              <td><span class="axis-name">Pääpöytä</span><span class="axis-desc">Punaviinit, palvelu, Primus 7 (Lamenta) hallinnassa.</span></td>
+              <td class="hit-cell"><span class="hit-box"></span><span class="hit-box"></span><span class="hit-count">2</span></td>
+            </tr>
+            <tr>
+              <td><span class="axis-name">Sulake</span><span class="axis-desc">Puhallin + tiskikone + lämmitys; varasulakkeet eteisessä.</span></td>
+              <td class="hit-cell"><span class="hit-box"></span><span class="hit-count">1</span></td>
+            </tr>
+            <tr class="axis-food">
+              <td><span class="axis-name">Kuuma linjasto ja ajantasaisuus</span><span class="axis-desc">Raskaat valurautapadat ja lautaset yhtä aikaa pöytiin.</span></td>
+              <td class="hit-cell"><span class="hit-box"></span><span class="hit-box"></span><span class="hit-count">2</span></td>
+            </tr>
+            <tr class="axis-food">
+              <td><span class="axis-name">Padan ja kastikkeen syvyys</span><span class="axis-desc">Ylikypsän lihan mureus, liemen reduktio ja kiilto.</span></td>
+              <td class="hit-cell"><span class="hit-box"></span><span class="hit-box"></span><span class="hit-box"></span><span class="hit-count">3</span></td>
+            </tr>
+            <tr class="axis-food">
+              <td><span class="axis-name">Paahdon ja glaseerauksen kirkkaus</span><span class="axis-desc">Tuhkajuuren ja juuresten pinta, kitkeryys pois.</span></td>
+              <td class="hit-cell"><span class="hit-box"></span><span class="hit-box"></span><span class="hit-count">2</span></td>
+            </tr>
+            <tr class="axis-food">
+              <td><span class="axis-name">Rasvan ja mausteiden tasapaino</span><span class="axis-desc">Pajan yrttiöljyn raikkaus raskaalle juhlapadalle.</span></td>
+              <td class="hit-cell"><span class="hit-box"></span><span class="hit-box"></span><span class="hit-count">2</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- VÄLIKOHTAUS II -> III -->
+    <div class="blue-box" style="border-style: dashed; background: #f8fbff;">
+      <div class="box-title">Välikohtaus (II → III): Heilurioven toisella puolella <span class="sum-pill">1 Kesto / asetettu noppa · OK 13</span></div>
+      <div class="interlude-grid">
+        <div class="interlude-card">
+          <div class="interlude-card-head">Leta · "Intohimon roihu"</div>
+          <div class="interlude-axis-row">
+            <span><strong>Pettymys isäänsä:</strong> Kadonneen isän &amp; tyhjän tatuoinnin käsittely</span>
+            <span class="hit-box"></span>
+          </div>
+          <div class="interlude-axis-row">
+            <span><strong>Ihastus:</strong> Avoin flirtti Gabbron suuntaan (purku tai syvennys)</span>
+            <span class="hit-box"></span>
+          </div>
+        </div>
+
+        <div class="interlude-card">
+          <div class="interlude-card-head">Raakel · "Nalkuttava marttyyri"</div>
+          <div class="interlude-axis-row">
+            <span><strong>Nähdä hyvä poikansa tekemisissä:</strong> Katkeruuden murtaminen ja Gabbron arvon näkeminen</span>
+            <span class="hit-box"></span>
+          </div>
+        </div>
+
+        <div class="interlude-card">
+          <div class="interlude-card-head">Milen äiti · "Sinivihreä puuma"</div>
+          <div class="interlude-axis-row">
+            <span><strong>Mahdollisuus keskustella:</strong> Välittää viestin, että joutuu lähtemään heti tapahtuman loputtua</span>
+            <span class="hit-box"></span>
+          </div>
+          <div class="interlude-axis-row">
+            <span><strong>Saada tietoa Milen nuoruudesta:</strong> Aika ennen luostaria &amp; äidin nuoruuden tausta</span>
+            <span class="hit-box"></span>
+          </div>
+        </div>
+
+        <div class="interlude-card">
+          <div class="interlude-card-head">Vapaa tiedonkeruu (Sali)</div>
+          <div class="interlude-axis-row">
+            <span><strong>Salin havainnot:</strong> Pääpöytä, Riitasointu, Käärmeenpesän velkakirja tai Rouva Primuksen oireet</span>
+            <span class="hit-box"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- KATTAUS III -->
+    <div class="blue-box red-box" style="flex: 1;">
+      <div class="box-title">Kattaus III: Jälkiruoka ja maljat <span class="sum-pill">18 osumaa · 8 akselia</span></div>
+      <div class="two-col" style="flex: 1; align-items: start;">
+        <table class="axis-table">
+          <thead>
+            <tr>
+              <th>Sali &amp; Rituaali (6 osumaa)</th>
+              <th class="hit-cell">Osumat</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="axis-ritual">
+              <td><span class="axis-name">3. Vesisekvenssi</span><span class="axis-desc">Viimeinen rituaali (tai villiintyneen Hiilisen lopullinen kesytys).</span></td>
+              <td class="hit-cell"><span class="hit-box"></span><span class="hit-box"></span><span class="hit-count">2</span></td>
+            </tr>
+            <tr class="axis-ritual">
+              <td><span class="axis-name">Pääpöydän hyvinvointi</span><span class="axis-desc">Sovintomaljat, tisle &amp; pöydän pito kasassa Primus 9-10:n vyöryessä Säröön 6/6.</span></td>
+              <td class="hit-cell"><span class="hit-box"></span><span class="hit-box"></span><span class="hit-box"></span><span class="hit-count">3</span></td>
+            </tr>
+            <tr class="axis-ritual">
+              <td><span class="axis-name">Letan striimi</span><span class="axis-desc">Mitä paljastuneista salaisuuksista (Astra 10) ja romahduksesta vuotaa verkkoon.</span></td>
+              <td class="hit-cell"><span class="hit-box"></span><span class="hit-count">1</span></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <table class="axis-table">
+          <thead>
+            <tr>
+              <th>Jälkiruoan 5 ruoka-akselia (12 osumaa)</th>
+              <th class="hit-cell">Osumat</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="axis-food">
+              <td><span class="axis-name">Ajantasaisuus</span><span class="axis-desc">Kakut, vaahdot ja maljat pöytiin sekunnilleen myrskyn silmässä.</span></td>
+              <td class="hit-cell"><span class="hit-box"></span><span class="hit-box"></span><span class="hit-count">2</span></td>
+            </tr>
+            <tr class="axis-food">
+              <td><span class="axis-name">Makeuden ja paahdon tasapaino</span><span class="axis-desc">Karamellisoitu sokerikuori ja juurikakku polttamatta.</span></td>
+              <td class="hit-cell"><span class="hit-box"></span><span class="hit-box"></span><span class="hit-box"></span><span class="hit-count">3</span></td>
+            </tr>
+            <tr class="axis-food">
+              <td><span class="axis-name">Rakenne ja ilmavuus</span><span class="axis-desc">Korvikekerman (voi + maito ilman vatkainta) vaahto leikkaamatta.</span></td>
+              <td class="hit-cell"><span class="hit-box"></span><span class="hit-box"></span><span class="hit-box"></span><span class="hit-count">3</span></td>
+            </tr>
+            <tr class="axis-food">
+              <td><span class="axis-name">Mausteiden ja tisleen syvyys</span><span class="axis-desc">Maustekakun, tammitynnyrin tuhkatisleen ja juoman liitto.</span></td>
+              <td class="hit-cell"><span class="hit-box"></span><span class="hit-box"></span><span class="hit-count">2</span></td>
+            </tr>
+            <tr class="axis-food">
+              <td><span class="axis-name">Lämpö ja viimeistely</span><span class="axis-desc">Lämmin kakku, viileä vaahto ja viimeisen lautasen kirkkaus.</span></td>
+              <td class="hit-cell"><span class="hit-box"></span><span class="hit-box"></span><span class="hit-count">2</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

@@ -118,7 +118,7 @@ Ryhmä on havainnut Jackslav'n ("Syy") kadonneen tiedonhankintamatkalla. Tiedust
 Tarkoitus on pysäyttää saattue huoltoaukiolla, jossa Kilven jatkuva taustamelu ja akustiikka maskaa potentiaalisen tulitaistelun äänet. Ryhmän on tarkoitus pudottaa raskas palkki vaunun reitille ja porautua lattian läpi, mutta vankkuri pysähtyy aiemmin ja Jackslav'n raahaa ulos lihaksikas kaveri. Vaikuttaa siltä, että Jackslav'ta tullaan syyttämään yhden Ratasvartion vartijan kuolemasta (jonka lihaskimppu itse ampuu) ja sen takia hänet teloitetaan tähän. Jonkinlainen sisäinen ongelma? Shael ("Seuraus") ryntää pelastamaan veljeään, Yumenico ("Katalysti") jää suojaan tulittamaan. Jackslaw saadaan pelastettua ja ryhmä pakenee huoltotunneleihin.
 
 ##### Turvapaikka
-Ryhmä vetäytyy unohdettuun varastoon vanhan sekatavarakaupan takahuoneessa. Tila on betonin ja Syyn maalaamien geometristen silmä-graffitien täyttämä, taustalla soi aggressiivinen techno-rap. Seuraus poistaa Syyn viallisen implantin Sisäinen ääni -implantin, jonka Ratasvartion vartijat ovat piesseet paskaksi Syyn ollessa vankina. Ryhmä kokee täällä yllättäen hämmentävän purppuran vääristymän näkökentässään, jonka jäljiltä huone heidän ympärillään näyttää hetken keraamiselta ja tyylikkältä, normaalin rähjäisen sijaan.
+Ryhmä vetäytyy unohdettuun varastoon vanhan sekatavarakaupan takahuoneessa. Tila on betonin ja Syyn maalaamien geometristen silmä-graffitien täyttämä, taustalla soi aggressiivinen techno-rap. Seuraus poistaa Syyn viallisen implantin Sisäinen ääni -implantin, jonka Ratasvartion vartijat ovat piesseet paskaksi Syyn ollessa vankina. Ryhmä kokee täällä yllättäen hämmentävän purppuran vääristymän näkökentässään, jonka jäljiltä huone heidän ympärillään näyttää hetken keraamiselta ja tyylikkältä, normaalin rähjäisen sijaan. 
 
 ##### Keikan suunnittelu
 Ryhmä on hakemassa ohjauslevyä - asemalla on niitä kaksi. Toinen Ratasvartiolla tutkittavana, toinen Pyhän tragedian lapsilla palvottavana. Helpommaksi todetaan KW:n alaiset tyypit, jotka voi olla raskaasti aseistettua, mutta eivät ota asioita henkilökohtaisesti. Strategiana on toteuttaa isku niin, että se voidaan lavastaa Pyhän Tragedian lasten suorittamaksi.
@@ -159,7 +159,7 @@ Laboratorion sisäänkäynnillä sijaitsee raskaasti suojattu checkpoint. Seurau
 ##### Sivukeikka
 Checkpointin murtamisen jälkeen ryhmän edetessä syvemmälle kohti ohjauslevyä, Katalyytti irtaantuu hetkeksi tutkiakseen läheisen sivuhuoneen. Se paljastuu jonkin paikallisen pikkubyrokraatin toimistoksi, joka on poikkeuksellisen siisti muuhun asemmankuntoon nähden. Toimistossa on siistiin pukuun pukeutunut sarvekas nainen, jonka Katalyytti lyö tajuttomaksi.
 
-Katalyytti anastaa administraattorin arvoesineet ja erityisen **shiny objectin** – moniulotteisen esineen, joka leijuu magneettikentässä ja muuttaa muotoaan eritahoisina. Lisäksi hän saa haltuunsa tärkeän turvakortin ennen kuin liittyy takaisin muiden seuraan.
+Katalyytti anastaa administraattorin arvoesineet ja erityisen **shiny objectin** – moniulotteisen esineen, joka leijuu magneettikentässä ja muuttaa muotoaan eritahoisina. Lisäksi hän saa haltuunsa tärkeän turvakortin ennen kuin liittyy takaisin muiden seuraan. 
 
 ##### Ohjauslevy ja pako
 Tavoitteena oleva ohjauslevy sijaitsee tiukkaan vartioidussa holvissa keskellä bunkkeria. Katalyytti käyttää kemikaalia holvin alla olevassa huoltotunnelissa, joka sulattaa katon ja pudottaa ohjauslevyn huoltotunneliin. Pako suoritetaan lennokkaasti biojätekuilun kautta, joka on täytetty kirkkaansinisellä puhdistusnesteellä. Sukelluksen aikana Syy joutuu pitämään venttiiliä auki muille ja saa itse vammoja puristuksesta, mutta ryhmä pääsee lopulta viemäriverkostoon. He puhdistautuvat kemiallisella pesuaineella ja vaihtavat siviilivaatteisiin välttääkseen tunnistamisen.
@@ -175,7 +175,7 @@ Pako asemalta tapahtuu Syyn ja Katalystin pienellä trollerilla, joka on käytä
 Aamunkoi-aluksen haltuunotto huipentuu ohjauslevyn asennukseen, joka vaatii Seuraukselta usean tunnin tarkkuustyötä ja kolvaamista. Kun virta viimein kytkeytyy päälle, alus herää eloon dramaattisesti. Ilmanvaihto puhaltaa ensin vuosia seisoneen pölyn ulos suhisten, minkä jälkeen kirkkaat valot syttyvät käytäville ja CGA-tason uskomattoman modernit nelivärinäytöt alkavat rullata dataa huoneissa komentosillalla. Hahmot juhlistavat onnistumistaan skumpalla aluksen konehuoneessa, vaikka alus osoittautuukin aavemaisen tyhjäksi miehistöalukseksi, josta kaikki henkilökohtainen on pyyhitty pois.
 
 ##### Pako nestemäiseen avaruuteen
-Hahmot kuluttavat aikaa saaden alusta kuntoon siinä määrin kuin pystyvät Syvässä avaruudess.a Jakso päättyy kriittiseen pakoon Kilven halki johtavan kanavan läpi. Hahmot ohjaavat Aamunkoin "neulansilmän" läpi aktivoiden häivejärjestelmiä ja Katalystin pyytämää sensoripimennystä aseman puolelta (hänelle ollaan montaa kautta velkaa). Aluksen suuri koko ja suojakilpien pettäminen aiheuttaa kuitenkin ongelmia ahtaassa väylässä, ja Aamunkoi raapii Kilven kanavan seinää rajusti matkan aikana. Alus kärsii merkittäviä vaurioita ja tärisee voimakkaasti, mutta selviää lopulta takaisin nestemäiseen avaruuteen.
+Hahmot kuluttavat aikaa saaden alusta kuntoon siinä määrin kuin pystyvät Syvässä avaruudess.a Jakso päättyy kriittiseen pakoon Kilven halki johtavan kanavan läpi. Hahmot ohjaavat Aamunkoin "neulansilmän" läpi aktivoiden häivejärjestelmiä ja Katalystin pyytämää sensoripimennystä aseman puolelta (hänelle ollaan montaa kautta velkaa). Aluksen suuri koko ja suojakilpien pettäminen aiheuttaa kuitenkin ongelmia ahtaassa väylässä, ja Aamunkoi raapii Kilven kanavan seinää rajusti matkan aikana. Alus kärsii merkittäviä vaurioita ja tärisee voimakkaasti, mutta selviää lopulta takaisin nestemäiseen avaruuteen. 
 
 HUD-näkymässä välkkyy edelleen purppurainen varoitus: "Vihamielinen alue, Arkkitehtuurin kontrollissa.".
 
@@ -241,7 +241,7 @@ Hahmojen työkalupakki koostuu hovietiketistä, taloudellisesta manipuloinnista,
 - **Mustan pörssin kauppias**: Sinulla on kontaktit väärennettyihin lupiin, laittomaan teknologiaan ja salattuihin skandaaleihin.
 
 #### Tarvikkeet
-- **Sisäinen ääni -kommunikaatioimplantti:** Mahdollistaa äänettömän keskustelun lyhyellä matkalla (n. 50 metriä, jos välissä ei ole esteitä; pari metriä, jos välissä on seiniä tai vastaavaa).
+- **Sisäinen ääni -kommunikaatioimplantti:** Mahdollistaa äänettömän keskustelun lyhyellä matkalla (n. 50 metriä, jos välissä ei ole esteitä; pari metriä, jos välissä on seiniä tai vastaavaa). 
 - **Laillista omaisuutta**
 - **Varallisuutta tehdä hankintoja**
 
@@ -342,7 +342,7 @@ Yune saa viestin tuntemattomalta kontaktilta ja suuntaa alatasojen neonvalojen v
 
 Samaan aikaan Holti panee toimeen oman massiivisen iskunsa. Automaatiokoodarin ja itiösumuvälittäjän ilmiömäisillä taidoillaan hän onnistuu ohittamaan Mudan (alatasojen) vesijärjestelmien turvatoimet. Holti pumppaa vesijohtoverkostoon valtavan annoksen räätälöimäänsä superhuumetta, mikä paitsi poistaa Sumun vaikutuksia, virittää Mudan työläiset tahtomattaan yliaktiivisiksi ja taisteluvalmiiksi.
 
-Jamir ei jää toimettomaksi pakosuunnitelman suhteen. Hän hyödyntää verkostojaan ja onnistuu varaamaan paikan Kaksiterän, ulkopuolisen diplomaatin, jahdilta, joka odottaa heitä Verson avaruussatamassa valmiina välittömään lähtöön. Samalla hän käyttää Kipinän avaamaa mediakanavaa ja onnistuu vuotamaan Mudan tietoisuuteen kammottavan totuuden polttolistan todellisesta tarkoituksesta. Hän todistaa laskelmillaan, että aiempi satojen ihmisten kuolemaan johtanut 7. sektorin karsinta oli vain prosessitesti. Tulevan polttolistan uhrit ja heidän tuhannet alaisensa tullaan todellisuudessa jauhamaan biomassaksi – lannoitteeksi Verson ehtyneeseen maaperään.
+Jamir ei jää toimettomaksi pakosuunnitelman suhteen. Hän hyödyntää verkostojaan ja onnistuu varaamaan paikan Kaksiterän, ulkopuolisen diplomaatin, jahdilta, joka odottaa heitä Verson avaruussatamassa valmiina välittömään lähtöön. Samalla hän käyttää Kipinän avaamaa mediakanavaa ja onnistuu vuotamaan Mudan tietoisuuteen kammottavan totuuden polttolistan todellisesta tarkoituksesta. Hän todistaa laskelmillaan, että aiempi satojen ihmisten kuolemaan johtanut 7. sektorin karsinta oli vain prosessitesti. Tulevan polttolistan uhrit ja heidän tuhannet alaisensa tullaan todellisuudessa jauhamaan biomassaksi – lannoitteeksi Verson ehtyneeseen maaperään. 
 
 ##### Juhlapäivän aamu: Myrskyn merkit
 On juhlapäivän aamu. Kolmikko valmistautuu Holtin asunnolla, pukeutuu prameimpiin luksusvaatteisiinsa ja ottaa annokset Holtin stimulantteja pysyäkseen immuuneina sumulle. Rähjäiset pakovaatteet on toimitettu valmiiksi sopivaan piiloon lähelle juhlia
@@ -381,7 +381,7 @@ Lähetys on kipinä ruutitynnyriin. Alhaalla Mudassa stimulanttien ja raivon val
 
 Kaaoksen puhjetessa Kipinä katsoo Yunea, hymyilee oudosti ja kuiskaa: "Haluan rakentaa jotain." Aseensa menettänyt Pyhän Tragedian fanaatikko räjäyttää kehoonsa kirurgisesti piilotetut kyberneettiset pommit.
 
-Valtava tulipallo nielee juhlasalin. Ikkunat räjähtävät, sprinklerit huutavat, ja kymmenet eliitin jäsenet repeytyvät kappaleiksi veren roiskuessa. Holti ja Yune ehtivät vain vaivoin heittäytyä raskaiden rakenteiden taakse.
+Valtava tulipallo nielee juhlasalin. Ikkunat räjähtävät, sprinklerit huutavat, ja kymmenet eliitin jäsenet repeytyvät kappaleiksi veren roiskuessa. Holti ja Yune ehtivät vain vaivoin heittäytyä raskaiden rakenteiden taakse. 
 
 ##### Pako ja Tyrannin Miekka
 Savun, veren ja kuoleman keskellä näkyy funikulaarin saapuminen. Aksioksen panssaroitu muoto astuu huoneen raunioihin. Kaksikkoei jää odottamaan. He juoksevat palavan salin läpi kohti Jamirin heille avaamaa hissin ovea ja aloittavat laskeutumisen Aksioksen telottaen paikalle jääneitä.
@@ -538,10 +538,10 @@ Pelaajat eivät ole vielä kirjoittaneet kertauksia.
 #### Pelinjohtajan kertaus
 
 ##### Aikavääristymä
-Operaation ratkaisevien hetkien kynnyksellä ryhmän kokema aikajana alkaa hämärtyä, ja pelkkä menneisyyden muistelu tuntuu muuttuvan menneiden hetkien konkreettiseksi uudelleenelämiseksi. Joukkue huomaa istuvansa jälleen viikon takaisessa rähjäisessä saaristokapakassa lukitsemassa oluiden äärellä suunnitelmaansa: ensisijaisena tavoitteena on ajaa kohdeaseman energiaverkko alas hakkeroimalla, äärimmäisenä varasuunnitelmanaan reaktorin jäähdytyskanavien panostaminen. Ryhmä palaa mielessään vuodentakaiseen keikkaan, jossa he jäivät kolmistaan sortuvaan luolaan pelastamaan toisiaan muiden palkkasotureiden hylätessä heidät. Nämä todellisuudeksi muuttuvat takaumat paljastavat kuitenkin jotain hyytävää: jopa menneisyydessä, sortuvan luolan halkeaman takana, häilyy heitä jo silloin tarkkaillut purppurakaapuinen rataskasvoinen hahmo.
+Operaation ratkaisevien hetkien kynnyksellä ryhmän kokema aikajana alkaa hämärtyä, ja pelkkä menneisyyden muistelu tuntuu muuttuvan menneiden hetkien konkreettiseksi uudelleenelämiseksi. Joukkue huomaa istuvansa jälleen viikon takaisessa rähjäisessä saaristokapakassa lukitsemassa oluiden äärellä suunnitelmaansa: ensisijaisena tavoitteena on ajaa kohdeaseman energiaverkko alas hakkeroimalla, äärimmäisenä varasuunnitelmanaan reaktorin jäähdytyskanavien panostaminen. Ryhmä palaa mielessään vuodentakaiseen keikkaan, jossa he jäivät kolmistaan sortuvaan luolaan pelastamaan toisiaan muiden palkkasotureiden hylätessä heidät. Nämä todellisuudeksi muuttuvat takaumat paljastavat kuitenkin jotain hyytävää: jopa menneisyydessä, sortuvan luolan halkeaman takana, häilyy heitä jo silloin tarkkaillut purppurakaapuinen rataskasvoinen hahmo. 
 
 ##### Väijytys lossilla
-Ryhmä etenee nykyhetkessä kohti pääkohdetta pitkin Sykkeen sähköistä tyhjyyttä automatisoidun rahtilossin kyydissä. Puolivälin tarkastuspisteellä alukseen nousee KW-konsortion vartija, joka huomaa yhden ryhmän repuista. Ryhmä toimii saumattomalla ammattitaidolla: Arin hakkeroi vartioaseman viestintäjärjestelmän luuppaamaan ”kaikki ok” -kuittausta, samalla kun Cen yllättää vartijan selustasta ja eliminoi tämän äänettömästi veitsellä. Ruumis dumpataan nestemäiseen tyhjyyteen. Viestin hakkerointia suoritettaessa Arin imaistaan jälleen käsinkosketeltavaan takaumaan kauas menneisyyden katujen epätoivoon, hetkeen jolloin hän löysi tarkoituksensa täydellisellä ajoituksella leijailleesta lentolehtisestä – ja missä sama mekaaninen hahmo odottaa jo hiljaisena tarkkailijana.
+Ryhmä etenee nykyhetkessä kohti pääkohdetta pitkin Sykkeen sähköistä tyhjyyttä automatisoidun rahtilossin kyydissä. Puolivälin tarkastuspisteellä alukseen nousee KW-konsortion vartija, joka huomaa yhden ryhmän repuista. Ryhmä toimii saumattomalla ammattitaidolla: Arin hakkeroi vartioaseman viestintäjärjestelmän luuppaamaan ”kaikki ok” -kuittausta, samalla kun Cen yllättää vartijan selustasta ja eliminoi tämän äänettömästi veitsellä. Ruumis dumpataan nestemäiseen tyhjyyteen. Viestin hakkerointia suoritettaessa Arin imaistaan jälleen käsinkosketeltavaan takaumaan kauas menneisyyden katujen epätoivoon, hetkeen jolloin hän löysi tarkoituksensa täydellisellä ajoituksella leijailleesta lentolehtisestä – ja missä sama mekaaninen hahmo odottaa jo hiljaisena tarkkailijana. 
 
 ##### Törmäyskurssi
 Lähestyessään varsinaista pääasemaa, massiivista betonista "Kolossia", ryhmä huomaa sataman olevan raskaasti vartioitu. Välttääkseen avoimen tulitaistelun paljastumisen, lossikuskina toiminut pomo Frierem tekee kylmän taktisen päätöksen ja ohjaa aluksen täydellä vauhdilla päin sataman rakenteita. Raju ”ramming speed” -törmäys repii aluksen kappaleiksi ja murjoo ryhmän jäsenet todella rujoon kuntoon, mutta iskun aiheuttama valtava kaaos ja pöly vetävät kaikkien vartijoiden huomion puoleensa. Tämän harhautuksen turvin kolmikko livahtaa huomaamatta sisään laitokseen.
@@ -868,7 +868,7 @@ TBD
 
 Kun Ekklesian radikaali somevaikuttaja Arin lavastetaan Logiikan inkvisition ylisihteerin murhaan ja häntä syytetään fysiikan lakeja rikkovasta "ontologisesta terrorismista", Kynnyksen valtapuolueet yrittävät käyttää oikeusmurhaa ennakkotapauksena. Niiden todellinen tavoite on herättää henkiin Suuren sodan aikainen Poikkeustiladirektiivi ja lakkauttaa asemien itsemääräämisoikeus. Arinia puolustamaan koottu tiimi – Laki-aseman byrokratian tunteva paralegal Sahye, Versolta kotoisin oleva verkostoituja Yune ja Sykkeeltä tuttu raskasasesotilas Cen – aloittaa epätoivoisen taistelun steriilillä ja kontrolloidulla Laki-asemalla paljastaakseen korruptoituneen järjestelmän valheet.
 
-Kulissien takaisessa vakoilussa ryhmä murentaa syyttäjän tapauksen pala palalta. He paljastavat muka "täydellisen" valvontaverkoston pätkivän säännöllisten sähkönsäästökatkosten vuoksi, löytävät uhrin jättämän salaisen whistleblower-kasetin huoltotunneleista ja todistavat syyttäjän tähtitodistajan kyberneettisten silmien olevan jatkuvasti glitchaavia demo-malleja. Sabotoidakseen syyttäjän valmistautumista Sahye siirrättää oikeudenkäynnin virallisista saleista Heimolaisten kansantuomioistuimeen. Samaan aikaan Arin kääntää mediatilan edukseen live-striimillä, joka saa aseman työläiset pukeutumaan solidaarisuutta osoittaviin punaisiin huiveihin.
+Kulissien takaisessa vakoilussa ryhmä murentaa syyttäjän tapauksen pala palalta. He paljastavat muka "täydellisen" valvontaverkoston pätkivän säännöllisten sähkönsäästökatkosten vuoksi, löytävät uhrin jättämän salaisen whistleblower-kasetin huoltotunneleista ja todistavat syyttäjän tähtitodistajan kyberneettisten silmien olevan jatkuvasti glitchaavia demo-malleja. Sabotoidakseen syyttäjän valmistautumista Sahye siirrättää oikeudenkäynnin virallisista saleista Heimolaisten kansantuomioistuimeen. Samaan aikaan Arin kääntää mediatilan edukseen live-striimillä, joka saa aseman työläiset pukeutumaan solidaarisuutta osoittaviin punaisiin huiveihin. 
 
 Oikeudenkäynti huipentuu ulkosalla käytyyn kiivaaseen sanalliseen taisteluun, jossa Arin ja Sahye repivät kyborgisyyttäjä tohtori Sydänmiehen ontologisen narratiivin riekaleiksi. Tuomarineuvosto julistaa Arinin syyttömäksi kaikkiin syytekohtiin. Poikkeustiladirektiivi kaatuu, punahuivinen kansa juhlii ja uusi lakifirma pelastaa Kynnyksen täydeltä vallankaappaukselta. Staattisuuden pyhimys Quies toteaa "Hyvä" ja poistuu paikalta.
 
@@ -981,7 +981,7 @@ Hahmot ovat itsenäisesti toimiva pelastusryhmä, jotka ovat hakemassa turhiksi 
 * *Torin varustelija*: Sinulla on kontakteja mustaan pörssiin ja kyky improvisoida ratkaisuja kasaan teipatusta, vanhasta ja laittomasta teknologiasta.
 * *Räjähde-ekspertti*: Hallitset pneumaattiset räjähteet ja osaat avata reittejä kivimassoihin sortumavaarallisessa ympäristössä.
 let tottunut liikkumaan Louhoksen ahtaissa sivukäytävissä.
-* *Köysiteknikko:* Valjaat, vinssit ja kiipeilyhaat ovat sinulle toinen luonto.
+* *Köysiteknikko:* Valjaat, vinssit ja kiipeilyhaat ovat sinulle toinen luonto. 
 * *Muinaisesinekauppias:* Louhoksen aarteet ovat sinulle tuttuja.
 * *Raataja:* Olet joutunut tekemään raskasta fyysistä työtä ja tehnyt hommia vastaavien kaivosporukoiden kanssa.
 
@@ -1042,8 +1042,8 @@ Ryhmä valmistautuu tehtäväänsä sukkulassa ja joutuu punnitsemaan tarkkaan, 
 
 Heti ilmalukon avauduttua ja ryhmän astuessa Louhokselle, jokaisen näkökenttään iskee sumentava migreeniaalto ja purppurainen varoitus:
 
-*"Vaara*
-*11 / Kriittinen*
+*"Vaara*  
+*11 / Kriittinen*  
 *Logos"*
 
 Sahye jakaa välittömästi muille sen, mitä tietää omien kokemustensa (pyhimys Quies) sekä Arinilta ja Ceniltä (pyhimys Kronos) aiemmin kuulemansa perusteella: paikalla on tai tänne on saapumassa Arkkitehtuurin pyhimys, ja se ei tiedä hyvää.
@@ -1052,7 +1052,7 @@ Sahye jakaa välittömästi muille sen, mitä tietää omien kokemustensa (pyhim
 
 Louhoksen ylimmät kerrokset todistavat parin viikon takaisesta paniikinomasesta hätäevakuoinnista. Tasolla 1 he kohtaavat huoneen kynnykseen jumiutuneen, virheellisesti toimivan huoltodroidin. Kaivoksen lokitiedostot paljastavat, että varsinainen sortuma on tapahtunut vasta tason 47 alapuolella. Ylätasolla (Taso 1) Rosh tekee huolestuttavan havainnon: helmiäiskallio tuntuu siltä, että jotain liikkuu seinän takana tai sisällä.
 
-Irian huomaa poikkeaman: hätäväestönsuoja on aktivoitu ja sinetöity sisäpuolelta. Kommunikaatioyrityksiin vastaa outo ääni joka tuntuu kaikuvan tilassa eikä tulevan väestösuojasta. Se sanoo vain "Kukaan ei vastaa". Väestösuojan avaaminen paljastaa taskulampun valossa kuivuneita verijälkiä, niin punaista sekä louhoslaisille tyypillistä sinistä, jotka selkeästi raahautuvat kohti seiniä ja osuessaan seinään vaikuttavat jatkuvan helmiäisrakenteen sisään. Kukaan ei halua mennä tutkimaan jälkiä lähemmin, joten he hylkäävät suojan ovet ja jatkavat matkaa.
+Irian huomaa poikkeaman: hätäväestönsuoja on aktivoitu ja sinetöity sisäpuolelta. Kommunikaatioyrityksiin vastaa outo ääni joka tuntuu kaikuvan tilassa eikä tulevan väestösuojasta. Se sanoo vain "Kukaan ei vastaa". Väestösuojan avaaminen paljastaa taskulampun valossa kuivuneita verijälkiä, niin punaista sekä louhoslaisille tyypillistä sinistä, jotka selkeästi raahautuvat kohti seiniä ja osuessaan seinään vaikuttavat jatkuvan helmiäisrakenteen sisään. Kukaan ei halua mennä tutkimaan jälkiä lähemmin, joten he hylkäävät suojan ovet ja jatkavat matkaa. 
 
 ##### Laskeutuminen pimeyteen
 
@@ -1068,11 +1068,11 @@ Sahye ja Jackslav onnistuvat datatyökalun avulla (kriittisellä onnistumisella)
 
 ##### Ääni ilman lähdettä ja R72
 
-Kun ryhmä on saapunut tasolle ja tutkii seiniä kaikuu vastauksena tyhjästä matala miehen ääni. Se lausuu rauhallisesti, tosiasian todeten: *"Kivet ovat onneksi hiljaa."* Myöhemmin, kun Sahye yrittää etsiä tietoa datasta, joka koskisi Logosta, hän löytää mainintoja sodasta, jossa Logos on määritellyt taisteluiden lopputuloksia. Samalla ääni määrittelee itsensä ja kykynsä tyhjyydestä: *"Logos. Ääni ilman lähdettä. Määrittää asioita sanomalla niitä."*
+Kun ryhmä on saapunut tasolle ja tutkii seiniä kaikuu vastauksena tyhjästä matala miehen ääni. Se lausuu rauhallisesti, tosiasian todeten: *"Kivet ovat onneksi hiljaa."* Myöhemmin, kun Sahye yrittää etsiä tietoa datasta, joka koskisi Logosta, hän löytää mainintoja sodasta, jossa Logos on määritellyt taisteluiden lopputuloksia. Samalla ääni määrittelee itsensä ja kykynsä tyhjyydestä: *"Logos. Ääni ilman lähdettä. Määrittää asioita sanomalla niitä."* 
 
 Logoksen äänen kaikuessa, punaisten varoitusviivojen takaa, pimeydestä, kuuluu yhtäkkiä koiran ääntä, kun se reagoi pyhimyksen puheeseen. Rosh tunnistaa sen välittömästi: se on R72, hänen valtava lemmikkikoiransa, joka oli jäänyt loukkuun kaivokseen. Tabuista ja Irianin varoituksista piittaamatta Rosh ryntää epäröimättä punaisten viivojen yli pimeyteen huutaen, että hänen koiransa on täällä.
 
-Pimeästä käytävästä ryntää esiin massiivinen, irlanninsusikoiraa muistuttava R72, joka loikkaa suoraan isäntänsä päälle, kaataa tämän maahan ja alkaa iloisesti nuolla tämän kasvoja.
+Pimeästä käytävästä ryntää esiin massiivinen, irlanninsusikoiraa muistuttava R72, joka loikkaa suoraan isäntänsä päälle, kaataa tämän maahan ja alkaa iloisesti nuolla tämän kasvoja. 
 
 Matka alas jatkuu.
 
@@ -1110,13 +1110,13 @@ Tie eteenpäin on katkennut syvään kuiluun. Jackslav ei jää turhia odottelem
 
 Tasolta 48 ryhmä löytää lopulta 79 eloonjäänyttä työläistä. Heidän joukossaan on myös Jamir. Tunnelma on epätoivoinen ja räjähdysaltis, sillä Logoksen aiempi julistus siitä, että Jamirin syyllisyys näkyy ilmiselväti Irianin kasvoilta pitää kutinsa. Työläisille asia aukeaa pikkuhiljaa ja agitaattoreiden johdolla väkijoukko aikoo käydä "syyllisen" Jamirin kimppuun.
 
-Irian syöksyy epäröimättä ihmiskilveksi toverinsa suojaksi huutaen "Saatana tumppu!", ottaen vastaan useita väkijoukon iskuja muttei sentään pysyviä vammoja. Samaan aikaan muut tekevät kaikkensa rauhoittaaksen ryhmän puhumalla näihin järkeä ja uhkailemalla raivoikkaimpia ja onnistuvat hitaasti kääntämään tilanteen edukseen.
+Irian syöksyy epäröimättä ihmiskilveksi toverinsa suojaksi huutaen "Saatana tumppu!", ottaen vastaan useita väkijoukon iskuja muttei sentään pysyviä vammoja. Samaan aikaan muut tekevät kaikkensa rauhoittaaksen ryhmän puhumalla näihin järkeä ja uhkailemalla raivoikkaimpia ja onnistuvat hitaasti kääntämään tilanteen edukseen. 
 
 ##### **Tuomari**
 
 Sahyen etsimä Laki-aseman eksentrinen tuomari Turkoosi Oselotti, joka ilmestyy yleisön joukosta  pukeutuneena sinivihreään arkeologin asuun leopardihuivineen, auttaa tämän viimeistelemään joukkion rauhoittelun. Oselotti on etsinyt syvyyksistä omaan lakijuttuunsa liittyvää dataa, ja hänen auktoriteettinsa auttaa vaimentamaan lopullisesti väkijoukon lynkkausmielialan.
 
-Kun tilanne on rauhoittunut, Jackslav etsii työläisten joukosta Jamirin ohjeistuksella tiettyä, sarjanumerolla varustettua datavarantoa tasolta 55. Oselotti puolestaan ojentaa Sahyelle löytämänsä datakiteen. Sahye ehdottaa Oselotille ryhmäkanteen nostamista KW-konsortiota vastaan kaivoksen turvallisuuslaiminlyöntien vuoksi. Oselotti innostuu, mutta varoittaa, että Sahyen ja Jackslavin on poistuttava heti, jotteivat he päädy viranomaisten pelastusmanifestiin, mikä romuttaisi koko kanteen uskottavuuden.
+Kun tilanne on rauhoittunut, Jackslav etsii työläisten joukosta Jamirin ohjeistuksella tiettyä, sarjanumerolla varustettua datavarantoa tasolta 55. Oselotti puolestaan ojentaa Sahyelle löytämänsä datakiteen. Sahye ehdottaa Oselotille ryhmäkanteen nostamista KW-konsortiota vastaan kaivoksen turvallisuuslaiminlyöntien vuoksi. Oselotti innostuu, mutta varoittaa, että Sahyen ja Jackslavin on poistuttava heti, jotteivat he päädy viranomaisten pelastusmanifestiin, mikä romuttaisi koko kanteen uskottavuuden. 
 
 Rosh ja R72-koira jäävät alas työläisten ja Oselotin kanssa turvaamaan tilannetta ja odottamaan virallista lääkintäalusta. Sahye, Jackslav, Irian sekä pahoinpidelty Jamir karkaavat pelastusryhmän sukkulalla ylös pimeyteen ennen viranomaisten saapumista.
 
@@ -1223,7 +1223,7 @@ Esimerkkejä motiiveista, jotka voivat vetää hahmon tähän operaatioon:
 
 ### Jakson yhteenveto
 
-Kokemuspuolueen johtohahmo Holti, analyytikko Jamir, soluttautuja Yume sekä Holtin taktiseksi henkivartijaksi liittynyt entinen lossikapteeni Frierem soluttautuvat Ekklesian pyhään ytimeen, Katedraali-asemalle, ostaakseen unia tutkivan ja manipuloivan laitteen. Asemalla todellisuus on alistettu huomiotaloudelle, algoritmeille ja jatkuvalle valvonnalle, ja ryhmän kintereille asettuvat moniraajainen valvontahirviö Seuraaja sekä huomion itseensä imevä supermarttyyripyhimys Lamenta.
+Kokemuspuolueen johtohahmo Holti, analyytikko Jamir, soluttautuja Yume sekä Holtin taktiseksi henkivartijaksi liittynyt entinen lossikapteeni Frierem soluttautuvat Ekklesian pyhään ytimeen, Katedraali-asemalle, ostaakseen unia tutkivan ja manipuloivan laitteen. Asemalla todellisuus on alistettu huomiotaloudelle, algoritmeille ja jatkuvalle valvonnalle, ja ryhmän kintereille asettuvat moniraajainen valvontahirviö Seuraaja sekä huomion itseensä imevä supermarttyyripyhimys Lamenta. 
 
 Huutokaupan käännyttyä liian riskialttiiksi ryhmä murtautuu aseman tekno-orgaanisiin alarakenteisiin ja löytää laitteen haltijan: Ekklesian 13. kierron viidennen Megapaavin ("Hylätyn Shakkikuningattaren") sekä tämän rinnalla leijuvan, huoneenkokoisen sinisen kalan.
 
@@ -1307,7 +1307,7 @@ Kammiota ympäröivissä sokkeloissa vaeltaa canceloituja, nälkäisiä hylkiöi
 
 ##### Tyrannin huomio
 
-Lamentan läsnäolo saa Shakkikuningattaren kauhun valtaan. Hän ihmetteleee, miten ryhmän on onnistunut tuolla tapaa vetää puoleensa itse Tyrannin huomion. Kuningatar ei kykene käsittämään, miten ryhmä on kohdannut jo useita pyhimyksiä. Hän ei ole koskaan ennen nähnyt yhtäkään.
+Lamentan läsnäolo saa Shakkikuningattaren kauhun valtaan. Hän ihmetteleee, miten ryhmän on onnistunut tuolla tapaa vetää puoleensa itse Tyrannin huomion. Kuningatar ei kykene käsittämään, miten ryhmä on kohdannut jo useita pyhimyksiä. Hän ei ole koskaan ennen nähnyt yhtäkään. 
 
 ##### Katedraalin yö ja punaiset saalistajat
 
@@ -1451,7 +1451,7 @@ Todennäköisyydet sille, että hahmot selviävät tehtävästä ovat pienet.
 
 Aamunkoi-aluksen messiin suunniteltu rauhallinen lautapeli- ja kokkausilta muuttuu eksistentiaaliseksi painajaiseksi, kun Yume, Yune ja Jackslav tempautuvat toistuvaan, hyperrealistiseen sotatraumaan. Todellisuutta sanoillaan muovaavan pyhimys Logoksen tarkkaillessa ryhmä joutuu elämään läpi useita todellisuuden sirpaleita ja aikasilmukoita erilaisissa kehoissa: juoksuhaudan mudassa kukoistavan Verson juurella, aavikolla Tyrannin armeijan ja nanoaseiden jaloissa sekä tiellä kohti kaatunutta Katedraalia.
 
-Kohtaamiset vihollissotilaiden, siviilimekaanikon sekä Kalibralta pudonneen lääkintäkapselin kanssa huipentuvat maankuoren murenemiseen ja planeetan palavan ytimen paljastumiseen. Seuraavassa silmukassa ryhmä todistaa Katedraali-aseman kaatumisen pystysuorassa heidän päälleen maankamaralla liikkuvien ihmispatsaiden yrittäessä turhaan tukea sen massaa. Herättyään laivaston upseereina Kilvellä telakoituneena olevalta diplomaattialukselta ryhmän onnistuu murtamaan diplomaattialuksen arkistot ja selvittämään Kynnyksen salattu menneisyys. Tai ainakin osia siitä.
+Kohtaamiset vihollissotilaiden, siviilimekaanikon sekä Kalibralta pudonneen lääkintäkapselin kanssa huipentuvat maankuoren murenemiseen ja planeetan palavan ytimen paljastumiseen. Seuraavassa silmukassa ryhmä todistaa Katedraali-aseman kaatumisen pystysuorassa heidän päälleen maankamaralla liikkuvien ihmispatsaiden yrittäessä turhaan tukea sen massaa. Herättyään laivaston upseereina Kilvellä telakoituneena olevalta diplomaattialukselta ryhmän onnistuu murtamaan diplomaattialuksen arkistot ja selvittämään Kynnyksen salattu menneisyys. Tai ainakin osia siitä. 
 
 Lopulta ryhmä havahtuu takaisin Aamunkoin messiin tuttuihin kehoihinsa – ihollaan nyt muillakin kuin Yumella hehkuvat siniset kalatatuoinnit. Ymmärrys siitä, että jaetut painajaiset ovatkin olleet totta, saa aikaan vakavan tarpeen riipaista suojakännit.
 
@@ -1513,7 +1513,7 @@ Välittömästi bunkkerin raskas betoniseinä murtuu ja romahtaa suoraan Yunen n
 
 Yunen vammat sidotaan, minkä jälkeen ryhmä pakkaa mukaansa kartan, ensiaputarvikkeita ja tarkkuuskiväärin, nousee rantakirpun kyytiin ja kaasuttaa ulos bunkkerista kohti karttaan merkittyä Kilpeä.
 
-Maan pinnalla heitä odottaa luonnonilmiö: pölyn ja savun takana taivaalla loimuaa, horisonttiin laskeva oranssi pallo. Kukaan kolmikosta ei ole koskaan nähnyt oikeaa aurinkoa. Nousun laelle saavuttaessa maisema lyö heidät sanattomiksi. Heidän edessään maankamaralla seisoo Verso – mutta se ei leiju pirstaleisena avaruudessa eikä pala työläiskapinan tulessa, vaan seisoo ehjänä ja kukoistaa elinvoimaisen vehreänä. Etäämpänä häämöttävät myös Katedraalin patsasmainen torni sekä maasta kohoava Kilven massiivinen, sienimäinen bunkkerilinnake.
+Maan pinnalla heitä odottaa luonnonilmiö: pölyn ja savun takana taivaalla loimuaa, horisonttiin laskeva oranssi pallo. Kukaan kolmikosta ei ole koskaan nähnyt oikeaa aurinkoa. Nousun laelle saavuttaessa maisema lyö heidät sanattomiksi. Heidän edessään maankamaralla seisoo Verso – mutta se ei leiju pirstaleisena avaruudessa eikä pala työläiskapinan tulessa, vaan seisoo ehjänä ja kukoistaa elinvoimaisen vehreänä. Etäämpänä häämöttävät myös Katedraalin patsasmainen torni sekä maasta kohoava Kilven massiivinen, sienimäinen bunkkerilinnake. 
 
 ##### Tyrannin Arkkitehtuuri ja pako
 
@@ -1720,8 +1720,8 @@ Varusteita tarkastettaessa Irian löytää kassiensa päältä kontin muokatun r
 
 Kesken varusteiden jaon ja tilanteen hahmottamisen kaikkien näkökenttään iskee tuttu, raastava migreeniaalto ja purppurainen järjestelmävaroitus:
 
-"Vaara
-8
+"Vaara  
+8  
 Aksios"
 
 Holti ja Jamir menettävät välittömästi malttinsa: he muistavat liiankin hyvin Verson liekehtivän Norsunluutornin ja Aksioksen, Tyrannin pysäyttämättömän miekan, jonka läsnäolo romuttaa kaikki todennäköisyydet joko nollaan tai sataan prosenttiin. Ennen kuin tilannetta ehditään purkaa enempää, näkökenttään leimahtaa uusi, häiriöinen signaali. Se hakee väriään neljän eri sävyn välillä ja piirtää ruudulle epämääräisen tekstin: *"Vaara [suttua] [suttua]"*.
@@ -1784,12 +1784,12 @@ Nina loisti Sahyena neuvotteluissa. Täysin sujuva liito Irianin hiljaisesta pyy
 ##### Nina A
 
 **Hahmon näkökulmasta muistiinpanoja:**
-Sekä Ratasvartio että KW-konsortio yleisesti rikkovat tai vähintään pyrkivät rikkomaan Kynnyksen yleisiä lakeja yllättävän usein ja röyhkeästi. Jos löytäisi riittävän ison lakirikkomuksen oikeanlaisesta nivelkohdasta, ja sen saisi mediaosaajien avulla näytettyä kaikille, millainen dominoefekti siitä syntyisi?
+Sekä Ratasvartio että KW-konsortio yleisesti rikkovat tai vähintään pyrkivät rikkomaan Kynnyksen yleisiä lakeja yllättävän usein ja röyhkeästi. Jos löytäisi riittävän ison lakirikkomuksen oikeanlaisesta nivelkohdasta, ja sen saisi mediaosaajien avulla näytettyä kaikille, millainen dominoefekti siitä syntyisi? 
 
 Johtuuko uusi virheviesti siitä, että KW:n (laiton?) superase on jo osittain kytkettynä johonkin verkostoon?
 
 **Mitä jäi mieleen?:**
-Hahmojen temperamentit ja osaamiset täydentää toisiaan täydellisesti.
+Hahmojen temperamentit ja osaamiset täydentää toisiaan täydellisesti. 
 Paperimekaniikka!
 
 **Meta-pohdintaa / muistiinpanoja:**
@@ -1827,7 +1827,7 @@ Samaan aikaan Holti harhautuu VIP-tiloista hylättyyn tutkimuskeskukseen, jossa 
 
 Lohko Nollan gaalasali on rakennettu jättimäisten ihmiskasvojen muotoon. Vieraat astuvat kasvojen suusta suoraan marmoroituun saliin tanssimusiikin ja lasien kilinän lomaan.
 
-Varmistaakseen sähkökatkon toteutumisen Holti vie MedApexin matriarkan, Arpijalostajan, sivukabinettiin estääkseen tätä tapaamasta pankin edustajaa. Holti sujauttaa matriarkan juomaan neurofarmakologisen seoksen. Annos menee aluksi alimitoitetuksi: matriarkalla on kirurgisesti asennetut lisäkeuhkot ja hän hengittää niskastaan, joten Holti joutuu annostelemaan lisää ainetta. Samalla Holti joutuu torjumaan omia herääviä tunteitaan arvokkaan naisen osoittautuessa älykkääksi keskustelijaksi entropiasta, ja jää viivyttelemään projektinsa kanssa.
+Varmistaakseen sähkökatkon toteutumisen Holti vie MedApexin matriarkan, Arpijalostajan, sivukabinettiin estääkseen tätä tapaamasta pankin edustajaa. Holti sujauttaa matriarkan juomaan neurofarmakologisen seoksen. Annos menee aluksi alimitoitetuksi: matriarkalla on kirurgisesti asennetut lisäkeuhkot ja hän hengittää niskastaan, joten Holti joutuu annostelemaan lisää ainetta. Samalla Holti joutuu torjumaan omia herääviä tunteitaan arvokkaan naisen osoittautuessa älykkääksi keskustelijaksi entropiasta, ja jää viivyttelemään projektinsa kanssa. 
 
 Samaan aikaan Sahye kohtaa salissa Kudos-pankin kuivan, akateemisen asiamiehen. Sahye iskee pöytään auditoinnin ja todisteet Ratasvartion sopimusrikkomuksista. Asiamies merkitsee paperit: Arpijalostajan velkajärjestely jäädytetään ja primäärivirrat määrätään katkaistaviksi.
 
@@ -1874,7 +1874,7 @@ Pelaajat eivät ole vielä kirjoittaneet kertauksia.
 
 **Heitto 3**
 
-* **Sijainti:** Krypta, Kynnyksen 19. asema. Ulkokuoren munkkitila.
+* **Sijainti:** Krypta, Kynnyksen 19. asema. Ulkokuoren munkkitila.  
 * **Genre:** Psykologinen kamaritrilleri ja maadoitettu perhedraama
 
 ### Premissi
@@ -1885,7 +1885,7 @@ Eräänä iltana metsästetty kapinallinen raahautuu henkitoreissaan munkkitilan
 
 Teette kohtalokkaan päätöksen. Avaatte rautasalvan, kiskotte vertavuotavan tulijan sisään, sidotte hänen haavansa ja kätkette hänet. Muu talon väki pidetään tapahtuneesta täysin tietämättöminä. Allekirjoitatte teolla oman kuolemantuomionne, mikäli salaisuus paljastuu.
 
-Pian pihaan saapuu Ratasvartion etsintäpartio.
+Pian pihaan saapuu Ratasvartion etsintäpartio. 
 
 ### Tyylilaji
 
@@ -2352,7 +2352,7 @@ Aluksella Yume päästää Sahyen kahden hytin väliseinän purkamalla laajennet
 ---
 
 ## Murha
-- **Järjestys:** #12 | **Tila:** Aktiivinen
+- **Järjestys:** #12 | **Tila:** Arkistoitu
 
 **Eventuellit: Kahdestoista jakso. Kuollut isäntä suljetussa kartanossa ja Pöydän kuolemantuomio odottamassa jokaista vierasta.**
 
@@ -2469,11 +2469,11 @@ Väärän syyllisen luovuttaminen ei avaa ovia. Ulkona Erottajat irrottavat tuom
 
 ### Jakson yhteenveto
 
-Yume, Yune, Jusuk ja Irian saapuvat kukin omien kutsujensa perässä Pöytä-asemalle, riisuutuvat karanteenissa nuhjuisiin oloasuihin ja kulkevat spektrilasikuutioiden sokkelon läpi Erottajien edustajan, Pakollisen Uhrilampaan, suljettuun yksityiskartanoon. Heitä yhdistää heti alun tarkentunut yhteinen uni Suuren sodan aikaisesta kartanotaistelusta neljänä kapinasotilaana (Aledon, Mislie, Ragio ja Zona) sekä *Sisäiseen ääneen* piirtyvä harvinainen kaksoisvaroitus kahdesta Pyhimyksestä: Vaara 2 Harmoniasta ja Vaara 8 Aksioksesta. Ruokasalin kireän päivällisen ja sivuhuoneiden salakäytävälöytöjen jälkeen kartanon sähköt katkeavat äkisti. Valojen palattua Pakollinen Uhrilammas makaa kuolleena Työhuoneessaan, ruumiin kädestä paljastuu Kultakruunun sinettisormus (tunnistaen uhrin Yunen velipuoleksi), ja kartano lukittuu Pöydän kuolemantuomioprotokollan alle.
+Yume, Yune, Jusuk ja Irian saapuvat kukin omien kutsujensa perässä Pöytä-asemalle, riisuutuvat karanteenissa nuhjuisiin oloasuihin ja kulkevat spektrilasikuutioiden sokkelon läpi Erottajien edustajan, Pakollisen Uhrilampaan, suljettuun yksityiskartanoon. Heitä yhdistää heti alun perinteisestä tarkentunut yhteinen uni Suuren sodan aikaisesta kartanotaistelusta neljänä kapinasotilaana (Aledon, Mislie, Ragio ja Zona) sekä *Sisäiseen ääneen* piirtyvä harvinainen kaksoisvaroitus kahdesta Pyhimyksestä: Vaara 2 Harmoniasta ja Vaara 8 Aksioksesta. Ruokasalin kireän päivällisen ja sivuhuoneiden salakäytävälöytöjen jälkeen kartanon sähköt katkeavat äkisti. Valojen palattua Pakollinen Uhrilammas makaa kuolleena Työhuoneessaan, ruumiin kädestä paljastuu Kultakruunun sinettisormus (tunnistaen uhrin Yunen velipuoleksi), ja kartano lukittuu Pöydän kuolemantuomioprotokollan alle.
 
 Toisessa sessiossa Harmonia taivuttaa keittiössä syanidiomenasta lyyhistyneen Jusukin pelastamisen täydeksi lääkäridraamaksi, jossa Irian poistaa veitsillä luunsirpaleen hänen päästään. Ruokasalissa vieraiden äänestys tuomitsee Tohtori Purppuran ulos, mutta oven takana odottaakin raketinheittimellä varustautunut Aksios, joka tuhoaa syyttömän Purppuran ja astuu sisään kartanoon. Harmonian pyyhkiessä kartanoa steriilin valkoiseksi ryhmä selvittää sähkökaapin ajastimen, rikotut viestintälaitteet ja Kultakruunun sinettisormukseen piilotetun myrkkyneulan. Aksios vaatii kirjastossa olleelta nelikolta seuraavan nimen ja teloittaa syyttömän Herra Vihreän. Tämän jälkeen Irian pelastaa Uhrilampaan ruumiin katoamasta valkoiseen seinään, Yume etsii pakoreitin ja muut raahaavat ruumiin Aksiokselle käyden matkalla kipeät tunnustukset Zonan petoksesta sekä Ragion muistoista.
 
-Nelikko nimeää syylliseksi Uhrilampaan itsensä (3/4), ja Aksios vahvistaa hänet syylliseksi mutta jää silti puhdistamaan koko kartanon. Aksios surmaa kaikki kartanoon jääneet vieraat ja henkilökunnan jäsenet: Neiti Punaisen, Eversti Sinapin, Juristi Sinisen ja Keittiömestari Valkoisen. Yumen ja Irianin vääntäessä pako-oven auki, Jusukin paetessa lepohuoneen kautta ja Yunen juostessa tanssisalista salakäytävään Aksios silpoo Yunen oikean käden ja aiheuttaa hänen vasempaan kylkeensä massiivisen räjähdysvamman. Irian jää taakse heittäen naginatansa suoraan Aksiokseen vetääkseen pyhimyksen huomion pois Yunesta ja kaatuu Aksioksen murskaamana kampanjan ensimmäisenä kuolleena pelaajahahmona. Harmonia raahaa tajuttoman Yunen pakosukkulaan Yumen ja Jusukin rinnalle, ja aluksen irrotessa Pöydältä Irianin ääni jää kaikumaan rauhallisesta sinisestä pisteestä pyytäen Yumea viemään hytissään olevan kirjeen Beatrinalle Torille.
+Nelikko nimeää syylliseksi Uhrilampaan itsensä (3/4), ja Aksios vahvistaa hänet syylliseksi mutta jää silti puhdistamaan koko kartanon. Aksios surmaa kaikki kartanoon jääneet vieraat ja henkilökunnan jäsenet: Neiti Punaisen, Eversti Sinapin, Juristi Sinisen ja Keittiömestari Valkoisen. Yumen ja Irianin vääntäessä pako-oven auki, Jusukin paetessa lepohuoneen kautta ja Yunen juostessa tanssisalista salakäytävään Aksioksen rakettipanokset silpovat Yunen oikean käden. Irian jää taakse heittäen naginatansa suoraan Aksiokseen vetääkseen pyhimyksen huomion pois Yunesta ja kaatuu Aksioksen murskaamana.
 
 ### Sessio #01 — Sessio 1
 
@@ -2514,7 +2514,7 @@ Alkuruokana tarjottujen tuoreiden kasvisten äärellä kaunat alkavat kyteä vä
 
 Kun Juristi Sininen nousee pöydästä tarkistamaan isännän vointia, **Irian** lähtee vastalauseista välittämättä perään Työhuoneen ovelle. Sinisen poistuttua Irian livahtaa sisään ja kohtaa mustaan oloasuun pukeutuneen, uupuneen vanhemman heimolaismiehen, **Pakollisen Uhrilampaan**. Uhrilammas myöntää tehneensä pahaa kaikille vierailleen ja kertoo kutsuneensa heidät paikalle tietäen yhden heistä tappavan hänet. Hän luottaa siihen, että vanha heimolaistuttava Irian jää henkiin ja löytää murhaajan.
 
-Samaan aikaan Neiti Punainen vetäytyy huonovointisena Aulan WC-tiloihin Valkoisen saattelemana. Valkoisen palattua keittiöön **Yume** kävelee perässä vessaan, mutta tila on tyhjä. Yume löytää seinästä kätketyn **salakäytävän**, joka kiertää kartanon ulkoseinien sisällä. Käytävää tutkiessaan ja huoneiden välillä liikkuessaan Yume näkee Harmonian välähdyksen, jossa koko kartanon sisustus muuttuu sekunniksi täysin identtiseksi alun unen sotatantereen kanssa.
+Samaan aikaan Neiti Punainen vetäytyy huonovointisena Aulan WC-tiloihin Valkoisen saattelemana. Valkoisen palattua keittiöön **Yume** kävelee perässä vessaan, mutta tila on tyhjä. Yume löytää seinästä kätketyn **salakäytävän**, joka kiertää kartanon ulkoseinien sisällä. Käytävää tutkiessaan ja huoneiden välillä liikkuessaan Irian näkee Harmonian välähdyksen, jossa koko kartanon sisustus muuttuu sekunniksi täysin identtiseksi alun unen sotatantereen kanssa.
 
 **Yune** puolestaan siirtyy väliajalla keittiöön jututtamaan Keittiömestari Valkoista. Valkoinen kaataa Yunelle ylähyllyltä aitoa viskiä ja kuvaa iltaa oudoksi "viimeiseksi ehtoolliseksi", jolle on kutsuttu täysin poikkeuksellinen joukko ihmisiä panttikirjojen ja arkistojen perässä. Yune palaa ruokasaliin viskilasi kädessään.
 
@@ -2533,7 +2533,7 @@ Irian ja paikalle saapunut Yume tutkivat ruumiin ja huoneen tarkasti:
 * Pöydällä seisoo karvasmantelilta haiseva viskilasi, mutta Uhrilammas ei ole juonut siitä lainkaan.
 * Uhrissa ei ole avoimia haavoja, mutta tarkempi tutkimus paljastaa tuoreen **käsirysyn merkkejä** sekä pienen **pistosjäljen**. Kuolinsyy on sekunneissa vaikuttava, alamaailman verkostoista saatava nopea myrkky.
 * Takassa on vastapoltettujen papereiden tuhkaa, josta ei saa enää selvää. Tutkiessaan huonetta Yume löytää lisäksi vanhoja, itseään koskevia kiristyskuvia, jotka hän korjaa huomaamatta talteen.
-* Paikalle tuleva Juristi Sininen kiistää osuutensa murhaan. Kun Irian nostaa esiin pimeässä nappaamansa lakikirja-korvakorun ja huomaa Sinisen korvien olevan tyhjät, Sininen väittää lainanneensa korvakorunsa Neiti Punaiselle. Hän kertoo olleensa matkalla Työhuoneeseen puhumaan Uhrilampaan kanssa, mutta kääntyneensä ympäri valojen sammuttua.
+* Paikalle tuleva Juristi Sininen kiistää osuutensa murhaan. Kun Irian nostaa esiin pimeässä nappaamansa lakikirja-korvakorun ja huomaa Sinisen korvien olevan tyhjät, Sininen väittää lainanneensa korvakorunsa Neiti Punaiselle. Hän kertoo olleensa matkalla Työhuoneeseen puhumaan Uhrilampaan kanssa, mutta kääntyneensä ympäri valojen sammuttua. Yume on nähnyt molemmilla naisilla nappikorvakorut aiemmin.
 
 ##### **Sinettisormus ja kungfu-yhteenotto**
 
@@ -2543,9 +2543,9 @@ Vanhan heimolaistuttavansa ruumiin häpäisemisestä suuttunut **Irian** varoitt
 
 ##### **Tanssisalin melodraama ja Keittiön omena**
 
-Samaan aikaan **Yune** törmää käytävällä Neiti Punaiseen, joka on tolaltaan somen katkeamisesta ja lipsauttaa Kultakruunun olevan sekä Yunen että Uhrilampaan isä. Yune ohjaa Punaisen Tanssisaliin ja saa tämän kiinni valheesta, kun Punainen väittää käyneensä kartanossa ensimmäistä kertaa.
+Samaan aikaan **Yune** törmää käytävällä Neiti Punaiseen, joka on tolaltaan somen katkeamisesta ja lipsauttaa Kultakruunun olevan sekä Yunen että Uhrilampaan isä. Jusuk puhuu Purppuran kanssa, joka on saapunut lepohuoneesta ja vaikuttaa hieman valehtelevaiselta. Pienen sananvaihdon jälkeen Jusuk seuraa näkemäänsä Yunea ja Punaista
 
-Harmonian vaikutus valtaa myös Tanssisalin ja kääntää kuulustelun liioitelluksi saippuasarjamelodraamaksi. Punainen murtuu dramaattisesti tunnustaen Uhrilampaan olleen hänen rakastajansa, mutta kiistää murhan ja kääntää syytökset Keittiömestari Valkoiseen: hän näki kokin viskipullon kanssa, vaikka Uhrilammas oli alkoholin heikkoutensa vuoksi kieltänyt tuomasta sitä. Punainen vakuuttaa myös uskovansa vilpittömästi Yumen usuttaneen Lamentan Iridiumkardinaalin kimppuun. Keskustelun lomassa Tanssisalin seinästä naksahtaa auki salakäytävän ovi.
+Yune ohjaa Punaisen Tanssisaliin ja saa tämän kiinni valheesta, kun Punainen väittää käyneensä kartanossa ensimmäistä kertaa. Punainen yrittää muka etsiä salaovea, tökerösti, johon Jusuk toteaa "Jusuk haluaisi tietää millaista somea Neiti Punainen oikein tekee, koska näyttelijän lahjat ovat todella surkeat?" Harmonia saapuu paikalla. Harmonian vaikutus valtaa myös Tanssisalin ja kääntää kuulustelun liioitelluksi saippuasarjamelodraamaksi. Punainen murtuu dramaattisesti tunnustaen Uhrilampaan olleen hänen rakastajansa, mutta kiistää murhan ja kääntää syytökset Keittiömestari Valkoiseen: hän näki kokin viskipullon kanssa, vaikka Uhrilammas oli alkoholin heikkoutensa vuoksi kieltänyt tuomasta sitä. Punainen vakuuttaa myös uskovansa vilpittömästi Yumen usuttaneen Lamentan Iridiumkardinaalin kimppuun. Keskustelun lomassa Tanssisalin seinästä naksahtaa auki salakäytävän ovi.
 
 Sivusta melodraamaa seurannut **Jusuk** kokee hetkellisen kirkkauden Harmonian läpi, kun alun unen tarkka-ampujan, **Alikersantti Ragion**, muistot puskevat pintaan. Tanssisalin jälkeen Jusuk käy käytävällä lyhyen sananvaihdon lepohuoneesta palaavan Tohtori Purppuran kanssa, joka myöntää tulleensa kartanoon varastetun tutkimustyönsä takia, ja köpöttelee sitten yksin Keittiöön hakemaan syötävää.
 
@@ -2565,9 +2565,9 @@ Pelaajat eivät ole vielä kirjoittaneet kertauksia.
 
 Karvasmantelin maku iskee välittömästi. Jusuk romahtaa keittiön lattialle omena kädessään suu vaahdoten, ja kaikki muut tuntevat hänen tuskansa terävänä kipuaaltona *Sisäisen äänen* kautta. Irian huutaa implantin välityksellä kysyen Jusukin sijaintia, ja tämä saa puristettua ulos yhden ainoan sanan: *"Omena."* Yume ryntää ensimmäisenä keittiöön Yune ja Irian kintereillään.
 
-Samalla hetkellä **Harmonia** kaappaa kohtauksen ja taivuttaa pelastusyrityksen kiiltäväksi sairaaladraamaksi. Keittiön ylävalot kirkastuvat häikäiseviksi, taustalla alkaa soida sydänmonitorin tasainen piippaus, nelikon oloasut vaihtuvat valkoisiin lääkärintakkeihin ja näkymä leikkaa tiukoiksi lähikuviksi kasvoista toisiin kuvan ulkopuolisen käden pyyhkiessä hikeä otsalta. Välskärinä toimiva Irian pitää Jusukin hengissä ja neutraloi syanidimyrkytyksen Yumen ja Yunen avustamana.
+Samalla hetkellä **Harmonia** kaappaa kohtauksen ja taivuttaa pelastusyrityksen kiiltäväksi sairaaladraamaksi. Keittiön ylävalot kirkastuvat häikäiseviksi, taustalla alkaa soida olemattoman sydänmonitorin tasainen piippaus, nelikon oloasut näyttävät lähes valkoisilta lääkäritakelta ja näkymä leikkaa tiukoiksi lähikuviksi kasvoista toisiin käsien pyyhkiessä hikeä otsalta. Välskärinä toimiva Irian pitää Jusukin hengissä ja neutraloi syanidimyrkytyksen Yumen ja Yunen avustamana.
 
-Myrkyn väistyessä sairaaladraama vaatii vielä yhden käänteen: kaatumisen voima on irrottanut Jusukin kymmenen vuotta vanhan päävamman kohdalta pienen luunsirpaleen verisuonten taakse. Suora leikkausreitti olisi tappava, joten Irian joutuu leikkaamaan keittiöveitsillä ja improvisoidulla steriloinnilla Yumen ja Yunen toimiessa avustajina. Pitkän, kenenkään häiritsemättömän operaation päätteeksi sirpale putoaa metalliseen astiaan terävällä kilahduksella.
+Myrkyn väistyessä sairaaladraama vaatii vielä yhden pakollisen käänteen: kaatumisen voima on irrottanut Jusukin kymmenen vuotta vanhan päävamman kohdalta pienen luunsirpaleen verisuonten taakse. Suora leikkausreitti olisi tappava, joten Irian joutuu leikkaamaan keittiöveitsillä ja improvisoidulla steriloinnilla Yumen ja Yunen toimiessa avustajina. Pitkän, kenenkään häiritsemättömän operaation päätteeksi sirpale putoaa metalliseen astiaan terävällä kilahduksella.
 
 Harmonian kupla hälvenee yhtä äkkiä kuin alkoikin. Jusuk herää pää sidottuna ja päänsärystä kärsien ja selittää hämmentyneenä saaneensa äkillisen, selittämättömän mieliteon puraista aitoa omenaa. Samassa kaiuttimista kajahtaa viimeinen kutsu kokoontua ruokasaliin.
 
@@ -2590,13 +2590,13 @@ Aulan ovilla nauhoitettu kuulutus pyytää syytettyä astumaan eteen. Kun ovet a
 
 Työhuoneessa Irian löytää Pakollisen Uhrilampaan ruumiin koskemattomana ja Yumen aidosti kyynelehtimässä syyttömänä teloitetun Purppuran vuoksi. Ruokasalissa Yune haastaa Keittiömestari Valkoisen kirjastokäynnistä; Valkoinen väittää Uhrilampaan kutsuneen hänet sinne kahden kesken. Kun tieto Aksioksen saapumisesta saavuttaa salin, **Herra Vihreä** murtuu täysin muistaessaan Norsunluutornin Sumujuhlan teurastuksen ja käpertyy tärisevänä nurkkaan toimintakyvyttömäksi.
 
-Jusuk köpöttelee Valkoisen luokse kysymään, mitä pahaa hän on tälle tehnyt, ja näyttää keittiöstä löytämänsä valokuvan Valkoisen tyttärestä ja itsestään. Valkoinen räjähtää raivoon ja tuskaan huutaen Jusukin ilmestyneen paikalle kymmenen vuoden jälkeen elossa kuin mitään ei olisi tapahtunut. Hän tempaa valokuvan takaisin ja lyyhistyy itkemään menetettyä tytärtään.
+Jusuk köpöttelee Valkoisen luokse kysymään, mitä pahaa hän on tälle tehnyt, ja näyttää keittiöstä löytämänsä valokuvan Valkoisen tyttärestä ja itsestään. Valkoinen räjähtää raivoon ja tuskaan huutaen Jusukin ilmestyneen paikalle kymmenen vuoden jälkeen elossa kuin mitään ei olisi tapahtunut. Hän tempaa valokuvan takaisin ja lyyhistyy itkemään menetettyä tytärtään Kalastajavaimoa.
 
 Samaan aikaan valvomatta jäänyt **Harmonia** etenee vauhdilla. Kartanon vanhat huonekalut, tapetit ja rustiikkiset yksityiskohdat katoavat sileän, steriilin valkoisen näyteikkunapinnan alle uhaten pyyhkiä pois viimeisetkin fyysiset todisteet. Nelikko hajaantuu viimeiselle tutkintakierrokselle:
 
 * **Yume** löytää salakäytävästä sähkökaapin, johon on asennettu ammattimaisesti ja työkaluilla juotettu Tuhkan puolueen ajastin juuri tuota iltaa varten. Harmonian hienovaraisuudesta riisutun tyylilajin ansiosta hän nappaa takanreunukselta aseekseen myös avoimesti esillä olevan katanan ja lähettää *Astian* kautta Jamirille viestin peläten kuolevansa kartanossa.
 * **Jusuk** kartoittaa salakäytävät ja varmistaa niiden yhdistävän jokaista huonetta tirkistysaukkoineen; nopeimmat reitit työhuoneeseen kulkevat lepohuoneesta, kirjastosta ja tanssisalista. Hän tutkii lisäksi sinivaloiseksi laboratorioksi muuttuneen kasvihuoneen todeten sieltä löytyvän vain yrttejä ja tavallisia kasveja, ja yrittää jututtaa Eversti Sinappia saamatta tästä mitään irti.
-* **Irian** tarkistaa kirjaston viestintälaitteiston, toteaa sen tarkoituksella sabotoiduksi piuhat irti repimällä ja alkaa selittämättömän pakon ajamana korjata sitä. Samalla hän löytää kirjastosta kadonneen viskipullon, joka tuoksuu täysin puhtaalta ilman karvasmantelia (myrkky oli lisätty vain lasiin), ja selvittää ruumiista pistosjäljen syntyneen tavallista injektioneulaa paksummasta piikistä.
+* **Irian** tarkistaa kirjaston viestintälaitteiston, toteaa sen tarkoituksella sabotoiduksi piuhat irti repimällä ja alkaa selittämättömän pakon ajamana korjata sitä. Samalla hän löytää kirjastosta kadonneen viskipullon, joka tuoksuu täysin puhtaalta ilman karvasmantelia (myrkky oli lisätty vain lasiin), ja käy työhuoneessa selvittämässä ruumiista pistosjäljen syntyneen tavallista injektioneulaa paksummasta piikistä.
 * **Yune** käy läpi ennen kartanoon saapumistaan Neiti Punaisesta tekemänsä taustatarkistuksen, joka paljastaa Punaisen menettäneen useita kumppaneita näyttävissä suorissa lähetyksissä ja pitävän kytköksiä Pyhän Tragedian lapsiin. Juristi Sininen myöntää lakimieskollegalleen järkyttyneensä Aksioksesta odotettuaan tavanomaista lakiprosessia, kuvaa Punaista onnenonkijaksi, jonka Uhrilammas piti lähellään vihollisena, ja paljastaa Uhrilampaan ostaneen Kultakruunun katoamisen jälkeen kaikki Herra Vihreän velat ja omaisuuden. Eversti Sinapin käytös puolestaan paljastaa hänen suunnitelmiensa menneen pieleen heti illan alussa kirjaston katkenneen puheluyhteyden myötä.
 
 Kirjastoon kokoontunut nelikko liittää viimein palaset yhteen. Irianin havainto paksummasta pistosjäljestä sulkee pois tavallisen injektioneulan, eikä Juristi Sinisen klipsikorvakorussa ole piilomekanismia. Kun Yume ojentaa **Kultakruunun sinettisormuksen** Yunelle, tämä tunnistaa suvun perinteen välittömästi: sormukseen on piilotettu myrkkyneula. Koska sormus ja pistosjälki olivat Uhrilampaan eri käsissä, uhri on voinut pistää itseään ja lavastaa koko vierasjoukon kuolemaan.
@@ -2605,29 +2605,201 @@ Ennen kuin ryhmä ehtii toimia oivalluksen pohjalta, Aksios vaatii seuraavaa nim
 
 ##### **Ruumiin pelastus, muistojen tunnustukset ja syyllisen tuomio**
 
-Irian saa kirjaston viestintälaitteiston korjattua juuri, kun Harmonia alkaa pyyhkiä työhuoneen todisteita tyhjäksi seinäksi. Irian ehtii kiskaista Pakollisen Uhrilampaan ruumiin ulos huoneesta sekunteja ennen kuin koko rikospaikka katoaa jäljettömiin. Yune varmistaa vielä kaksi viimeistä epäiltyä: Neiti Punainen kuiskaa hänen korvaansa *"Jos olisin syyllinen, olisin kuvannut kaiken. Kuolemassa ei ole mitään järkeä, jos kukaan ei näe"*, ja Eversti Sinappi myöntää suoraan tulleensa tappamaan Uhrilampaan teatraalisesti Jusukin edessä kostoksi kymmenen vuotta sitten myydystä ryhmästään, mutta vakuuttaa jonkun ehtineen ensin. Irian aseistautuu pitkällä kahden käden naginatalla.
+Harmonia alkaa pyyhkiä työhuoneen todisteita tyhjäksi seinäksi. Irian ehtii kiskaista Pakollisen Uhrilampaan ruumiin ulos huoneesta sekunteja ennen kuin koko rikospaikka katoaa jäljettömiin. Yune varmistaa vielä kaksi viimeistä epäiltyä: Neiti Punainen kuiskaa hänen korvaansa *"Jos olisin syyllinen, olisin kuvannut kaiken. Kuolemassa ei ole mitään järkeä, jos kukaan ei näe"*, ja Eversti Sinappi myöntää suoraan tulleensa tappamaan Uhrilampaan teatraalisesti Jusukin edessä kostoksi kymmenen vuotta sitten myydystä ryhmästään, mutta vakuuttaa jonkun ehtineen ensin. Irian aseistautuu pitkällä kahden käden naginatalla.
 
 **Yume** lähtee etsimään pakoreittiä ja löytää raskaan huolto-oven, jonka takaa avautuu pitkä käytävä kohti spektrilasikuutioita ja satamaa. Samaan aikaan **Irian, Yune ja Jusuk** raahaavat Uhrilampaan ruumista kohti Aksiosta ja käyvät kaksi hiljaista keskustelua:
 
-* **Jusuk ja Irian:** Jusuk lähettää implanttiin yhden sanan kysymyksen: *"Ragio?"* Irian ei vastaa verkon kautta vaan katsoo Jusukia Zonan katseella ennen kuin oma ääni murtuu läpi: hän muistaa Zonan olleen petturi. Koko päivän hänen päässään on kuiskannut ääni, joka tahtoo lopettaa kapinan ennen kuin taivas syttyy jälleen palamaan, sillä Zona sai aikanaan selville, ettei Meripihkalla ollut suunnitelmaa sodan voittamiseksi vaan vain halu polttaa maailma antautumisen sijaan. Jusuk myöntää puolestaan Ragion kaipuun elämän pieniin iloihin saaneen hänet haukkaamaan omenaa miettimättä. Hän arvelee heidän implanttiensa kuuluneen aiemmin Ragiolle ja Zonalle, mutta Irian muistuttaa kokeneensa edellisellä tehtävällä täysin eri sotilaan, tanssia halunneen Rojan, muiston. Kryptan katakombeissa Moorin kanssa kuolleiden aktiivisia implantteja kuullut Jusuk toteaa vain yhden tahon tietävän totuuden: selviytyjän on kysyttävä *Astialta*.
+* **Jusuk ja Irian:** Jusuk lähettää implanttiin yhden sanan kysymyksen: *"Ragio?"* Irian ei vastaa verkon kautta vaan katsoo Jusukia Zonan katseella ennen kuin oma ääni murtuu läpi: hän muistaa Zonan olleen petturi. Pitkän keskustelun jälkeen Kryptan katakombeissa Moorin kanssa kuolleiden aktiivisia implantteja kuullut Jusuk toteaa vain yhden tahon tietävän totuuden: selviytyjän on kysyttävä *Astialta*.
 * **Irian ja Yune:** Kantaessaan ruumista eteenpäin Irian kysyy Yunelta suoraan, tappoiko tämä Uhrilampaan, toivoen vanhan tuttavansa jättäneen edes hänet ansaan houkuttelematta. Yune kiistää murhan, kertoo kuulleensa velipuolisuhteesta vasta Punaiselta ja toteaa jättäneensä Kultakruunun suvun taakseen, vaikka Uhrilammas osallistuikin hänen syntymäperheensä häivyttämiseen.
 
-Kolmikko tuo Pakollisen Uhrilampaan ruumiin aulan suuntaan, ja nelikosta kolme nimeää syylliseksi Uhrilampaan itsensä. Aksios ampuu ruumiin olemattomiin ja lausuu kylmästi: **"Syyllinen."** Murhan ratkeaminen ei kuitenkaan pysäytä pyhimystä. Aksios katsoo ympärilleen ja lähtee rankaisemaan muita kartanon sisällä olevia.
+Kolmikko tuo Pakollisen Uhrilampaan ruumiin ruokasalin suuntaan, ja nelikosta kolme nimeää syylliseksi Uhrilampaan itsensä. Aksios ampuu ruumiin olemattomiin ja lausuu kylmästi: **"Syyllinen."** Murhan ratkeaminen ei kuitenkaan pysäytä pyhimystä. Aksios katsoo seuraavaksi ympärilleen ja lähtee rankaisemaan muita kartanon sisällä olevia.
 
 ##### **Pako Aksiokselta ja Irianin kuolema**
 
 Kartano syöksyy pakokauhuun. Aksios räjäyttää **Neiti Punaisen** olemattomiin raketinheittimellään, ja eri puolilta kartanoa alkavat kaikua räjähdykset huutojen vaimetessa vähitellen hiljaisuuteen, kun Aksios surmaa kaikki kartanoon jääneet vieraat ja henkilökunnan jäsenet. Nelikon kauhuksi Aksios tuntee myös kartanon salakäytävät ja astuu suoraan niiden sisään.
 
-**Yume ja Irian** vääntävät yhdessä raskaan pako-oven auki. **Yune** juoksee tanssisalin läpi lasista ja kasveista muodostuneen Harmonian ohi salakäytävään, ja **Jusuk** suuntaa lepohuoneeseen, jossa hän yrittää tönäistä Eversti Sinapin selkäytimestä nousevalla judoliikkeellä Aksioksen tielle; vanha komentaja torjuu liikkeen vaivatta. Aksios ampuu **Eversti Sinapin** kuoliaaksi ja saartaa salakäytävään jääneen Yunen. Räjähdys repii Yunen **oikean käden** punaiseksi sumuksi ja kuluttaa hänen viimeiset voimavaransa.
+**Yume ja Irian** vääntävät yhdessä raskaan pako-oven auki. **Yune** juoksee tanssisalin läpi lasista ja kasveista muodostuneen Harmonian ohi salakäytävään, ja **Jusuk** suuntaa lepohuoneeseen, jossa hän yrittää tönäistä Eversti Sinapin selkäytimestä nousevalla judoliikkeellä Aksioksen tielle; vanha komentaja torjuu Jusukille opettamansa liikkeen vaivatta. Aksios ampuu **Eversti Sinapin** kuoliaaksi ja saartaa salakäytävään jääneen Yunen. Räjähdys repii Yunen **oikean käden** palasiksi.
 
-Yunen ollessa puolustuskyvytön ja muiden vasta ulos pyrkimässä **Irian** jää taakse ostamaan heille aikaa. Hän lähettää Jusukille implantin kautta viestin, että tämän salaisuuksien on selvittävä ja että *Astialle* on vietävä terveisiä. Yume uhkaa samalla vetää häntä turpaan, jos hän menee kuolemaan. Irian astuu salakäytävään ja sinkoaa naginatansa täysosumalla suoraan Aksiokseen. Isku ei vahingoita pyhimystä, mutta kääntää Aksioksen raivon pois Yunesta.
+Yunen ollessa puolustuskyvytön ja muiden vasta ulos pyrkimässä **Irian** jää taakse ostamaan heille aikaa. Hän lähettää Jusukille implantin kautta viestin, että tämän salaisuuksien on selvittävä ja että *Astialle* on vietävä terveisiä. Yume uhkaa samalla vetää häntä turpaan, jos hän menee kuolemaan. Irian astuu salakäytävään ja sinkoaa naginatansa täysosumalla suoraan Aksiokseen. Isku ei vahingoita pyhimystä, mutta kääntää Aksioksen huomion pois Yunesta.
 
-Aksios syöksyy Irianin kimppuun, iskee hänet seinään ja repii hänen kätensä irti. Yunen juostessa epätoivoisesti kohti avointa pakoreittiä Aksios kohottaa Irianin ilmaan ja murskaa hänet kuoliaaksi. Irian kaatuu kampanjan ensimmäisenä pelaajahahmona. Viimeisenä tekonaan hän lähettää Yumelle rauhallisen, kuin valmiiksi nauhoitetun viestin *Sisäisen äänen* kautta: *"Jos sä kuulet tän, mä olen kuolemassa. Mun hytissä on kirje, pidä huoli, että Beatrina saa sen."* Sen jälkeen hänen maailmansa supistuu pieneksi, tyyneksi siniseksi pisteeksi ilman kehoa tai aisteja.
+Aksios syöksyy Irianin kimppuun, iskee hänet seinään ja repii hänen kätensä irti. Yunen juostessa epätoivoisesti kohti avointa pakoreittiä Aksios kohottaa Irianin ilmaan ja murskaa hänen päänsä kuoliaaksi. Viimeisenä tekonaan hän lähettää Yumelle rauhallisen, kuin valmiiksi nauhoitetun viestin *Sisäisen äänen* kautta: *"Jos sä kuulet tän, mä olen kuolemassa. Mun hytissä on kirje, pidä huoli, että Beatrina saa sen."* Sen jälkeen hänen maailmansa supistuu pieneksi, tyyneksi siniseksi pisteeksi ilman kehoa tai aisteja.
 
-Oven kynnyksellä pakeneva Yune saa vielä vasempaan kylkeensä massiivisen räjähdysvamman ja lyyhistyy tajuttomaksi. Juuri kun Harmonian muovinen valkoisuus väistyy verijälkien tahrimilta käytäviltä ja Yume sekä hämmästyttävän ketterästi juokseva Jusuk ehtivät pakosukkulalle, **Harmonia** ilmestyy kuin sotaelokuvan pelastuskohtauksessa, raahaa tajuttoman Yunen alukseen todeten tämän tarvitsevan apua ja päästää kolmikon irtoamaan Pöydältä.
+Ulos juostessaan pakeneva Yune saa vielä vasempaan kylkeensä massiivisen räjähdysvamman ja lyyhistyy tajuttomaksi. Juuri kun Harmonian muovinen valkoisuus väistyy verijälkien tahrimilta käytäviltä ja Yume sekä hämmästyttävän ketterästi juokseva Jusuk ehtivät pakosukkulalle, **Harmonia** ilmestyy kuin sotaelokuvan pelastuskohtauksessa, raahaa tajuttoman Yunen alukseen todeten tämän tarvitsevan apua ja päästää kolmikon irtoamaan Pöydältä.
 
-Sukkulan noustessa avaruuteen Yume huutaa epätoivoisesti Irianin perään *Sisäisessä äänessä*. Sinisen pisteen hiljaisuudesta kuuluu vielä Irianin ääni, joka kertoo Beatrinan olleen viimeksi Torilla eikä enää tiedä missä itse on. Yume kiroaa hänet katkerasti keskeneräiseksi jääneestä velastaan, kunnes yhteys vaimenee tyhjyyteen.
+Sukkulan noustessa avaruuteen Yume huutaa epätoivoisesti Irianin perään *Sisäisessä äänessä*. Sinisen pisteen hiljaisuudesta kuuluu vielä Irianin ääni, joka kertoo Beatrinan olleen viimeksi Torilla eikä enää tiedä missä itse on. Yume kiroaa hänet katkerasti keskeneräiseksi jääneestä yhden turpiinvedon kokoisesta velastaan.
 
 #### Pelaajien kertaukset
 
 Pelaajat eivät ole vielä kirjoittaneet kertauksia.
+
+---
+
+## Tulisija
+- **Järjestys:** #13 | **Tila:** Aktiivinen
+
+**Eventuellit: Kolmastoista jakso. Vuotuinen juhlaillallinen Pesän vanhassakaupungissa**
+
+**Heitot 1, 12**
+
+* **Sijainti:** Pesä, Kynnyksen 8. asema. Vanhakaupunki, perhemajatalot ja yhteiskeittiöt.
+* **Genre:** Painekattila
+
+### **Premissi**
+
+Keltaiset hehkulamput valaisevat kapeaa kaakeloitua kujaa, jolla viemäriritilöistä nousee lämmintä höyryä. Kaukana seinien takana teräsketjut narisevat hiljaa Louhoksen tyhjyyden yllä.
+
+Tänään järjestetään Pesän ytimessä kerran vuodessa pidettävä arvostettu juhlaillallinen, jonka pitopöydän ääreen kokoontuvat Tuhkan puolueen kaikki kolme keskenään kyräilevää siipeä: vanhaa järjestystä valvovat **Muotinvalajat**, ruokaverkostoja hallitsevat **Heimolaiset** ja uudistuksia vaativat **Erottajat**. Pöydässä istuu myös Kapinan oma agentti, joka esiintyy neutraalina neuvottelijana. Hänen työnsä on ujuttaa neuvottelujen edetessä hitaasti eripuraa puolueen siipien väliin, kunnes homma ratkeaa riidaksi. Pesän vanhan tavan mukaan Tuhkan puolue kutsuu jokaiseen suureen juhlaan salin kunniavieraiksi myös jokaisen keittiön jäsenen omia läheisiä. Pesäläisten mielestä ruoassa maistuu kodin lämpö vain, jos salissa istuu ihmisiä, joista kokit oikeasti välittävät.
+
+Te pyöritätte keittiötä ja serviisiä heilurioven takana. Tehtävänne on pitää kireät neuvottelijat pöydässä mahdollisimman pitkään tarjoamalla niin poikkeuksellisen hyvää pesäläistä juhlaruokaa kattaus toisensa jälkeen, ettei yksikään osapuoli keksi tekosyytä nousta ja katkaista iltaa. Aito pesäläinen juhla-ateria on loputtoman tarkkaa työtä, joissa tietty raaka-aine muuttuu arinan lämmössä ainutlaatuiseksi tavoilla, joita ulkopuoliset eivät ymmärrä. Heti illan alussa aikataulu alkaa pettää, laitteet oikkuilevat ja hoitamattomat pikkuviat kasaantuvat päälle yhtä aikaa. Teidän on pidettävä ruoan taso mahdottoman korkealla, pidettävä kaaos pois salin silmistä ja huolehdittava, että omat läheisenne selviävät illasta ehjin nahoin.
+
+### **Tyylilaji**
+
+Pesän vanhakaupunki tuoksuu paistetulta rasvalta, uunileivältä ja pitkään haudutetuilta lihapadoilta. Ilma on lämmintä ja raskasta, ja korotetut junakiskot kolisevat kaakeloitujen asuinkorttelien yllä. Ulkokehän valimoissa taotaan varaosia käsin, kun taas aseman ytimessä avautuu keskusaukio yhteiskeittiöineen ja vanhoine tiiliuuneineen. Pesäläinen ruokaperinne on puoliksi tiedettä, puoliksi varjeltuja rituaaleja, ja vanhan talon sääntöjen rikkominen kääntää kodin lämmön nopeasti arvaamattomaksi ketjureaktioksi. *Gremlins* (1984), *Rare Exports Inc.* (2003).
+
+Asetelma rakentuu **keittiön ja salin välisen heilurioven kahdelle puolelle**. Salissa ylläpidetään Pesän kohteliasta, keltavaloista vieraanvaraisuutta ja pidetään neuvottelijat tuoleissaan, kun oven takana lämpö nousee, kattilat kiehuvat yli ja jokainen sekunti merkitsee. Pyöritätte koko serviisiä itse liedeltä pöytään, ja paine syntyy roolien törmäyksestä: samaan aikaan on saatava täydellinen ruoka ulos, rauhoiteltava salin rytmiä ja katsottava läheisten perään. *The Bear* (2022), *Hell's Kitchen* (2005), *Boiling Point* (2021).
+
+Pinnan alla kuristaa **täydellisyyden pakko ja armoton paine**. Koko ilta vedetään läpi ilman hengähdystaukoa ja mahdottoman korkealla rimalla. Kädet palavat, pinna kiristyy ja läheisten katseet polttavat selässä, kun oma keho, hermot ja tarkkuus kulutetaan äärirajoille virheettömän suorituksen vuoksi. *The Pitt* (2025), *Whiplash* (2014), *Black Swan* (2010).
+
+### **Kynnys ja Pesä**
+
+Aurinkokunnan uloin osa muodostuu 20 aseman klusterista, joiden alkuperäinen työnjako särkyi Suuressa sodassa. Asemat ovat kaivertaneet itselleen omat reviirinsä nestemäisen avaruuden saaristossa, jota hallitsevat vanhojen sopimusten ja paikallisten valtakeskittymien lait.
+
+Pesä on pallomainen vanhakaupunki, joka riippuu paksujen teräsketjujen varassa keskellä Louhoksen kierteisen simpukankuoren tyhjyyttä kuin helmi simpukan ytimessä. Uloimmalla kehällä seisovat ketjusiltojen päät, junalaiturit ja käsityöpajat, keskikerroksissa tiiviit asuinkorttelit ja perhemajatalot, ja ytimessä keskusaukion yhteiskeittiöt virtaussataman kuilun vieressä. Louhokseen kuljetaan ketjusiltoja, junia ja pienoissukkuloita pitkin ilman raskaita tarkastuspisteitä, mutta naapurien muodostama näkymätön sosiaalinen muuri sulkee kutsumattomat kulkijat heti ulos.
+
+Tuhkan puolueen kotiasemalla valta jakautuu kolmen siiven kesken. Puoluejohto ja **Muotinvalajat** valvovat keskusaukion virallista rauhaa ja vanhaa järjestystä. **Heimolaiset** pitävät käytännön koneiston liikkeessä hallitsemalla yhteiskeittiöitä, junalinjoja, käsityöpajoja ja ruokaverkostoja. Rauhaa hiertävät **Erottajat**, joiden solut vaativat Pesään modernimpaa teknologiaa ja rohkeampia liittoja muiden asemien kanssa. Verson vallankumous ja biodoomin ruokaketjujen katkeaminen ovat täyttäneet Pesän perhemajatalot pakolaisilla ja kiristäneet Heimolaisten ja Erottajien välit äärimmilleen.
+
+### **Hahmot ja motiivit**
+
+Olette *Aamunkoin* miehistöä ja kapinallisia, jotka pyörittävät vuotuisen juhlaillallisen keittiötä ja serviisiä itse. Mukana voi olla sekä palaavia hahmoja että uusia tulokkaita. Jokaisella on salin pöydissä yksi itselleen tärkeä ihminen Pesän vanhan tavan mukaisesti.
+
+Esimerkkejä motiiveista:
+
+* **Neuvottelupöydän pitäminen kasassa:** Tiedät, että salissa istuva Kapinan neuvottelija tarvitsee aikaa saadakseen puolueen kolme siipeä repeämään irti toisistaan. Jokainen täydellinen kattaus ostaa hänelle lisää minuutteja.
+* **Oman läheisen ilta:** Pesän tapa antoi sinulle harvinaisen tilaisuuden kutsua perheenjäsenesi tai läheisen ystäväsi lämpimän juhlapöydän ääreen. Haluat tarjota hänelle elämänsä aterian ja pitää hänet turvassa.
+* **Pakkomielteinen ammattiylpeys:** Vaikka illallinen on osa kapinan operaatiota, kieltäydyt päästämästä käsistäsi keskinkertaista lautasta. Jokainen pata, kastike ja kaato menee pöytään virheettömänä, maksoi mitä maksoi.
+* **Vanhan tulisijan kunnioitus:** Olet oppinut kunnioittamaan Pesän vaativaa keittiöperinnettä ja tiedät, miten kalliisti kotilämmöstä maksetaan. Et anna yhdenkään puolueen sisäisen riidan häpäistä tätä uunia.
+* **Todistamisen tarve:** Koko kortteli tietää, millainen rima tämän talon vuotuisessa juhlassa on. Haluat todistaa sekä itsellesi että muille pystyväsi siihen ilman armoa.
+
+#### **Taidot**
+
+* **Keittiömestari:** Johdat kuumaa linjastoa huutamatta ja pidät usean ruokalajin aikataulun kasassa. Tiedät yhdellä nuuhkaisulla, milloin kastike leikkaa tai pata palaa pohjaan.
+* **Lihapatojen taitaja:** Hallitset Pesän perinteiset padanpohjat, juuresten käsittelyn ja hitaan haudutuksen. Paistat maistuvan aterian vaikka puuttuvilla raaka-aineilla ja vieraalla liedellä.
+* **Tulisijan tuntija:** Tunnet Pesän vanhojen tiiliuunien vedon, arinan lämmön ja puoliksi tieteen, puoliksi rituaalien keittiöperinteen. Havaitset uunin äänestä ja savun hajusta, milloin tuli on kohdillaan ja milloin jokin menee pieleen.
+* **Maustemestari:** Tunnet Pesän maustesekoitukset, uutteet ja kellarin säilykkeet tarkalleen gramman päälle. Pelastat leikanneen liemen ja tasapainotat suolan, lämmön ja hapon ilman mittalaseja.
+* **Salinvastaava:** Luet ruokapöydän ilmapiiriä ja pidät tarjoilun rytmin niin sujuvana, etteivät neuvottelijat huomaa keittiön kaaosta. Vieras näkee vain täyden lasin ja lämpimän hymyn.
+* **Juomamestari:** Tunnet Kynnyksen tisleet, maustetut viinit ja tarkkuuden, jolla oikea kaato pitää kireimmätkin neuvottelijat tuoleissaan ja puheliaana. Erotat halvan korvikkeen aidosta pullosta ennen korkin avaamista.
+* **Linjastokokki:** Liikut ahtaassa keittiössä polttamatta käsiäsi ja paikkaat tovereiden virheet lennosta. Kuumuus, savu ja yllättävät keskeytykset eivät katkaise rytmiäsi.
+* **Sukukronikoitsija:** Tunnet Pesän vanhat suvut, verivalat ja sukupolvien takaiset kaunat. Tiedät täsmälleen, ketkä salin vieraista kannattaa pitää kaukana toisistaan ja kenen ylpeys on herkimmillään.
+* **Talonmies:** Tunnet vanhojen tiilitalojen sähkötaulut, rasvakaivot, kaasulinjat ja vuotavat ilmanvaihtokanavat. Korjaat hajoavan koneiston jakoavaimella ennen kuin sali huomaa mitään.
+* **Raaka-ainehankkija:** Tunnet Pesän kellarivarastot, takakujien tukkurit ja korotetun junalinjan salakuljettajat. Kun pääraaka-aine katoaa kesken illan, löydät korvaavan kymmenessä minuutissa.
+* **Tiskilinjan raivaaja:** Siivoat rikotut astiat, verijäljet ja palaneet kattilat näkymättömiin hetkessä. Pidät kaaoksen poissa salin silmistä ja heilurioven takana.
+* **Korttelin silmät:** Tunnet naapuruston juorut, perhemajatalojen emännät ja ulkokehän kiskovaunut. Huomaat kutsumattoman tarkkailijan jo ennen kuin tämä astuu sisäpihalle.
+* **Pöytäetiketin tuntija:** Hallitset Tuhkan puolueen perinteet, istumajärjestyksen ja vieraanvaraisuuden kirjoittamattomat lait. Näet heti, milloin kohteliaisuus on todellisuudessa loukkaus tai syy marssia ulos.
+* **Pajaseppä:** Hallitset Pesän ulkokehän valimoiden käsityötaidot, vanhat lukot ja raskaat työkalut. Saat jumittuneen uuninluukun auki ja taot tarvittaessa varaosan romusta.
+* **Korttelivälskäri:** Hoidat palovammat, veitsenhaavat ja äkilliset sairauskohtaukset keittiön liinavaatteilla ja maustekaapin varoilla. Pidät uupuneen tiimin jalkeilla läpi pitkän illan.
+* **Tunnelman hallitsija:** Aistit huoneen kireyden ja pidät keskustelun käynnissä, kun kiusallinen hiljaisuus uhkaa laskeutua. Viet huomion pois keittiön myöhästymisestä sekunnissa.
+* **Läheisten suojelija:** Luet omien ihmisten pelkoa ja johdatat sivulliset turvaan herättämättä huomiota. Kun sali räjähtää, tiedät valmiiksi nopeimman uloskäynnin kohti ketjusiltoja.
+
+#### **Tarvikkeet**
+
+* **Sisäinen ääni -kommunikaatioimplantti:** Pitää äänettömän yhteyden auki keittiön, salin ja kellarivarastojen välillä, vaikka heiluriovi pysyisi kiinni.
+* **Keittiön ja salin kalusto:** Esiliinat, kokkiveitset, juhla-asut ja illallisen perusraaka-aineet kolmeen kattaukseen.
+
+### Tiedot
+
+#### Pelaajat
+
+* Mänzy
+* Aura N
+* Tuomas H
+
+#### Sessiot
+
+* #01 Sessio 1 (10.12.2026) — Pelattu
+* #02 Sessio 2 (14.12.2026) — Seuraava
+
+#### Sijainti
+
+[Pesä, Kynnyksen 8. asema](/world/kynnys/08-pesa)
+
+### Mekaaniset Lisäykset
+
+Illallisen vaatimustaso on armoton, ja kaikki kolme kattausta pelataan yhtenä keskeytymättömänä palveluvuorona ilman lepoa. Kulutetut Keho-, Mieli- ja Terä-kestot sekä poltetut Sisunopat eivät palaudu kattauksien välissä.
+
+* **Keston poltto:** Voit polttaa Kestoa (Keho, Mieli tai Terä tilanteen mukaan) joko nostaaksesi heittämäsi nopan tulosta **+1 jokaista poltettua Kestopistettä kohden** tai maksamalla **3 Kestoa** heittääksesi valitsemasi akselin nopat **uudelleen**.
+* **Sisunopan poltto:** Voit kuluttaa yhden **Sisunopan** joko heittääksesi valitsemasi akselin nopat **uudelleen** tai heittääksesi kyseisen Sisunopan ja lisätäksesi sen silmäluvun suoraan yhteen noppaan.
+* **Tuplarooli heiluriovella:** Jos toimit samassa tilanteessa heilurioven molemmin puolin (hoidat sekä keittiön kriisiä että salin pöytää), kahden roolin välillä juokseminen maksaa **1 Kestoa** valitusta kategoriasta.
+
+#### **Läheinen pöydässä**
+
+Jokainen nimeää pelin alussa yhden hahmolle erittäin tärkeän henkilön kuten sukulaisen, vanhan ystävän tai suojatin. Tuhkan puolue on kutsunut hänet Pesän tavan mukaisesti salin kunniavieraaksi henkilökunnan perheeksi, eikä hän tiedä kapinan operaatiosta. Jos ilta riistäytyy käsistä, hän on samassa huoneessa kaiken keskellä.
+
+### Sessio #01 — Sessio 1
+
+**Pelattu** — torstaina 10. joulukuuta 2026
+
+#### Pelinjohtajan kertaus
+
+##### **Prologi: Taistelu Pesän yhteiskeittiössä**
+
+Jaettu uni heittää kolmikon keskelle Suuren sodan aikaista Pesän vanhaa ravintolaa ja yhteiskeittiötä. Valkoisiin kevyisiin kaupunkimaastopanssareihin pukeutuneet kapinasotilaat **Taro** (Auguste), **Kallio** (Gabbro) ja **Vira** (Mile) yrittävät evakuoida viisi siviiliä kellariluukun kautta turvaan raskaasti panssaroitujen vihollissotilaiden ja leijuvan taisteludroonin vyöryessä pääovelta ja takaovelta sisään.
+
+Taro ottaa suojan kaadetun pitopöydän takaa ja tukkii pääoven tulituksellaan samalla, kun Vira kiilaa takaovea painavalla ruokatynnyrillä ja ampuu hyökkääjiä pistoolillaan. Kallio hitsaa kellariluukkua auki tulituksen keskellä. Toisella kierroksella Taron suojatuli pysäyttää etuoven lisävahvistukset ja vaurioittaa läpi tunkeutuvaa raskasta droonia kriittisesti, kun Kallio saa viimein kellariluukun auki ja kaikki viisi siviiliä ehtivät pakoon. Uni päättyy droonin avatessa minigun-tulensa savun täyttämään ravintolaan.
+
+##### **Aamuvuoro ja kahden Pyhimyksen varoitus**
+
+Valosyklin 13 rotaation 4 harmaana, viimaisena aamuna klo 9.30 **Auguste** (*Aamunkoin* kokenut pääkokki, harmaaihoinen Louhoksen kasvatti), **Gabbro** (Verson Mudasta paennut melankolinen, treenattu apulainen kertakäyttömyssyssään ja essussaan) sekä **Mile** (Kryptan luostarista tuttu vanha, luurankomainen munkki ja leipuri) saapuvat Keskusaukion perhemajatalon keittiöön.
+
+Kun kaikki kolme ovat samassa tilassa, he tunnistavat toisensa unesta ja huomaavat majatalon pohjapiirroksen vastaavan täsmälleen unen sotatannerta. Samalla *Sisäinen ääni* -implanttien eteen lävähtää kirkas sininen ruutu ja kaksi ennen näkemätöntä varoitusta peräkkäin (*"Arkkitehtuuri reagoi"*): **Vaara 1: Forma** ja **Kriittinen vaara 12: Primus** (*"Kaikki yhteydenpito lopetetaan"*). Varoitusten kadottua ulkopuoliset yhteydet katkeavat kokonaan; implantit toimivat enää vain ravintolan sisällä.
+
+##### **Kuukausi aiemmin: Sopimus, kokeet ja vesisekvenssi**
+
+Takaumissa palataan kuukausi taaksepäin, jolloin Kapinan agentti **Riitasointu** esittelee kolmikon majatalon legendaariselle, vanhan velkansa vuoksi vielä kerran keittiönsä avaavalle keittiömestarille, **Poissaolevalle Isähahmolle**. Riitasoinnun tavoite on selvä: Tuhkan puolueen osafaktiot on saatava pysymään neuvottelupöydässä riittävän pitkään, jotta ne ehtivät säröytyä keskenään.
+
+Ensimmäisen viikon kokeessa Isähahmo vaatii jokaiselta oman bravuuri-annoksen:
+
+* **Auguste** valmistaa täydelliset tuhkajuurella täytetyt tortellinit kirkkaassa luuliemessä, mikä vakuuttaa erityisesti Gabbron.
+* **Gabbro** paistaa munakkaan, joka maistuu hyvältä mutta jää kuivaksi ja kauhean näköiseksi.
+* **Mile** kaivaa esiin ihmisen sormiluista tehdyn rasiansa, herättää Cenin antaman kuivatun juuren henkiin ja leipoo seuraavana päivänä teknisesti virheettömän ja kauniin Kivisaarten ruisleivän.
+
+Treeniviikkojen kuluessa keittiön viat ja kova kuri käyvät selviksi. Gabbro havaitsee tiskikoneen polttavan relettään puolen minuutin jälkeen, ja ensimmäisessä yhteisharjoituksessa ruoka jää liian kuivaksi, koska uunin vesiputken kosteusventtiili on liian pienellä. Kun Gabbro mainitsee teenkeittotaustansa, Isähahmo ottaa hänet silmätikukseen ja määrää hänelle keittiön työläimmän, näennäisesti täysin turhan rutiinin: **uunin vesisekvenssin**, jossa vettä keitetään ja viilennetään tarkkoihin lämpötiloihin vain kaadettavaksi lopuksi kujalle. Mile näyttää pystyvänsä sekvenssiin luostarirutiinillaan vaivatta ja Isähahmo hymyilee tähän ensimmäistä kertaa silmillään, mutta pitää Milen leivässä ja nakittaa vedenkeittämisen Gabbrolle.
+
+Eräänä iltana sulkemaan jäänyt Auguste kohtaa ulko-ovella kaksi kukkakaalikorvaista korstoa ja Heimolais-naisen, jotka tulevat perimään **Emäntä Käärmeenpesän** korkoja Poissaolevan Isähahmon veloista. Auguste lukitsee oven ja käännyttää perijät pois, mutta velkojen maksamiseksi Isähahmo joutuu myymään keittiön taikinakoneen, minkä vuoksi Mile joutuu vaivaamaan juhlaillallisen leivät käsin.
+
+##### **Tuhkan puolueen kutsuvieraat: Kaksi äitiä ja tytär**
+
+Kuukauden aikana jokainen saa tiedon Tuhkan puolueen kutsumasta henkilökohtaisesta kunniavieraastaan:
+
+* **Gabbro ja Raakel:** Treenistä uupuneena kotiin palaava Gabbro löytää Tuhkan puolueen avatun kutsukirjeen pöydältä ja äitinsä **Raakelin** tyhjän viinilasin ääreltä. Verson Mudassa omaa teeputiikkia pyörittänyt, nyt Pesällä apulaisteenkeittäjänä työskentelevä Raakel luuli Gabbron olevan varastomiehenä ja purkaa katkeruutensa poikaansa: *"Miksi ne eivät pyytäneet minua? Minä olin paljon parempi kuin sinä."*
+* **Mile ja äiti:** Kujalla kuumaa vettä kaatamassa oleva vanha, luurankomainen Mile törmää hienosti pukeutuneeseen, parikymppiseltä näyttävään naiseen, jonka pehmeän ja hoivaavan äänen hän tunnistaa vuosikymmenten takaa äidikseen. Nuorennushoidoista tai varakehosta nauttiva äiti silittää hämmästyneen Milen kasvoja, ehdottaa tälle uuden kehon hankkimista eikä edes tiennyt poikansa viettäneen elämänsä luostarissa.
+* **Auguste ja Leta:** Kokin 15 vuotta sitten vieraantunut tytär **Leta** soittaa Katedraalilta. Lyhyen ja vaivaantuneen puhelun jälkeen Auguste etsii tyttärensä sometilin ja huomaa tämän kasvaneen aikuiseksi Ekklesian vaikuttajaksi Pyhän Tragedian lapsiin viittaavine meikkeineen ja tatuointeineen. Samalla Auguste huomaa Letan alkaneen seurata häntä, ja ohittaa tylysti Milen oman, ruumiinavauksia ja leivontaa esittelevän tilin lähettämän seurantapyynnön.
+
+##### **Poissaoleva Isähahmo katoaa ja Primus astuu saliin**
+
+Nykyhetkessä kello lyö kymmenen ja päivän vuorokello käynnistyy. **Poissaoleva Isähahmo** ei saavu paikalle koko aamuna. Gabbro huomaa uunin kosteusventtiilin palanneen täsmälleen kolmen viikon takaiseen asentoonsa ja säätää sen uudelleen; myöhemmin uunia harjatessaan hän kuulee tiiliuunin murisevan ja tuhkaluukusta nousevan sihinää.
+
+Heti aamulla salin ovikello kilahtaa kahdeksan tuntia ennen avaamista. Sisään astuu purppuraiseen iltapukuun pukeutunut, kruunupäinen ja täysin kasvoton nainen, jonka nauru helisee kristallikruunujen lailla. Pöytäkarttaan on ilmestynyt varaus *"Primus, +1"*, alkaen heti. Hämmentynyt Gabbro ohjaa **"Rouva" Primuksen** syrjäiseen pöytään, ja samalla koko salin etuosa muuttuu vitivalkoiseksi, kristallikruunuiseksi valtaistuinsaliksi. Mile hauduttaa ensimmäisen teen liian kuumalla vedellä kitkeräksi; Primus maistaa sitä ja toteaa Gabbrolle tyynesti: *"Äitisi olisi varmasti tehnyt parempaa."* Gabbro huomaa Primuksen teekupin ja tislelasin täyttävän itseään tasaisesti päivän aikana itsekseen.
+
+Klo 11.30 takaovelle saapuu raaka-ainekuorma ilman jälkiruoan kermaa, eikä uutta toimitusta ole tulossa kiireisen juhlapäivän vuoksi. Auguste ei hätkähdä vaan alkaa suunnitella kerman korvaamista voilla ja maidolla.
+
+##### **Kadonneet piirteet, Letan vierailu ja käytäväksi suoristuva ravintola**
+
+Valmistelujen edetessä todellisuus alkaa murtua hiljaisesti. Jokaiselta paikallaolijalta pyyhkiytyy yksi häntä määrittävä piirre pois: **Milen** leppoisa itseksensä hykertely vaihtuu tiuskivaksi jupinaksi, **Augusten** käsivarsien kokkitatuoinnit katoavat jäljettömiin ja **Gabbron** perusluottamus äitiinsä hälvenee. Heti perään Raakel soittaakin Gabbrolle ja ilmoittaa aikovansa tuoda Gabbron sedän illalliselle "deittinä", ja puhelussa sedälle selviää tämän olevan jo sukkulalla matkalla asemalle. Auguste muistuttaa keittiöoven vieressä olevasta pesäpallomailasta, ja samalla kolmikolle valkenee hyytävä ajatus siitä, miksi Tuhkan puolue kutsui heidän läheisensä saliin: panttivangeiksi.
+
+Ison preppivaiheen aikana kolmikko polttaa hermojaan ja jaksamistaan pitääkseen laadun ja aikataulun kasassa. Todellisuus pyrkii nollaamaan uudet kokeilut takaisin lähtötilaan, mutta Mile onnistuu luostarikokemuksellaan pitämään työn vakaana ohjeistamalla toverinsa noudattamaan tarkasti tuttuja rutiineja. Kesken kiireen **Leta** soittaa Augustelle ja ilmestyy pian etuajassa ravintolaan pop-punk-tyylissään, kallo- ja kristallikyynelnaamio-tatuoinnit ihossaan. Hän huomaa heti tyhjän kohdan Augusten kädessä kohdassa jossa Letalla on kopio isänsä nyt puuttuvasta tatuonnista. Antamatta tämän pysäyttää, Leta nappaa selfien isänsä ja luulusikan fanille lahjoittavan Milen kanssa, ja siirtyy salin puolelle flirttailemaan Gabbron kanssa ja kiillottamaan juomalaseja.
+
+Klo 16.30 Auguste valmistaa kolmikolle vuororuokailuksi upeat juustolla kuorrutetut tuhkajuurileivät ja juurestikut. Heti aterian päätyttyä kolmikko huomaa koko ravintolan pohjapiirroksen muuttuneen: kaikki mutkat ja käännökset ovat kadonneet, ja keittiön työpisteet, salin pöydät sekä kellarin käytävä muodostavat nyt yhden pitkän, viivasuoran putken ovelta ovelle.
+
+##### **Vesisekvenssi, Forma ja ovien avautuminen**
+
+Klo 17.15 **Mile** aloittaa ensimmäisen vesisekvenssin sivuliedellä väkisin huolimatta Augusten väitteestä, että koko rutiini on pelkkää turhaa simputusta. Hieman ennen kuutta ovelle ilmestyy Primuksen seuralainen: leijuva, kädetön, jalaton ja kasvoton mannekiinimainen **Forma** purppuraisessa huivissa. Gabbro ohjaa Forman Primuksen pöytään.
+
+Auguste laskeutuu suoraan jatkuvaa kellarikäytävää hakemaan tislepullon, kaataa ensin itselleen pienen hermoja tasaavan ryypyn ja valmistaa Formalle kukallisen teen. Gabbro käyttää aikaansaamaansa sormenjälkeä tislelasissa syynä vaihtaa se täyteen, mutta hän havaitsee keittiön puolella sormenjäljen kadonneen lasista itsestään. Kello lyö tasan 18.00, kutsuvieraat odottavat oven takana, ja kolmikko avaa ovet illan serviisiin.
+
+#### Pelaajien kertaukset
+
+Pelaajat eivät ole vielä kirjoittaneet kertauksia.
+
+### Sessio #02 — Sessio 2
+
+**Seuraava** — maanantaina 14. joulukuuta 2026

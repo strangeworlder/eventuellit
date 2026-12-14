@@ -170,3 +170,118 @@ Jaetaan tai annetaan pelaajien valita heti hahmonluonnin / alun yhteydessä (3 h
 1. [01-unisotilaat.pdf](file:///c:/Users/petri.leinonen/eventuellit/metadata/jakso-13/handouts/pdf/01-unisotilaat.pdf): 4 leikattavaa unisotilaskorttia Pesän yhteiskeittiön viimeiseen taisteluun (3 pelaajalle + 1 varakortti).
 2. [02-henkilokohtaiset-vieraat.pdf](file:///c:/Users/petri.leinonen/eventuellit/metadata/jakso-13/handouts/pdf/02-henkilokohtaiset-vieraat.pdf): 5 leikattavaa "Henkilökohtainen vieras" -draamakorttia pelin alkuun (Tuhkan puolueen kutsumat kunniavieraat).
 3. [03-tulisijan-ilta-menu.pdf](file:///c:/Users/petri.leinonen/eventuellit/metadata/jakso-13/handouts/pdf/03-tulisijan-ilta-menu.pdf): Kaksipuolinen diegeettinen arkki: sivu 1 on *Tulisijan ilta* -juhlamenu ja salin kutsujärjestys, sivu 2 on keittiöseinän pysyvä preppi- ja vesisekvenssiohje (tekniikka ja talon rajat ilman Hiilinen-spoileria).
+4. [04-pj-sessio-2.pdf](file:///c:/Users/petri.leinonen/eventuellit/metadata/jakso-13/handouts/pdf/04-pj-sessio-2.pdf): PJ:n 3-sivuinen pääkooste, ajosuunnitelma ja serviisin akselit Sessioon 2 (14.12.2026).
+5. [05-salin-esittelyprotokolla.pdf](file:///c:/Users/petri.leinonen/eventuellit/metadata/jakso-13/handouts/pdf/05-salin-esittelyprotokolla.pdf): Gabbron (salimestarin) virallinen 1-sivuinen protokolla-arkki seurueiden (neuvottelijat, pyhimykset ja kunniavieraat virallisilla petrinimillään) esittelyyn klo 18:00.
+
+
+---
+
+## 9. Päivitetty tilanne Sessioon 2 (14.12.2026)
+
+Sessio 1 päättyi tasan klo **18:00**, kun preppi ja vuororuokailu on saatu maaliin, ensimmäinen vesisekvenssi on käynnissä sivuliedellä ja vieraat odottavat oven takana. Koko **3 kattauksen varsinainen serviisi** pelataan Sessiossa 2.
+
+### 9A. Pelaajahahmot ja nykytila (`metadata/Hahmot.md`)
+
+| Hahmo (Pelaaja) | Rooli & Kestot / Sisu | Kadotettu piirre (Primus #3) | Aktiiviset koukut & draama Sessiossa 2 |
+| :--- | :--- | :--- | :--- |
+| **Auguste** (Tuomas H · Sotilas) | *Aamunkoin* pääkokki (entinen sotilas & salamurhaaja). Keho `9/10`, Mieli `8/8`, Terä `8/10`, Sisu `3×n8`. *Keittiömestari, Raaka-ainehankkija.* | **Kokkitatuoinnit** (käsivarressa tyhjä kohta, jonka Leta jo huomasi). | Johtaa keittiötä aggressiivisesti Isähahmon puuttuessa. Pitää vesisekvenssiä turhana simputuksena. Tytär **Leta** on jo salissa (Ekklesia/Pyhän Tragedian lapset -vaikuttaja). Vastustaa kerman puutetta korvaamalla sen voilla + maidolla. Käännytti aiemmin **Emäntä Käärmeenpesän** velkaperijät ovelta! |
+| **Gabbro** (Mänzy · Sotilas) | Melankolinen apulainen & salin hoitaja (Verson Mudan pakolainen). Keho `9/12`, Mieli `6/8`, Terä `8/8`, Sisu `2×n8` (1 käytetty). *Talonmies, Tiskilinjan raivaaja.* | **"Äitiin voi aina luottaa" -asenne** (epäilee äidin pilaavan illan). | Hoitaa salia ja tiskikonetta (jonka rele palaa 30 s välein). Keskustelee murisevalle uunille. Äiti **Raakel** (katkera ex-teeputiikin omistaja) saapuu ja yrittää tuoda **Gabbron sedän** kuokkavieraaksi "deittinä" (setä on jo saapumassa sukkulalla; keittiöoven vieressä on pesäpallomaila!). Rouva Primus ivaili hänen teestään (*"Äitisi olisi tehnyt parempaa"*). |
+| **Mile** (Aura N · Ekspertti) | Vanha luurankomainen munkki & leipuri (*Kapinallinen*-jaksosta). Keho `8/8`, Mieli `12/12`, Terä `10/10`, Sisu `4×n6`. *Nukutusyrttien tuntija, Luuveistäjä, Hautalaivuri, Maustemestari, Leivonta.* | **Leppoisuus** (hekottelu vaihtui tiuskivaan jupinaan). | Vaivaa Kivisaarten ruisleivät käsin (Cenin juuri sormiluisessa rasiassa; taikinakone myytiin velkoihin). Aloitti **1. vesisekvenssin** klo 17:15 väkisin. Nuori, hienoihin vaatteisiin pukeutunut **äiti** saapuu saliin (ei tiennyt luostarivuosista, haluaa ostaa Milelle uuden kehon). Leta fanittaa Milen ruumiinavaus/leivontatiliä ja sai häneltä luulusikan. |
+
+### 9B. Avoinna olevat keittiön ja salin aikapommit klo 18:00
+1. **Poissaoleva Isähahmo:** Ei ilmestynyt paikalle koko aamuna (ei salaliittoa, pelkkä 25 % käsien puute).
+2. **Emäntä Käärmeenpesän velkaperintä:** Kun Emäntä Käärmeenpesä astuu pääpöytään, hän saattaa tunnistaa Augusten mieheksi, joka lukitsi oven hänen perijöiltään (ja tietää, että tämä ravintola on hänen velallisen hallussa!).
+3. **Kerma puuttuu + myyty taikinakone + rikkoutuva tiskikone:** Jälkiruoan vaahto on rakennettava voista ja maidosta ilman vatkainta; tiskikoneen rele paukkuu kesken kattauksien; leipää joudutaan vaivaamaan käsin.
+4. **Hiilinen = suora hinta vesisekvenssin epäonnistumisesta:** Uuni on jo murissut ja sihissyt hajuttomasti Gabbron harjatessa sitä. Mile aloitti 1. vesisekvenssin klo 17:15, mutta **Auguste aikoo skipata seuraavat vesisekvenssit** kiireen kasvaessa. **Hiilistä ei pakoteta esiin:** jos pelaajat onnistuvat joka vesisekvenssissä pilkulleen, Hiilinen pysyy arinan alla. Jos sekvenssi epäonnistuu, hosutaan tai skipataan, Hiilinen nousee esiin hintana (tuhkaluukku auki, uuni hylkii Tuhkajuurta, kipinöivä musta olento keittiössä, vaatii kliinisen *Rare Exports* -henkisen rauhoituksen ennen kuin uuni taas toimii).
+5. **Kolme henkilökohtaista vierasta (+ kuokkavieras-setä) ja heidän petrinimensä (kun ulkopuolinen puhuu heistä):**
+   * **Leta (*Intohimon roihu*)** on jo sisällä salissa kiillottamassa laseja (Ekklesia/Pyhän Tragedian lapset -vaikuttaja, huomasi jo Augusten kadonneen tatuoinnin, striimaa iltaa ja **yrittää avoimesti iskeä Gabbroa** Augusten silmien edessä!).
+   * **Raakel (*Nalkuttava marttyyri*)** saapuu ovesta katkerana ja tuo **Gabbron sedän** mukanaan ilman kutsua (+1, vaikka ruokaa on laskettu tarkalleen vieraille).
+   * **Milen nuori äiti (*Sinivihreä puuma*)** saapuu loisteliaasti pukeutuneena, loukkaantuu Milen luostari- ja ruumiinavauspuheista ja yrittää järjestää vanhan poikansa "korjattavaksi" uuteen kehoon.
+6. **Pääpöytä (`Särökello 0 -> 6`, `Kärsivällisyys 4 -> 0`):** **Keltahiuksinen Lurjus** (Muotinvalajat), **Emäntä Käärmeenpesä** (Heimolaiset), **Selkäänpuukottaja** (Erottajat) ja **Sovittelija Riitasointu** (Kapina) astuvat sisään klo 18:00.
+
+### 9C. Pyhimykset Sessiossa 2: Primus (`5 -> 12`) & Forma (`6`)
+* **Ydinperiaate (pelaajien toive):** Pidä **hahmojen keittiö- ja perhedraama pääosassa** ja Pyhimys/kapinadraama vahvana taustakankaana, joka ruokkii ja terävöittää henkilökohtaista draamaa! Salissa **ei** ole räiskintätaistelua: Pesän aseeton vieraanvaraisuuslaki pysyy, ja loppuratkaisu on **puhtaasti sosiaalinen romahdus** (pääpöydän siivet nöyryyttävät toisensa julkisesti Letan striimatessa, ja varsinainen kliimaksi on keittiön, perheiden, Hiilisen ja Primuksen selättäminen).
+* **Forma (nyt tasolla 6):** Jää käytännössä Primuksen varjoon, koska Primus tekee kaiken saman vahvemmin.
+* **Primus (nyt tasolla 5 = Kustodin suoristettu putki):** Ulkopuolinen *Sisäinen ääni* on yhä poikki. **Älä koskaan nimeä efektien pyhimyksiä pelaajille ääneen!**
+  * **Taso 6 (Orator):** Vaikuttaa siihen, millaisia keskusteluja salissa voidaan käydä (esim. puhe lukittuu kohteliaisiin muotteihin tai tiettyihin keskusteluraiteisiin sekä pääpöydässä että perhepöydässä).
+  * **Taso 7 (Lamenta):** Primus kaappaa **neuvottelujen** (ei keittiön!) keskeisen narratiivin **narsistisesti itseensä**. Kaikki Verson ja Pöydän tragediat kääntyvät pyörimään sen ympärille, kuinka huonosti Rouva Primusta on kohdeltu, ja neuvottelijat alkavat syyttää toisiaan hänen loukkaamisestaan.
+  * **Taso 8 (Aksios):** Primukseen ja neuvotteluihin liittyvät todennäköisyydet menevät binäärisiksi (`0 % / 100 %`).
+  * **Taso 9 (Kronos - ISKEE PELAAJAHAHMOIHIN!):** **Flashbackit ja nykyhetken todellisuus sekoittuvat yhdeksi!** Treeniviikkojen huuto, Poissaoleva Isähahmo tai menneet perhemuistot (Augusten lähtö Letan luota, Gabbron elämä Mudassa, Milen luostari) vuotavat kesken serviisin suoraan keittiöön ja saliin.
+  * **Taso 10 (Astra - ISKEE FLASHBACKEIHIN JA SALAISUUKSIIN!):** **Kaikki salaisuudet katoavat!** Augusten salamurhaajatausta ("reissut"), Sovittelija Riitasoinnun todellinen kapinarooli, Gabbron valheet äidille, Milen luurasia ja äidin hylkäys sekä flashbackien kätketyt hetket paljastuvat avoimesti.
+  * **Taso 11 (Logos):** Primus voi sanella asioita suoraan todeksi.
+  * **Taso 12 (Primus):** Jos kello yltää tänne asti, katsotaan pöydässä mihin kulminaatio johtaa.
+
+### 9D. Kolmen kattauksen ajosuunnitelma (Sessio 2)
+
+1. **Kattaus I (~18:00-19:00) - Alkuruoka (Kirkas tuhkajuuriliemi & arinaleipä):**
+   * *Ovet aukeavat:* Pääpöytä + kunniavieraat saapuvat. **Raakel** tuo **Gabbron sedän** mukanaan ilman kutsua (paikka ja annokset tiukilla; pesäpallomaila oven pielessä). **Emäntä Käärmeenpesä** kyselee Poissaolevan Isähahmon perään ja tunnistaa Augusten velkaperintäillalta.
+   * *Keittiö:* Milen klo 17:15 aloittama 1. vesisekvenssi loppuun, käsin vaivatun Kivisaarten ruisleivän paisto, tiskikoneen rele alkaa paukkua.
+   * *Sali & Primus (`5 -> 6`):* **Orator** alkaa ohjailla salin keskusteluraiteita. Riitasointu aloittaa hitaan kiilan (`Särö 2/6`).
+2. **Kattaus II (~19:05-20:00) - Pääruoka (Pesän juhlapata & paahdettu tuhkajuuri) - *Fishes*-räjähdys:**
+   * *Kunniavieraiden pöytä räjähtää:* **Raakel ja setä** riitelevät ääneen (ja Raakel yrittää tulla pätemään keittiöön); **Milen nuori äiti** loukkaantuu Milen luostari- ja ruumiinavauspuheista ja yrittää järjestää Milen "korjattavaksi" uuteen kehoon; **Leta yrittää avoimesti iskeä Gabbroa** Augusten silmien edessä ja striimaa koko sotkua suorana verkkoon!
+   * *Keittiö & Hiilinen:* **2. vesisekvenssi** osuu keskelle pahinta ruuhkaa. Jos Auguste pakottaa sen skipattavaksi tai sekvenssi epäonnistuu -> **Hiilinen nousee esiin hintana!** Hoitamattomat viat jakautuvat kahdeksi (*Gremlins*).
+   * *Pääpöytä & Primus (`6 -> 7 -> 8`):* **Lamenta** (taso 7) saa Primuksen kaappaamaan neuvottelujen narratiivin narsistisesti itseensä; **Aksios** (taso 8) vie neuvottelut `0 % / 100 %` -jyrkänteelle. Riitasointu käyttää kaaosta hyväkseen (`Särö 4/6`).
+3. **Välikohtaus (~20:00-20:05) - Heilurioven toisella puolella:**
+   * Ennen jälkiruokaa pelaajat saavat lyhyen ikkunan tulla **heilurioven toiselle puolelle** puhumaan perheenjäsenten kanssa tai keräämään tietoa salista. **Jokainen akselille asetettu noppa maksaa `1 Keston`** (syö suoraan jälkiruoan resursseja!). Omat akselit Letalle, Raakelille, Milen äidille ja vapaalle tiedonkeruulle (ks. 9E).
+4. **Kattaus III (~20:05-21:00) - Jälkiruoka ja maljat (Juurikakku & tuhkatisle) - Sosiaalinen romahdus:**
+   * *Keittiö:* **Puuttuva kerma** on korvattava voilla ja maidolla ilman vatkainta; 3. vesisekvenssi (tai taistelu villiintyneen Hiilisen kanssa). Kestot ja Sisunopat ovat pohjassa!
+   * *Primus (`9 -> 10 -> 11`):* **Kronos** (taso 9) sekoittaa flashbackit ja serviisin yhdeksi; **Astra** (taso 10) pyyhkii kaikki salaisuudet pois (Augusten salamurhaajamenneisyys, Riitasoinnun juoni, perhesalaisuudet).
+   * *Kliimaksi (ei taistelua salissa):* Pesän aseeton vieraanvaraisuuslaki pysyy, mutta pääpöydän kolme siipeä nöyryyttävät toisensa julkisesti peruuttamattomaan välirikkoon (`Särö 6/6`) Letan striimatessa. Viimeinen täydellinen lautanen myrskyn silmässä, kipeät kohtaamiset omien läheisten kanssa ja illan loppu/alasajo.
+
+### 9E. Serviisin akselit ja välikohtaus (OK 13 · 15 / 16 / 18 osumaa)
+
+Jokainen kattaus ratkaistaan yhtenä suurena **ryhmätoimintona**, jossa kolme pelaajaa jakaa yhteensä **15 noppaa (`3 × 5n20`)** kattauksen kaikille akseleille samanaikaisesti.
+* **Kaikki akselit ovat `OK 13`.**
+* **Moninkertaiset onnistumiset:** Kestoa (`+1` per Kesto) ja Sisunoppia käyttämällä yksittäisen nopan tuloksen voi nostaa `26+`:aan, jolloin **yksi noppa antaa 2 osumaa**. (Kriittiset tuplat voivat PJ:n harkinnalla antaa `+1` lisäosuman tai kompensoida toista akselia.)
+* **Ruoka-akselit ovat abstrakteja laatu- ja toteutusulottuvuuksia:** Ne eivät ole sidottuja tiettyyn hahmoon, vaan jokainen pelaaja voi jakaa niille noppia ja kuvata oman panoksensa *The Bear* -henkisenä keittiötyönä.
+* **Triage-moottori:** Vaaditut osumat kasvavat `15 -> 16 -> 18`, vaikka ryhmällä on vain `15` noppaa. Houkutus jättää "hyödytön" vesisekvenssi väliin tai polttaa Kestot pohjaan kasvaa joka kattauksessa.
+
+#### Kattaus I: Alkuruoka (8 akselia · yhteensä `15` osumaa, OK 13)
+| # | Akseli | Osumat | Fokus & seuraus vajeesta |
+| :---: | :--- | :---: | :--- |
+| 1 | **1. Vesisekvenssi** | **1** | Milen klo 17:15 aloittaman rituaalin loppuun vienti ja kaato kujalle. Vaje: **Hiilinen herää!** |
+| 2 | **Raakel ja +1** | **2** | Kuokkavieras-sedän paikka & ylimääräinen annos, Raakelin torjunta keittiöstä. Vaje: kohtaus heiluriovella / Sääntö 2 vuotaa. |
+| 3 | **Tiskikone** | **2** | 30 s releen ja sähkökuorman hallinta, puhtaat liemikulhot linjalle. Vaje: astiapula / Gremlins siirtyy Kattaus II:een. |
+| 4 | **Seurueiden hyvinvointi salin etuosassa** | **2** | Pääpöydän tunnelma, siiderikaadot ja Emäntä Käärmeenpesän velkatuijotuksen hallinta. Vaje: Kärsivällisyys `-1`. |
+| 5 | **Ruokien saaminen paikalleen ajallaan** | **2** | Kaikki kulhot, leivät ja siiderit kuumina yhtä aikaa joka pöytään. |
+| 6 | **Liemen kirkkaus** | **2** | Kuilusuolaliemi peilikirkkaana ilman rasvasilmiä tai sakkaa. |
+| 7 | **Makujen harmonia** | **2** | Tuhkajuuren kitkeryyden taittuminen, suolatasapaino, hapanleivän ja savuvoin liitto. |
+| 8 | **Savun ja uunin yhteispeli** | **2** | Tiiliuunin arinapaisto leivälle ja tuhkajuuriviipaleille ilman kitkerää palamista. |
+
+#### Kattaus II: Pääruoka (9 akselia · yhteensä `16` osumaa, OK 13)
+| # | Akseli | Osumat | Fokus & seuraus vajeesta |
+| :---: | :--- | :---: | :--- |
+| 1 | **2. Vesisekvenssi** | **2** | Täysi sekvenssi alusta loppuun keskellä pahinta ruuhkaa (tai Hiilisen rauhoitus). Vaje: **Hiilinen nousee esiin!** |
+| 2 | **Leta** | **1** | Leta yrittää avoimesti iskeä Gabbroa Augusten silmien edessä ja kuvaa salia. Vaje: skandaali vuotaa lähetykseen ja syö Mieltä. |
+| 3 | **Raakel ja +1** | **1** | Raakel ja setä riitelevät ääneen; Raakel tunkee keittiöön pätemään. Vaje: heiluriovi aukeaa kesken kiireen (Sääntö 2). |
+| 4 | **Pääpöytä** | **2** | Punaviinit, palvelu ja pöydän pito kasassa kun Primus (taso 7 Lamenta) kaappaa neuvottelut. Vaje: Kärsivällisyys `-1`. |
+| 5 | **Sulake** | **1** | Pääuunin puhallin + tiskikone + salilämmitys äärirajoilla; varasulakkeet takaeteisessä. Vaje: valot & ilmanvaihto poikki (Gremlins). |
+| 6 | **Kuuma linjasto ja ajantasaisuus** | **2** | Raskaat valurautapadat ja lämmitetyt lautaset samalla hetkellä pöytiin. |
+| 7 | **Padan ja kastikkeen syvyys** | **3** | Ylikypsän lihan mureus, tumman liemen reduktio ja kastikkeen kiilto ilman pohjaanpalamista. |
+| 8 | **Paahdon ja glaseerauksen kirkkaus** | **2** | Tuhkajuuren ja juuresten pintakaramellisointi sekä kitkeryyden täydellinen katoaminen. |
+| 9 | **Rasvan ja mausteiden tasapaino** | **2** | Pajan yrttiöljyn raikkaus, mausteet ja rasvaisen juhlapadan tasapaino. |
+
+#### Välikohtaus: Heilurioven toisella puolella (Kattaus II -> III välissä)
+Ennen jälkiruokaa pelaajat saavat lyhyen hetken tulla **heilurioven toiselle puolelle** kohtaamaan sivuhahmoja.
+* **Hinta:** **Jokainen akselille asetettu noppa maksaa `1 Keston`** (kuvaa heilurioven ylittämistä kesken vuoron ja syö suoraan Kattaus III:n kestoja). Kaikki akselit `OK 13`.
+* **Leta:**
+  * **Pettymys isäänsä:** Mahdollisuus kohdata tai lieventää Letan pettymystä kadonneeseen isään ja tyhjään tatuointikohtaan.
+  * **Ihastus:** Letan avoimen ihastuksen (Gabbro) käsittely, purkaminen tai syventäminen.
+* **Raakel:**
+  * **Nähdä hyvä poikansa tekemisissä:** Mahdollisuus murtaa Raakelin katkeruus ja saada hänet näkemään Gabbron työn ja välittämisen arvo.
+* **Milen äiti:**
+  * **Mahdollisuus keskustella:** Välittää Milen kautta/osalta viestin, että hän joutuu lähtemään heti tapahtuman loputtua (nyt tai ei koskaan).
+  * **Saada tietoa Milen nuoruudesta:** Mitä tapahtui ennen luostaria, miksi äiti on yhä nuori ja mitä perheessä oikeasti tapahtui.
+* **Vapaa tiedonkeruu:** Havainnot salista, pääpöydän tilanteesta, Riitasoinnusta, Emäntä Käärmeenpesän velkakirjasta tai Rouva Primuksen oireista.
+
+#### Kattaus III: Jälkiruoka ja maljat (8 akselia · yhteensä `18` osumaa, OK 13)
+| # | Akseli | Osumat | Fokus & seuraus vajeesta |
+| :---: | :--- | :---: | :--- |
+| 1 | **3. Vesisekvenssi** | **2** | Viimeinen vesisekvenssi (tai villiintyneen Hiilisen lopullinen kesytys). Vaje: Hiilinen riehuu uunissa. |
+| 2 | **Pääpöydän hyvinvointi** | **3** | Sovintomaljat (tuhkatisle & juomasekoitus) ja pöydän pitäminen kasassa Primus 9-10:n vyöryessä kohti Säröä 6/6. Vaje: pöytä hajoaa liian aikaisin. |
+| 3 | **Letan striimi** | **1** | Mitä salin salaisuuksista ja romahduksesta vuotaa suorana verkkoon Astra-tasolla (taso 10). |
+| 4 | **Ajantasaisuus** | **2** | Kaikki lämpimät kakut, vaahdot ja sovintomaljat ulos täsmälleen samaan aikaan myrskyn silmässä. |
+| 5 | **Makeuden ja paahdon tasapaino** | **3** | Karamellisoidun sokerikuoren ja juurikakun makeus ilman palamista tai kitkeryyttä. |
+| 6 | **Rakenne ja ilmavuus** | **3** | Korvikekerman (voi + maito ilman vatkainta) vaahto ja lämpimän kakun suutuntuma leikkaamatta. |
+| 7 | **Mausteiden ja tisleen syvyys** | **2** | Maustekakun, tammitynnyrin tuhkatisleen ja paahdetun juomasekoituksen yhteissointi. |
+| 8 | **Lämpö ja viimeistely** | **2** | Lämmin kakku, viileä vaahto ja viimeisen täydellisen lautasen kirkkaus loppuun asti. |

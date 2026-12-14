@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8">
+  <title>Jakso 13: Tulisijan ilta - Salin esittelyprotokolla</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <style>
+    @page {
+      size: A4 portrait;
+      margin: 0;
+    }
+
+    @media print {
+      body {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: #ffffff;
+      color: #1c1815;
+    }
+
+    .page {
+      width: 210mm;
+      height: 297mm;
+      background: #f7f1e3;
+      padding: 13mm 16mm;
+      display: flex;
+      flex-direction: column;
+      font-family: "Cormorant Garamond", Georgia, serif;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .frame {
+      flex: 1;
+      border: 2px solid #5c2820;
+      padding: 8.5mm 11mm;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 4mm;
+    }
+
+    .frame::before {
+      content: "";
+      position: absolute;
+      inset: 2.3mm;
+      border: 0.75px solid rgba(92, 40, 32, 0.42);
+      pointer-events: none;
+    }
+
+    .header {
+      text-align: center;
+      border-bottom: 1px solid rgba(92, 40, 32, 0.35);
+      padding-bottom: 4.5mm;
+    }
+
+    .header-top {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4mm;
+      margin-bottom: 2mm;
+    }
+
+    .kicker {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 7.4pt;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #6b3b2c;
+    }
+
+    .doc-title {
+      font-size: 25pt;
+      font-weight: 700;
+      letter-spacing: 1.6px;
+      text-transform: uppercase;
+      color: #241914;
+      line-height: 1.06;
+    }
+
+    .doc-sub {
+      font-style: italic;
+      font-size: 12pt;
+      color: #5c2820;
+      margin-top: 1.2mm;
+    }
+
+    .meta-strip {
+      display: flex;
+      justify-content: space-between;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 7.2pt;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      color: #5c2820;
+      border-bottom: 0.75px dashed rgba(92, 40, 32, 0.38);
+      padding-bottom: 2.5mm;
+    }
+
+    .speech-box {
+      background: rgba(92, 40, 32, 0.055);
+      border-left: 2.5px solid #5c2820;
+      padding: 3.2mm 4.5mm;
+      font-style: italic;
+      font-size: 11.8pt;
+      line-height: 1.42;
+      color: #241914;
+    }
+
+    .speech-label {
+      font-family: "IBM Plex Mono", monospace;
+      font-style: normal;
+      font-size: 6.8pt;
+      font-weight: 700;
+      letter-spacing: 1.3px;
+      text-transform: uppercase;
+      color: #6b3b2c;
+      display: block;
+      margin-bottom: 1mm;
+    }
+
+    .sections {
+      display: flex;
+      flex-direction: column;
+      gap: 4.5mm;
+    }
+
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      border-bottom: 1px solid rgba(92, 40, 32, 0.35);
+      padding-bottom: 1mm;
+      margin-bottom: 2.2mm;
+    }
+
+    .section-title {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 8.2pt;
+      font-weight: 700;
+      letter-spacing: 1.4px;
+      text-transform: uppercase;
+      color: #5c2820;
+    }
+
+    .section-tag {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 6.9pt;
+      color: #7c4230;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+    }
+
+    .guest-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 2.1mm;
+    }
+
+    .guest-item {
+      display: grid;
+      grid-template-columns: 56mm 1fr;
+      gap: 3mm;
+      align-items: baseline;
+      font-size: 11.4pt;
+      line-height: 1.34;
+    }
+
+    .guest-name {
+      font-weight: 700;
+      font-size: 12.4pt;
+      color: #1f1713;
+      letter-spacing: 0.2px;
+    }
+
+    .guest-role {
+      color: #3d322b;
+    }
+
+    .guest-role em {
+      color: #6b3b2c;
+    }
+
+    .saint-block {
+      background: rgba(74, 34, 62, 0.055);
+      border: 1px solid rgba(74, 34, 62, 0.34);
+      padding: 3.2mm 4.2mm;
+    }
+
+    .saint-block .section-head {
+      border-bottom-color: rgba(74, 34, 62, 0.3);
+    }
+
+    .saint-block .section-title,
+    .saint-block .section-tag {
+      color: #4a223e;
+    }
+
+    .saint-note {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 6.9pt;
+      color: #4a223e;
+      margin-top: 2mm;
+      letter-spacing: 0.3px;
+    }
+
+    .handwritten-note {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 7pt;
+      color: #8c261c;
+      margin-top: 1.6mm;
+      border-top: 0.75px dashed rgba(140, 38, 28, 0.35);
+      padding-top: 1.4mm;
+    }
+
+    .footer {
+      text-align: center;
+      font-style: italic;
+      font-size: 10pt;
+      color: #5a463a;
+      border-top: 0.75px solid rgba(92, 40, 32, 0.28);
+      padding-top: 3mm;
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <div class="frame">
+      <div class="header">
+        <div class="header-top">
+          <svg width="32" height="32" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="32" cy="32" r="29" stroke="#5c2820" stroke-width="1.8"/>
+            <circle cx="32" cy="32" r="24" stroke="#5c2820" stroke-width="0.9" stroke-dasharray="3 3"/>
+            <path d="M32 14 C36 22, 43 27, 43 36 C43 42.5, 38 47, 32 47 C26 47, 21 42.5, 21 36 C21 27, 28 22, 32 14 Z" stroke="#5c2820" stroke-width="1.8" fill="rgba(92,40,32,0.1)"/>
+            <path d="M32 25 C34.5 29.5, 37 32.5, 37 36.5 C37 39.5, 34.8 42, 32 42 C29.2 42, 27 39.5, 27 36.5 C27 32.5, 29.5 29.5, 32 25 Z" fill="#5c2820"/>
+            <line x1="16" y1="50" x2="48" y2="50" stroke="#5c2820" stroke-width="1.8"/>
+          </svg>
+          <div class="kicker">Pesä · Keskusaukion perhemajatalo · Vuotuiset tulisijapidot</div>
+        </div>
+        <h1 class="doc-title">Salin esittelyprotokolla</h1>
+        <div class="doc-sub">Tulisijan ilta · Tuhkan puolueen kutsupöytä · Valosykli 13, Rotaatio 4</div>
+      </div>
+
+      <div class="meta-strip">
+        <span>Salimestari: Gabbro</span>
+        <span>Kello 18:00 · Ovien avaus</span>
+        <span>Lue ääneen ennen 1. kattausta</span>
+      </div>
+
+      <div class="speech-box">
+        <span class="speech-label">1 · Virallinen avaus</span>
+        "Arvoisat vieraat, tervetuloa Pesän keskusaukion tulisijan äärelle. Vanhan perinteen mukaisesti tänä iltana istutaan yhteen pöytään aseetta ja avoimin käsin. Ennen ensimmäisen kattauksen kantamista saliin esittelen illan seurueet protokollan vaatimassa järjestyksessä."
+      </div>
+
+      <div class="sections">
+        <div>
+          <div class="section-head">
+            <span class="section-title">I · Pääpöytä (Sovintoneuvottelu)</span>
+            <span class="section-tag">Tuhkan puolue &amp; välittäjä</span>
+          </div>
+          <ul class="guest-list">
+            <li class="guest-item">
+              <span class="guest-name">Keltahiuksinen Lurjus</span>
+              <span class="guest-role">Muotinvalajien edustaja ja puoluejohdon valtuutettu.</span>
+            </li>
+            <li class="guest-item">
+              <span class="guest-name">Emäntä Käärmeenpesä</span>
+              <span class="guest-role">Heimolaisten vanhin ja Pesän ruokaverkoston haltija.</span>
+            </li>
+            <li class="guest-item">
+              <span class="guest-name">Selkäänpuukottaja</span>
+              <span class="guest-role">Erottajien delegaatti ja tekniikkaliittojen puolestapuhuja.</span>
+            </li>
+            <li class="guest-item">
+              <span class="guest-name">Sovittelija Riitasointu</span>
+              <span class="guest-role">Neuvottelupöydän puolueeton välittäjä ja puheenjohtaja.</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="saint-block">
+          <div class="section-head">
+            <span class="section-title">II · Erityisvaraus (Valtaistuinsalin etuosa)</span>
+            <span class="section-tag">Pöytävaraus: "Primus, +1"</span>
+          </div>
+          <ul class="guest-list">
+            <li class="guest-item">
+              <span class="guest-name">Rouva Primus</span>
+              <span class="guest-role">Illan korkea-arvoinen erityisvieras, varaus voimassa päivän alusta alkaen.</span>
+            </li>
+            <li class="guest-item">
+              <span class="guest-name">Forma</span>
+              <span class="guest-role">Rouva Primuksen nimetty seuralainen erityisvarauksella.</span>
+            </li>
+          </ul>
+          <div class="saint-note">Huom. Pöydän tarjoilu pidetään moitteettomana ja keskeytyksettömänä koko illan ajan.</div>
+        </div>
+
+        <div>
+          <div class="section-head">
+            <span class="section-title">III · Kunniavieraiden pöytä</span>
+            <span class="section-tag">Tuhkan puolueen kutsumat keittiön läheiset</span>
+          </div>
+          <ul class="guest-list">
+            <li class="guest-item">
+              <span class="guest-name">Intohimon roihu</span>
+              <span class="guest-role">Pyhän Tragedian lasten äänitorvi ja lähetysvaikuttaja, <em>keittiömestari Augusten kutsuvieras</em>.</span>
+            </li>
+            <li class="guest-item">
+              <span class="guest-name">Nalkuttava marttyyri</span>
+              <span class="guest-role">Verson entinen teemestari ja nykyinen apulaisteenkeittäjä, <em>salimestari Gabbron kutsuvieras</em>.</span>
+            </li>
+            <li class="guest-item">
+              <span class="guest-name">Sinivihreä puuma</span>
+              <span class="guest-role">Arvoisa vieras ja hyväntekijä, <em>leipurimestari Milen kutsuvieras</em>.</span>
+            </li>
+          </ul>
+          <div class="handwritten-note">Lisämerkintä ovilistassa: Nalkuttava marttyyri ilmoitti tuovansa ylimääräisen seuralaisen (+1, ei alkuperäisessä kattauksessa).</div>
+        </div>
+      </div>
+
+      <div class="speech-box">
+        <span class="speech-label">2 · Päätös ja serviisin avaus</span>
+        "Tulisijan suoja ja ruokarauha levätkööt jokaisen vieraan yllä. Keittiö on valmis: ensimmäinen kattaus, kirkas tuhkajuuriliemi ja lämmin arinaleipä, tuodaan pöytiin hetken kuluttua. Hyvää tulisijan iltaa."
+      </div>
+
+      <div class="footer">
+        "Kutsuttu vieras nauttii pöydän jakamattomasta suojasta. Tulisijan äärellä syödään aseetta ja avoimin käsin."
+      </div>
+    </div>
+  </div>
+</body>
+</html>
