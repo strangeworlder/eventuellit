@@ -2635,7 +2635,7 @@ Pelaajat eivät ole vielä kirjoittaneet kertauksia.
 ---
 
 ## Tulisija
-- **Järjestys:** #13 | **Tila:** Aktiivinen
+- **Järjestys:** #13 | **Tila:** Arkistoitu
 
 **Eventuellit: Kolmastoista jakso. Vuotuinen juhlaillallinen Pesän vanhassakaupungissa**
 
@@ -2716,7 +2716,7 @@ Esimerkkejä motiiveista:
 #### Sessiot
 
 * #01 Sessio 1 (10.12.2026) — Pelattu
-* #02 Sessio 2 (14.12.2026) — Seuraava
+* #02 Sessio 2 (14.12.2026) — Pelattu
 
 #### Sijainti
 
@@ -2733,6 +2733,14 @@ Illallisen vaatimustaso on armoton, ja kaikki kolme kattausta pelataan yhtenä k
 #### **Läheinen pöydässä**
 
 Jokainen nimeää pelin alussa yhden hahmolle erittäin tärkeän henkilön kuten sukulaisen, vanhan ystävän tai suojatin. Tuhkan puolue on kutsunut hänet Pesän tavan mukaisesti salin kunniavieraaksi henkilökunnan perheeksi, eikä hän tiedä kapinan operaatiosta. Jos ilta riistäytyy käsistä, hän on samassa huoneessa kaiken keskellä.
+
+### Jakson yhteenveto
+
+*Aamunkoin* pääkokki Auguste, Verson Mudasta paennut salimestari Gabbro ja Kryptan luostarista saapunut leipurimestari Mile heräävät Pesän keskusaukion perhemajatalossa jaetun Suuren sodan taistelu-unen jälkeen ja näkevät *Sisäisessä äänessään* kaksoisvaroituksen kahdesta pyhimyksestä, Formasta ja Primuksesta, ulkopuolisten yhteyksien katketessa kokonaan. Kuukauden mittaisen treenirääkin aikana Sovittelija Riitasointu on palkannut kolmikon pitämään Tuhkan puolueen neuvottelijat pöydässä kolmen kattauksen ajan legendaarisen keittiömestarin, Poissaolevan Isähahmon, komennossa. Isähahmo opettaa ryhmälle ankaran kurin ja näennäisesti järjettömän uunin vesisekvenssin, menettää taikinakoneensa Emäntä Käärmeenpesän velkaperijöille ja katoaa juhlapäivän aamuna palaamatta koskaan. Aamulla saliin saapuu jo kahdeksan tuntia etuajassa kasvoton, kruunupäinen Primus muuttaen salin etuosan valtaistuinsaliksi, minkä jälkeen jokaiselta hahmolta pyyhkiytyy yksi keskeinen piirre, ravintolan pohjapiirros suoristuu yhdeksi viivasuoraksi putkeksi ja leijuva Forma liittyy Primuksen pöytään.
+
+Illan koittaessa ovet avautuvat Tuhkan puolueen pääpöydälle (Keltahiuksinen Lurjus, Emäntä Käärmeenpesä, Selkäänpuukottaja ja Sovittelija Riitasointu) sekä Tuhkan puolueen kutsumille henkilökunnan läheisille: Augusten tyttärelle Intohimon Roihulle, Gabbron äidille Nalkuttavalle Marttyyrille kutsumattomine seuralaisineen Plus Yksineen sekä Milen nuorennushoidoista nauttivalle äidille Sinivihreälle Puumalle. Ensimmäisessä kattauksessa tiskikone hajoaa, Mile vie vesisekvenssin maaliin ja pelastaa savuavan uunin, Auguste kirkastaa tuhkajuuriliemen ja Gabbro voittaa Selkäänpuukottajan puolelleen salin puheen lukittuessa outoihin latteuksiin. Pääruoan aikana Primus siirtyy pääpöytään kaapaten neuvottelut ympärilleen, Intohimon Roihu suutelee Gabbroa käytävällä, Mile vaihtaa kellarissa varasulakkeen ja Auguste juoksee viivasuoraa reittiä lähimarkettiin pelastamaan pilalle menneen glaseerauksen. Lyhyessä välikohtauksessa Auguste houkuttelee liekitetyillä suomarpaloilla Primuksen takaisin omaan pöytäänsä ja pehmentää välejään tyttäreensä, Gabbro korjaa tiskikoneen vuosia aiemmin menneisyydessä umpikännisen Isähahmon nenän edessä, ja Mile kohtaa äitinsä hylkäyksen 80 vuoden takaisella kujalla Augusten todistaessa näyn sivusta Primuksen rinnalla.
+
+Jälkiruoassa uupunut kolmikko puristaa viimeiset voimansa pinkkiin juurikakkuun, korvikekermaan ja luujauholla viimeisteltyyn maustamiseen, ja tupakalla käyvä Auguste näkee seinien kadotessa uunin hormissa makaavan viisitoistametrisen käärmeen, jonka Mile pitää kolmannella vesisekvenssillä tyytyväisenä. Salissa Gabbro keskeyttää käsikranaatin kanssa suoratoistavan Intohimon Roihun viemällä tämän intiimille hetkelle naistenhuoneeseen ja purkamalla sytyttimen, minkä jälkeen Primus antaa Nalkuttavalle Marttyyrille tilaisuuden keittää teetä ja tuomitsee sen kaikkien kuullen kelvottomaksi ajaen äidin läimäisemään Primusta ja romahtamaan naistenhuoneeseen. Virallisen osuuden päätyttyä Emäntä Käärmeenpesä marssii ulos, mutta Sovittelija Riitasointua ei ole enää olemassa, ja Keltahiuksinen Lurjus sekä Selkäänpuukottaja poistuvat yllättävässä sovussa keskenään. Primus kiittää henkilökuntaa jättäen tipiksi kaksi prosenttia yli suosituksen ja poistuu Forman kanssa palauttaen ravintolan normaaliksi, Auguste takavarikoi sytyttimettömän kranaatin tyttäreltään, Gabbro katkaisee välit ravintolaan jääneeseen äitiinsä, ja sekä Gabbro että Mile saavat kutsun *Aamunkoin* miehistöön.
 
 ### Sessio #01 — Sessio 1
 
@@ -2770,31 +2778,31 @@ Eräänä iltana sulkemaan jäänyt Auguste kohtaa ulko-ovella kaksi kukkakaalik
 
 Kuukauden aikana jokainen saa tiedon Tuhkan puolueen kutsumasta henkilökohtaisesta kunniavieraastaan:
 
-* **Gabbro ja Raakel:** Treenistä uupuneena kotiin palaava Gabbro löytää Tuhkan puolueen avatun kutsukirjeen pöydältä ja äitinsä **Raakelin** tyhjän viinilasin ääreltä. Verson Mudassa omaa teeputiikkia pyörittänyt, nyt Pesällä apulaisteenkeittäjänä työskentelevä Raakel luuli Gabbron olevan varastomiehenä ja purkaa katkeruutensa poikaansa: *"Miksi ne eivät pyytäneet minua? Minä olin paljon parempi kuin sinä."*
-* **Mile ja äiti:** Kujalla kuumaa vettä kaatamassa oleva vanha, luurankomainen Mile törmää hienosti pukeutuneeseen, parikymppiseltä näyttävään naiseen, jonka pehmeän ja hoivaavan äänen hän tunnistaa vuosikymmenten takaa äidikseen. Nuorennushoidoista tai varakehosta nauttiva äiti silittää hämmästyneen Milen kasvoja, ehdottaa tälle uuden kehon hankkimista eikä edes tiennyt poikansa viettäneen elämänsä luostarissa.
-* **Auguste ja Leta:** Kokin 15 vuotta sitten vieraantunut tytär **Leta** soittaa Katedraalilta. Lyhyen ja vaivaantuneen puhelun jälkeen Auguste etsii tyttärensä sometilin ja huomaa tämän kasvaneen aikuiseksi Ekklesian vaikuttajaksi Pyhän Tragedian lapsiin viittaavine meikkeineen ja tatuointeineen. Samalla Auguste huomaa Letan alkaneen seurata häntä, ja ohittaa tylysti Milen oman, ruumiinavauksia ja leivontaa esittelevän tilin lähettämän seurantapyynnön.
+* **Gabbro ja Nalkuttava Marttyyri:** Treenistä uupuneena kotiin palaava Gabbro löytää Tuhkan puolueen avatun kutsukirjeen pöydältä ja äitinsä **Nalkuttavan Marttyyrin** tyhjän viinilasin ääreltä. Verson Mudassa omaa teeputiikkia pyörittänyt, nyt Pesällä apulaisteenkeittäjänä työskentelevä Nalkuttava Marttyyri luuli Gabbron olevan varastomiehenä ja purkaa katkeruutensa poikaansa: *"Miksi ne eivät pyytäneet minua? Minä olin paljon parempi kuin sinä."*
+* **Mile ja Sinivihreä Puuma:** Kujalla kuumaa vettä kaatamassa oleva vanha, luurankomainen Mile törmää hienosti pukeutuneeseen, parikymppiseltä näyttävään naiseen, jonka pehmeän ja hoivaavan äänen hän tunnistaa vuosikymmenten takaa äidikseen **Sinivihreäksi Puumaksi**. Nuorennushoidoista tai varakehosta nauttiva äiti silittää hämmästyneen Milen kasvoja, ehdottaa tälle uuden kehon hankkimista eikä edes tiennyt poikansa viettäneen elämänsä luostarissa.
+* **Auguste ja Intohimon Roihu:** Kokin 15 vuotta sitten vieraantunut tytär **Intohimon Roihu** soittaa Katedraalilta. Lyhyen ja vaivaantuneen puhelun jälkeen Auguste etsii tyttärensä sometilin ja huomaa tämän kasvaneen aikuiseksi Ekklesian vaikuttajaksi Pyhän Tragedian lapsiin viittaavine meikkeineen ja tatuointeineen. Samalla Auguste huomaa Intohimon Roihun alkaneen seurata häntä, ja ohittaa tylysti Milen oman, ruumiinavauksia ja leivontaa esittelevän tilin lähettämän seurantapyynnön.
 
 ##### **Poissaoleva Isähahmo katoaa ja Primus astuu saliin**
 
 Nykyhetkessä kello lyö kymmenen ja päivän vuorokello käynnistyy. **Poissaoleva Isähahmo** ei saavu paikalle koko aamuna. Gabbro huomaa uunin kosteusventtiilin palanneen täsmälleen kolmen viikon takaiseen asentoonsa ja säätää sen uudelleen; myöhemmin uunia harjatessaan hän kuulee tiiliuunin murisevan ja tuhkaluukusta nousevan sihinää.
 
-Heti aamulla salin ovikello kilahtaa kahdeksan tuntia ennen avaamista. Sisään astuu purppuraiseen iltapukuun pukeutunut, kruunupäinen ja täysin kasvoton nainen, jonka nauru helisee kristallikruunujen lailla. Pöytäkarttaan on ilmestynyt varaus *"Primus, +1"*, alkaen heti. Hämmentynyt Gabbro ohjaa **"Rouva" Primuksen** syrjäiseen pöytään, ja samalla koko salin etuosa muuttuu vitivalkoiseksi, kristallikruunuiseksi valtaistuinsaliksi. Mile hauduttaa ensimmäisen teen liian kuumalla vedellä kitkeräksi; Primus maistaa sitä ja toteaa Gabbrolle tyynesti: *"Äitisi olisi varmasti tehnyt parempaa."* Gabbro huomaa Primuksen teekupin ja tislelasin täyttävän itseään tasaisesti päivän aikana itsekseen.
+Heti aamulla salin ovikello kilahtaa kahdeksan tuntia ennen avaamista. Sisään astuu purppuraiseen iltapukuun pukeutunut, kruunupäinen ja täysin kasvoton nainen, jonka nauru helisee kristallikruunujen lailla. Pöytäkarttaan on ilmestynyt varaus *"Primus, +1"*, alkaen heti. Hämmentynyt Gabbro ohjaa **Primuksen** syrjäiseen pöytään, ja samalla koko salin etuosa muuttuu vitivalkoiseksi, kristallikruunuiseksi valtaistuinsaliksi. Mile hauduttaa ensimmäisen teen liian kuumalla vedellä kitkeräksi; Primus maistaa sitä ja toteaa Gabbrolle tyynesti: *"Äitisi olisi varmasti tehnyt parempaa."* Gabbro huomaa Primuksen teekupin ja tislelasin täyttävän itseään tasaisesti päivän aikana itsekseen.
 
 Klo 11.30 takaovelle saapuu raaka-ainekuorma ilman jälkiruoan kermaa, eikä uutta toimitusta ole tulossa kiireisen juhlapäivän vuoksi. Auguste ei hätkähdä vaan alkaa suunnitella kerman korvaamista voilla ja maidolla.
 
-##### **Kadonneet piirteet, Letan vierailu ja käytäväksi suoristuva ravintola**
+##### **Kadonneet piirteet, Intohimon Roihun vierailu ja käytäväksi suoristuva ravintola**
 
-Valmistelujen edetessä todellisuus alkaa murtua hiljaisesti. Jokaiselta paikallaolijalta pyyhkiytyy yksi häntä määrittävä piirre pois: **Milen** leppoisa itseksensä hykertely vaihtuu tiuskivaksi jupinaksi, **Augusten** käsivarsien kokkitatuoinnit katoavat jäljettömiin ja **Gabbron** perusluottamus äitiinsä hälvenee. Heti perään Raakel soittaakin Gabbrolle ja ilmoittaa aikovansa tuoda Gabbron sedän illalliselle "deittinä", ja puhelussa sedälle selviää tämän olevan jo sukkulalla matkalla asemalle. Auguste muistuttaa keittiöoven vieressä olevasta pesäpallomailasta, ja samalla kolmikolle valkenee hyytävä ajatus siitä, miksi Tuhkan puolue kutsui heidän läheisensä saliin: panttivangeiksi.
+Valmistelujen edetessä todellisuus alkaa murtua hiljaisesti. Jokaiselta paikallaolijalta pyyhkiytyy yksi häntä määrittävä piirre pois: **Milen** leppoisa itseksensä hykertely vaihtuu tiuskivaksi jupinaksi, **Augusten** käsivarsien kokkitatuoinnit katoavat jäljettömiin ja **Gabbron** perusluottamus äitiinsä hälvenee. Heti perään Nalkuttava Marttyyri soittaakin Gabbrolle ja ilmoittaa aikovansa tuoda Gabbron sedän **Plus Yhden** illalliselle "deittinä", ja puhelussa Plus Yhdelle selviää tämän olevan jo sukkulalla matkalla asemalle. Auguste muistuttaa keittiöoven vieressä olevasta pesäpallomailasta, ja samalla kolmikolle valkenee hyytävä ajatus siitä, miksi Tuhkan puolue kutsui heidän läheisensä saliin: panttivangeiksi.
 
-Ison preppivaiheen aikana kolmikko polttaa hermojaan ja jaksamistaan pitääkseen laadun ja aikataulun kasassa. Todellisuus pyrkii nollaamaan uudet kokeilut takaisin lähtötilaan, mutta Mile onnistuu luostarikokemuksellaan pitämään työn vakaana ohjeistamalla toverinsa noudattamaan tarkasti tuttuja rutiineja. Kesken kiireen **Leta** soittaa Augustelle ja ilmestyy pian etuajassa ravintolaan pop-punk-tyylissään, kallo- ja kristallikyynelnaamio-tatuoinnit ihossaan. Hän huomaa heti tyhjän kohdan Augusten kädessä kohdassa jossa Letalla on kopio isänsä nyt puuttuvasta tatuonnista. Antamatta tämän pysäyttää, Leta nappaa selfien isänsä ja luulusikan fanille lahjoittavan Milen kanssa, ja siirtyy salin puolelle flirttailemaan Gabbron kanssa ja kiillottamaan juomalaseja.
+Ison preppivaiheen aikana kolmikko polttaa hermojaan ja jaksamistaan pitääkseen laadun ja aikataulun kasassa. Todellisuus pyrkii nollaamaan uudet kokeilut takaisin lähtötilaan, mutta Mile onnistuu luostarikokemuksellaan pitämään työn vakaana ohjeistamalla toverinsa noudattamaan tarkasti tuttuja rutiineja. Kesken kiireen **Intohimon Roihu** soittaa Augustelle ja ilmestyy pian etuajassa ravintolaan pop-punk-tyylissään, kallo- ja kristallikyynelnaamio-tatuoinnit ihossaan. Hän huomaa heti tyhjän kohdan Augusten kädessä kohdassa jossa hänellä on kopio isänsä nyt puuttuvasta tatuonnista. Antamatta tämän pysäyttää, Intohimon Roihu nappaa selfien isänsä ja luulusikan fanille lahjoittavan Milen kanssa, ja siirtyy salin puolelle flirttailemaan Gabbron kanssa ja kiillottamaan juomalaseja.
 
 Klo 16.30 Auguste valmistaa kolmikolle vuororuokailuksi upeat juustolla kuorrutetut tuhkajuurileivät ja juurestikut. Heti aterian päätyttyä kolmikko huomaa koko ravintolan pohjapiirroksen muuttuneen: kaikki mutkat ja käännökset ovat kadonneet, ja keittiön työpisteet, salin pöydät sekä kellarin käytävä muodostavat nyt yhden pitkän, viivasuoran putken ovelta ovelle.
 
 ##### **Vesisekvenssi, Forma ja ovien avautuminen**
 
-Klo 17.15 **Mile** aloittaa ensimmäisen vesisekvenssin sivuliedellä väkisin huolimatta Augusten väitteestä, että koko rutiini on pelkkää turhaa simputusta. Hieman ennen kuutta ovelle ilmestyy Primuksen seuralainen: leijuva, kädetön, jalaton ja kasvoton mannekiinimainen **Forma** purppuraisessa huivissa. Gabbro ohjaa Forman Primuksen pöytään.
+Klo 17.15 **Mile** aloittaa ensimmäisen vesisekvenssin sivuliedellä väkisin huolimatta Augusten väitteestä, että koko rutiini on pelkkää turhaa simputusta. Hieman ennen kuutta ovelle ilmestyy Primuksen seuralainen: leijuva, kädetön, jalaton ja kasvoton mannekiinimainen **Forma** purppuraisessa huivissa. Gabbro ohjaa Forman Primuksen pöytään. Tämä pyytää samaa, mitä Primus on juomassa - tislettä ja teetä. Gabbro kokeilee, josko pelkkien lasien tuominen riittäisi, koska Primuksen astiat täyttyvät itsestään, mutta tämä ei päde Formaan.
 
-Auguste laskeutuu suoraan jatkuvaa kellarikäytävää hakemaan tislepullon, kaataa ensin itselleen pienen hermoja tasaavan ryypyn ja valmistaa Formalle kukallisen teen. Gabbro käyttää aikaansaamaansa sormenjälkeä tislelasissa syynä vaihtaa se täyteen, mutta hän havaitsee keittiön puolella sormenjäljen kadonneen lasista itsestään. Kello lyö tasan 18.00, kutsuvieraat odottavat oven takana, ja kolmikko avaa ovet illan serviisiin.
+Auguste laskeutuu suoraan jatkuvaa kellarikäytävää hakemaan tislepullon, kaataa ensin itselleen pienen hermoja tasaavan ryypyn ja valmistaa Formalle kukallisen teen. Gabbro heitti kupposen pois ja vie kannun teetä ja täyden tislelasin Formalle. Gabbro käyttää aikaansaamaansa sormenjälkeä tislelasissa syynä vaihtaa se täyteen, mutta hän havaitsee keittiön puolella sormenjäljen kadonneen lasista itsestään. Kello lyö tasan 18.00, kutsuvieraat odottavat oven takana, ja kolmikko avaa ovet illan serviisiin.
 
 #### Pelaajien kertaukset
 
@@ -2802,4 +2810,67 @@ Pelaajat eivät ole vielä kirjoittaneet kertauksia.
 
 ### Sessio #02 — Sessio 2
 
-**Seuraava** — maanantaina 14. joulukuuta 2026
+**Pelattu** — maanantaina 14. joulukuuta 2026
+
+#### Pelinjohtajan kertaus
+
+##### **Ovien avaus ja salin esittelyprotokolla**
+
+Hovimestarin juhlapukuun pukeutunut salimestari **Gabbro** avaa maitolasisen pääoven. Keittiössä pääkokki **Auguste** ja kertakäyttömyssyä periaatteesta pitävä leipurimestari **Mile** viimeistelevät ensimmäistä kattausta ja jo aloitettua vesisekvenssiä. Salin valtaistuinsaliin muuttuneessa etuosassa **Primus** ja leijuva **Forma** istuvat jo omassa pöydässään.
+
+Vieraat virtaavat sisään ja asettuvat kolmeen pöytään:
+
+* Ensimmäisenä saapuu vedensiniseen pikkutakkiin ja vihreään leopardikuvioiseen paitaan pukeutunut parikymppisen näköinen nainen, Milen äiti **Sinivihreä Puuma**, jonka kauluksesta erottuu vanhoja armeijatatuointeja ja kalliin kehosiirteen jälki. Hän liittyy kunniavieraiden pöytään jo salissa istuvan Augusten tyttären **Intohimon Roihun** seuraan.
+* Pääpöytään saapuvat moderniin kauluspaitaan ja toppaliiviin pukeutunut, puhelintaan selaileva **Keltahiuksinen Lurjus** (Muotinvalajat) sekä tiukka **Emäntä Käärmeenpesä** (Heimolaiset), joka alkaa heti tentata Gabbroa tuolien alkuperästä, viinistä ja juhlatisleestä.
+* Ovelta kajahtaa pian Gabbron äidin **Nalkuttavan Marttyyrin** ääni. Vanhahtavaan harmaaseen puuseeprakuvioiseen leninkiin ja liian vaaleaan leveälieriseen hattuun pukeutunut äiti huutaa koko salin poikki *"Katsokaa kaikki, tää on mun poika!"* ja tuo kutsumatta mukanaan Gabbron sedän **Plus Yhden**, joka ojentaa Gabbrolle pullon harvinaisen hyvää sisämaailmojen väkevää tislettä. Gabbro järjestää kunniavieraiden pöytään neljännen kattauksen.
+* Viimeisenä saapuvat sotilaallisen kireä **Selkäänpuukottaja** (Erottajat) ja leppoisa **Sovittelija Riitasointu**.
+
+Gabbro lukee ääneen virallisen esittelyprotokollan aloittaen neuvottelupöydästä. Kun hän esittelee erityisvarauksen vieraat **Primuksen** ja **Forman**, molemmat nousevat seisomaan ja nyökkäävät sekä pääpöydälle että kunniavieraille. Kunniavieraiden pöydän Gabbro esittelee kunkin vuorollaan: **Intohimon Roihu**, **Nalkuttava Marttyyri**, **Sinivihreä Puuma** sekä kulmien alta vilkaistu **Plus Yksi**, ja avaa illan ensimmäisen kattauksen.
+
+##### **Kattaus I: Kirkas tuhkajuuriliemi, savuava uuni ja latteudet**
+
+Ensimmäisen kattauksen alussa kolmikko jättää viallisen tiskikoneen oman onnensa nojaan, ja kone päästää toimintasavut ulos kesken kiireen. Salin puolella **Gabbro** loistaa: **Selkäänpuukottaja** tykästyy hänen palveluunsa ja ottaa keskustelua haltuun Emäntä Käärmeenpesän kuumottaessa. **Auguste** kirkastaa kuilusuolaliemen ja korjaa makutasapainon viime hetken happolisäyksellä.
+
+Keittiössä **Mile** vie pakkomielteisellä tarkkuudella ensimmäisen vesisekvenssin maaliin, mutta samalla tiiliuuni alkaa savuttaa rajusti. Augusten huutaessa savusta paniikin partaalla oleva Mile puskee hermot kireinä uunin hallintaan ja pelastaa liian tummaksi savustuneen voin sekoittamalla joukkoon osan jälkiruoan korvikekermaksi varatusta voista. Salissa Gabbro rajoittaa humaltuvan Nalkuttavan Marttyyrin juomista ja joutuu peesaamaan, kun äiti koko salin yli kehuu omaa vanhaa teehuonegaalan palkintoaan. Pääpöydän keskustelu jumiutuu oudosti pelkkiin odotettuihin latteuksiin, mutta ensimmäinen kattaus saadaan pöytiin ajallaan. Kattauksien välissä keittiössä maistellaan Plus Yhden tuomaa vahvaa sisämaailmojen tislettä, mikä tuo hetkellistä jaksamista alkoholin samalla hidastaessa reaktioita.
+
+##### **Kattaus II: Suudelma käytävällä, sulakepalo ja suora reitti markettiin**
+
+Pääruoan alla **Primus** siirtyy yksin pääpöytään neuvottelijoiden seuraan jättäen Forman syömään omaan pöytäänsä, ja pääpöydän keskustelu alkaa kiertyä hänen ympärilleen. Kunniavieraiden pöydästä **Intohimon Roihu** pyytää Gabbroa saattamaan hänet huonon olon takia naistenhuoneeseen. Kulman takana Intohimon Roihu suutelee Gabbroa suoraan suulle; hämmentynyt Gabbro torjuu kohteliaasti (*"Jatketaan illan jälkeen"*) ja pyyhkii tumman huulipunan jäljet nenäliinaansa.
+
+Gabbron ollessa poissa sulake palaa ja valot sammuvat. **Mile** köpöttelee viivasuoraksi venyneen keittiökäytävän perälle kellariin ja vaihtaa varasulakkeen palauttaen sähköt. Salin puolelle palaava **Gabbro** joutuu kiusalliseen köydenvetoon pöytään tislepullon napanneen Nalkuttavan Marttyyrin kanssa; Gabbro voittaa fyysisesti, mutta pääpöytä ja Primus tuijottavat kohtausta jäätävästi.
+
+Keittiössä **Mile** suorittaa toisen vesisekvenssin loppuun. **Augusten** juhlapata onnistuu erinomaisesti, mutta tuhkajuuren glaseeraus menee kahdesti pilalle viallisen ainesosan vuoksi. Auguste syöksyy ulos keittiöstä suoraa käytävää pitkin aina lähimarkettiin asti, joka avautuu mutkattoman viivan päässä, hakee korvaavat aineet ja pelastaa glaseerauksen. Augusten ollessa poissa **Mile** tasapainottaa vähäisellä voilla, vahvoilla mausteilla ja savulla padan rasvaisuuden. Yksin uunin äärellä hän kuulee tuhkaluukun takaa syvää murinaa ja kuiskaa uunille ymmärtävänsä sitä.
+
+Salissa **Gabbro** tarjoilee ylimääräisen kierroksen Plus Yhden tislettä (Nalkuttavalle Marttyyrille omenamehua pienellä viinatilkalla) ja pitää koko salin palvelun täydellisessä, virheettömässä hallinnassa. Pääpöydästä kuuluu kuitenkin **Sovittelija Riitasoinnun** hätääntynyt viesti *Sisäiseen ääneen*: hän ei saa neuvottelua hajoamaan, koska Primus istuu keskellä pääpöytää ja hänen omat sanansa eivät ole mitä hän on suunnitellut sanovansa.
+
+##### **Välikohtaus: Heilurioven toisella puolella**
+
+Ennen jälkiruokaa ryhmä käyttää lyhyen suvantovaiheen astuakseen heilurioven toiselle puolelle ja korjatakseen keittiön viat:
+
+* **Auguste, Primus ja Intohimon Roihu:** Saadakseen Primuksen pois pääpöydästä Auguste valmistaa keittiömestarin tervehdykseksi liekitettyjä suomarpaloita viinasorbetin kanssa. Kaikki mikä on jätetty sattuman varaan tuntuu taistelevan häntä vastaan, kun jopa marjat vierivät joka kerta lautasen yhteen reunaan ja hän joutuu asettelemaan jokaisen pinseteillä paikalleen. Tervehdys kuitenkin toimii: Auguste pitää salille lyhyen puheen ja tarjoilee annoksen omaan pöytäänsä, jolloin **Primus** siirtyy takaisin Forman luo. Samalla reissulla Auguste keskustelee **Intohimon Roihun** kanssa tämän käsivarren vispilätatuoinnista (kopio isän aiemmin kadonneesta tatuoinnista). Kun tytär kysyy äitinsä kuoleman jälkeisistä puheista intohimosta, Auguste myöntää illan taustalla olevan muuta, mistä he puhuvat jälkeenpäin, ja sanoo intohimonsa olevan ruoalla vaikuttaminen. Intohimon Roihun viha pehmenee selvästi.
+* **Gabbro ja tiskikoneen menneisyys:** Gabbro vaihtaa työhaalarit ylleen korjatakseen oikosulun partaalla olevan tiskikoneen. Kesken työn hän löytää itsensä vuosia aiemmin samasta keittiöstä, jossa nuorempi, umpikänninen **Poissaoleva Isähahmo** aikoo kytkeä kaikki koneet samaan sarjaan Primuksen katsellessa keittiöluukusta. Gabbro estää sarjakytkennän menneisyydessä, palaa nykyhetkeen pää jyskyttäen ja kolauttaa koneen kylkeen: tiskikone käynnistyy ja toimii moitteettomasti.
+* **Mile ja 80 vuoden takainen kuja:** Mile siirtyy saliin kohtaamaan äitinsä **Sinivihreän Puuman**, joka kehuu leipää, kauhistelee poikansa luurankokehoa tarjoten uutta keskiluokkaista kehoa ja myöntää jättäneensä Milen luostarin luo noin 80 vuotta sitten. Hetkessä Mile seisoo 80 vuotta sitten kujalla, ja keittiöön palannut **Auguste** näkee saman näyn sivusta Primuksen rinnalla: vanhempi, äidin näköinen nainen kippaa Milen sisältävän korin roskikseen ja huutaa Milelle *"Ei sinulla ole mitään oikeutta tuomita minua!"* ennen kuin näkymä väistyy ja Mile palaa uunin tuhkaluukun luo.
+
+##### **Kattaus III: Pinkki juurikakku, käsikranaatti ja teekoe**
+
+Kolmannessa kattauksessa jaksaminen, särmä ja hermot ovat loppuun kulutettuja. **Auguste** ajautuu äärirajoillaan liki itsetuhoiseen puristukseen ja **Mile** palaa vanhoihin luostaritapoihinsa, mikä saa hänet ottamaan sormiluisen rasiansa taskusta ja koristelemaan jälkiruokakakkua luujauholla.
+
+Auguste yhdistää jälkiruoan maun ja ulkonäön yhdeksi happaman **pinkiksi sokerikuoreksi** ja saa myös voista ja maidosta tehdyn korvikekerman emulgoitua. Kun hän viimein ottaa tuplapaukun ja menee tupakalle, tilojen rajat katoavat hänen ympäriltään: kaikki salissa ja keittiössä näkevät hänet, ja hän näkee samalla kertaa koko ravintolan sekä **uunin hormissa makaavan viisitoistametrisen käärmeen**. **Mile** vie kolmannen vesisekvenssin ja kakun maustamisen virheettömästi maaliin pitäen uunin olennon tyytyväisenä.
+
+Salissa **Intohimon Roihu** aloittaa suoran lähetyksen **käsikranaatti** kädessään. **Gabbro** keskeyttää striimin viemällä hänet intiimille hetkelle naistenhuoneeseen, ottaa samalla kranaatin talteen ja purkaa sen sytyttimen. Sen jälkeen hän vetää pääpöydän palvelun zombimaisella, loppuun palaneella tarkkuudella maaliin.
+
+Viimeisenä iskuna **Nalkuttava Marttyyri** pilkkaa Gabbron juomankaatoa (*"Et ole niin kuin minä, et ole niin kuin isäsi"*). Gabbro ei enää jaksa vaan lyö pullon äitinsä eteen. **Primus** puuttuu tilanteeseen ja sanelee totuuden antaen Nalkuttavalle Marttyyrille tilaisuuden näyttää, osaako hän tehdä parempaa teetä kuin poikansa. Nalkuttava Marttyyri suorittaa humalaisen teeseremonian ja tarjoilee kupin Primukselle. Primus maistaa ja toteaa: *"Tee oli paskaa. Sinä, Nalkuttava Marttyyri, olet paitsi epäonnistunut itse, olet myös epäonnistunut kasvattamaan lapsesi."* Nalkuttava Marttyyri läimäisee Primusta kasvoille ja hakkaa tätä rinnuksille Primuksen reagoimatta mitenkään. Häpeään musertuva **Gabbro** tuijottaa kauhuissaan ja häpeissään, kun **Plus Yksi** raahaa Nalkuttavan Marttyyrin naistenhuoneeseen siistiytymään.
+
+##### **Neuvottelujen lopputulos ja illan päätös**
+
+Heti virallisen osuuden päätyttyä **Emäntä Käärmeenpesä** (Heimolaiset) nousee ja poistuu. Kun Gabbro kysyy *Sisäisen äänen* kautta **Sovittelija Riitasoinnulta**, onko tämä hyvä merkki, vastausta ei enää tule: **Riitasointua ei ole enää olemassa**. Välittäjän kadottua **Keltahiuksinen Lurjus** (Muotinvalajat) ja **Selkäänpuukottaja** (Erottajat) päättävät illallisen ja poistuvat yllättävässä sovussa keskenään.
+
+Serviisin päätyttyä **Primus** kutsuu koko kolmikon riviin. Hän kiittää erinomaisesta ruoasta, savuisesta leivästä, jälkiruoan luukoristeesta sekä hyvästä palvelusta *"äidistä ja hänen kasvatuksestaan huolimatta"*, jättää tipiksi **kaksi prosenttia yli suosituksen** ja poistuu käsikynkkää leijuvan Forman kanssa. Heti ovien sulkeuduttua kristallikruunuinen valtaistuinsali ja suora käytävä palaavat tavalliseksi perhemajataloksi.
+
+Illan viimeisissä hetkissä **Auguste** ja **Intohimon Roihu** keskustelevat vieraista, jotka tytär tunnistaa kirkon tarinoiden pyhimyksiksi. Intohimon Roihu huomaa pinkin kakun muistuttavan kakkua, jonka Auguste leipoi hänelle 12-vuotissyntymäpäiväksi; samalla **Gabbro** sujauttaa käsikranaatin takaisin hänelle ilman sytytintä Augusten huomaamatta, ja Auguste huomaa räjähteen vasta sen ollessa tytöllä, napaten sen itselleen. Keittiössä **Mile** juttelee uunin luukusta tyytyväisenä murisevalle käärmeelle luostaritarinoista, ja Auguste kiittää Mileä siitä, että tämä piti kiinni vesisekvensseistä.
+
+Naistenhuoneen lattialta **Gabbro** löytää itkevän ja itsesäälissään syyllistävän äitinsä **Nalkuttavan Marttyyrin** (*"Mun vika että susta tuli huono"*). Gabbro auttaa hänet ylös, sanoo rakastavansa häntä mutta käskee tämän painua vittuun ravintolasta. Illan jälkeen Auguste ja Aamunkoi tarjoavat sekä äitinsä luota pois muuttavalle **Gabbrolle** että uutta kotia kaipaavalle **Milelle** paikan ***Aamunkoin* miehistöstä**.
+
+#### Pelaajien kertaukset
+
+Pelaajat eivät ole vielä kirjoittaneet kertauksia.

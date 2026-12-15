@@ -58,19 +58,24 @@ Koska Tyranni on poistunut ja jättänyt pelipöydän tyhjäksi ([meta-metataso.
 * [Kipinä](file:///c:/Users/alvan/event/metadata/npct/ekklesia/kipina.md) — Propagandakuvaaja ja Pyhän Tragedian itsemurhafanaatikko (Jakso 2).
 * [Sisar Piikki](file:///c:/Users/alvan/event/metadata/npct/ekklesia/sisar-piikki.md) — Häkin sairaanhoitajanunna ja fanaattinen kurittaja (Jakso 4).
 * [Seuraaja](file:///c:/Users/alvan/event/metadata/npct/ekklesia/seuraaja.md) — Moniraajainen patsasolento, puhelimia pitelevä valvontahirviö ja huomiokoneisto (Jakso 7).
-* [Sametti](file:///c:/Users/alvan/event/metadata/npct/ekklesia/sametti.md) — Häkin gladiaattoriareenan kyyninen ohjelmapäällikkö (Jakso 4).
+* [Sametti](file:///c:/Users/petri.leinonen/eventuellit/metadata/npct/ekklesia/sametti.md) — Häkin gladiaattoriareenan kyyninen ohjelmapäällikkö (Jakso 4).
+* [Intohimon Roihu](file:///c:/Users/petri.leinonen/eventuellit/metadata/npct/ekklesia/intohimon-roihu.md) — Katedraalin lähetysvaikuttaja, Pyhän Tragedian lasten kasvatti ja Augusten tytär (Jakso 13).
 
 ### [Tuhkan puolue](file:///c:/Users/alvan/event/metadata/npct/tuhkan-puolue/) (Simulationismi, maaperä ja suku)
 * [Kultakruunu](file:///c:/Users/alvan/event/metadata/npct/tuhkan-puolue/kultakruunu.md) — Tuhkan puolueen patriarkka Versolla ja Yunen isä (Jakso 2).
 * [Verijuuri](file:///c:/Users/alvan/event/metadata/npct/tuhkan-puolue/verijuuri.md) — Heimolaisten vanha patriarkka ja heikkonäköinen todistaja (Jakso 5).
 * [Lannanhaju](file:///c:/Users/alvan/event/metadata/npct/tuhkan-puolue/lannanhaju.md) — Huoltotyöläinen ja Verijuuren lapsi (Jakso 5).
 * [Sukupuu](file:///c:/Users/alvan/event/metadata/npct/tuhkan-puolue/sukupuu.md) — Huoltokortteleiden puutarhuri ja Heimolaisten ankkuri (Jakso 5).
-* [Myrkkykukka](file:///c:/Users/alvan/event/metadata/npct/tuhkan-puolue/myrkkykukka.md) — Tuhkan puolueen alamaailman huumeparoni ja kemisti Versolla (Jakso 2).
+* [Myrkkykukka](file:///c:/Users/petri.leinonen/eventuellit/metadata/npct/tuhkan-puolue/myrkkykukka.md) — Tuhkan puolueen alamaailman huumeparoni ja kemisti Versolla (Jakso 2).
+* [Keltahiuksinen Lurjus](file:///c:/Users/petri.leinonen/eventuellit/metadata/npct/tuhkan-puolue/keltahiuksinen-lurjus.md) — Muotinvalajien valtuutettu ja neuvottelija Pesän tulisijajuhlassa (Jakso 13).
+* [Emäntä Käärmeenpesä](file:///c:/Users/petri.leinonen/eventuellit/metadata/npct/tuhkan-puolue/emanta-kaarmeenpesa.md) — Heimolaisten vanhin, Pesän ruokaverkostojen haltija ja velkoja (Jakso 13).
+* [Selkäänpuukottaja](file:///c:/Users/petri.leinonen/eventuellit/metadata/npct/tuhkan-puolue/selkaanpuukottaja.md) — Erottajien sotilaallinen delegaatti Pesän tulisijajuhlassa (Jakso 13).
 
 ### [Kapina ja Veteraanit](file:///c:/Users/alvan/event/metadata/npct/kapina-ja-veteraanit/) (Vastarinnan jäänteet ja liittolaiset)
 * [Meripihka (Kapinafilosofi)](file:///c:/Users/alvan/event/metadata/npct/kapina-ja-veteraanit/meripihka.md) — Kapinafilosofi, ajattelija ja vapaan tahdon teoreetikko (Jaksot 4 & 8).
 * [Pommi](file:///c:/Users/alvan/event/metadata/npct/kapina-ja-veteraanit/pommi.md) — Pyhän Tragedian lapsi ja vanki, joka uhrasi itsensä Kustodia vastaan (Jakso 4).
-* [Liekki](file:///c:/Users/alvan/event/metadata/npct/kapina-ja-veteraanit/liekki.md) — Punatukkainen sarvekas nainen, Pyhän Tragedian lapsi ja vanki Häkissä (Jaksot 4 & 7).
+* [Liekki](file:///c:/Users/petri.leinonen/eventuellit/metadata/npct/kapina-ja-veteraanit/liekki.md) — Punatukkainen sarvekas nainen, Pyhän Tragedian lapsi ja vanki Häkissä (Jaksot 4 & 7).
+* [Sovittelija Riitasointu](file:///c:/Users/petri.leinonen/eventuellit/metadata/npct/kapina-ja-veteraanit/sovittelija-riitasointu.md) — Kapinan soluttautunut välittäjä Pesällä, jonka Primus poisti olemasta tasolla 12 (Jakso 13).
 
 ### [Laki ja Oikeus](file:///c:/Users/alvan/event/metadata/npct/laki-ja-oikeus/) (Tuomioistuimet ja virkakoneisto)
 * [Turkoosi Oselotti](file:///c:/Users/alvan/event/metadata/npct/laki-ja-oikeus/turkoosi-oselotti.md) — Logiikan inkvisition eksentrinen tuomari, lakikonsultti ja Louhoksen tutkija (Jaksot 5 & 6).
@@ -80,7 +85,10 @@ Koska Tyranni on poistunut ja jättänyt pelipöydän tyhjäksi ([meta-metataso.
 * [Ketju](file:///c:/Users/alvan/event/metadata/npct/alamaailma-ja-siviilit/ketju.md) — Häkin Gen Pop -vankijengin johtaja (Jakso 4).
 * [Shamaani](file:///c:/Users/alvan/event/metadata/npct/alamaailma-ja-siviilit/shamaani.md) — Mudan työläisten henkinen näkijä (Jakso 2).
 * [R72](file:///c:/Users/alvan/event/metadata/npct/alamaailma-ja-siviilit/r72.md) — Roshin valtava susikoira Louhoksen syvyyksissä (Jakso 6).
-* [Kaksiterä](file:///c:/Users/alvan/event/metadata/npct/alamaailma-ja-siviilit/kaksitera.md) — Ulkopuolinen jahtidiplomaatti Versolla (Jakso 2).
+* [Kaksiterä](file:///c:/Users/petri.leinonen/eventuellit/metadata/npct/alamaailma-ja-siviilit/kaksitera.md) — Ulkopuolinen jahtidiplomaatti Versolla (Jakso 2).
+* [Poissaoleva Isähahmo](file:///c:/Users/petri.leinonen/eventuellit/metadata/npct/alamaailma-ja-siviilit/poissaoleva-isahahmo.md) — Pesän keskusaukion perhemajatalon kadonnut keittiömestari ja kouluttaja (Jakso 13).
+* [Nalkuttava Marttyyri](file:///c:/Users/petri.leinonen/eventuellit/metadata/npct/alamaailma-ja-siviilit/nalkuttava-marttyyri.md) — Versolta paennut katkera entinen teeputiikin omistaja ja Gabbron äiti (Jakso 13).
+* [Sinivihreä Puuma](file:///c:/Users/petri.leinonen/eventuellit/metadata/npct/alamaailma-ja-siviilit/sinivihrea-puuma.md) — Kalliin kehosiirteen hankkinut hyväntekijä ja Milen äiti (Jakso 13).
 
 ---
 
